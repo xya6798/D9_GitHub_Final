@@ -1,0 +1,682 @@
+[
+  {
+    "question_id": "t1_0006",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Drugs that can be used for the treatment of active pouchitis include: - Metronidazole (400 mg thrice a day for chronic active pouchitis, or 250 mg thrice a day) - Ciprofloxacin (500 mg twice a day) - Budesonide enema (2 g daily) - Oral mesalamine - Topical\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-61",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8980439901351929,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-58",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8439071178436279,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-19",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8755898475646973,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 ) [1]. Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 ) [1]. Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial [8].",
+    "G0": {
+      "answer": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 ) [1]. Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 ) [1]. Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial [8].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 )."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 )."
+        },
+        {
+          "chunk_id": "20068560-new-97",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 ) [1]. Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 ) [1]. Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial [8].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 )."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 )."
+        },
+        {
+          "chunk_id": "20068560-new-97",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Metronidazole in a dose of 400 mg three times daily ( 349 ) or 20 mg/kg per day ( 347 ) is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used ( 329,349 ) .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily ( 347 ), or with budesonide enema 2 g daily (not available in the United States) ( 350 ) .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Delayed-release oral mesalamine 4.8 g/day (800 mg tablets) compared to 2.4 g/day (400 mg tablets) for the treatment of mildly to moderately active ulcerative colitis: The ASCEND I Trial .",
+          "citations": [
+            8
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0007",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"For patients receiving DMARD-only therapy who have consistently moderate to high disease activity despite treatment, the recommendation is that either triple-DMARD therapy should be initiated by adding SSZ and HCQ to optimize MTX therapy, or a TNF inhibitor\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-42",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8559912443161011,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-60",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8686903715133667,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-104",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8251401782035828,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis [4]. Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy [7]. The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option [1].",
+    "G0": {
+      "answer": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis [4]. Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy [7]. The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26545825-new-24",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis."
+        },
+        {
+          "chunk_id": "26545825-new-35",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy."
+        },
+        {
+          "chunk_id": "26545825-new-42",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis [4]. Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy [7]. The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26545825-new-24",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis."
+        },
+        {
+          "chunk_id": "26545825-new-35",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy."
+        },
+        {
+          "chunk_id": "26545825-new-42",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "* ACR 5 American College of Rheumatology; RA 5 rheumatoid arthritis; PROMIS 5 Patient-Reported Outcomes Measurement Information System; EULAR 5 European League Against Rheumatism; DAS 5 Disease Activity Score; DMARD 5 disease-modifying antirheumatic drug; AST 5 aspartate aminotransferase; ALT 5 alanine aminotransferase; HBV 5 hepatitis B virus; HCV 5 hepatitis C virus; NYHA 5 New York Heart Association; HCQ 5 hydroxychloroquine; LEF 5 leﬂunomide; MTX 5 methotrexate; SSZ 5 sulfasalazine; TNFi 5 tumor necrosis factor inhibitor; COBRA 5 Combinatie- therapie Bij Reumatoide Artritis .",
+          "citations": [
+            4
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Despite the low quality evi- dence, the recommendation is strong because 1) there is no evidence in favor of triple therapy in this setting, 2) DMARD monotherapy is generally more acceptable (i.e., easier to take, less cost to the patient) to early RA patients with low disease activity than DMARD combination regimens, and 3) DMARD monotherapy is generally better tolerat- ed than combination DMARD therapy .",
+          "citations": [
+            7
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "The recommendation is strong despite moderate to very low quality of evidence because for a patient failing DMARD monotherapy, clinical expe- rience and indirect evidence support the beneﬁts of adding these treatment options, and recommending no treatment is not an option .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0009",
+    "question": "According to the 2003 ASA-anes guideline on airway difficult, the guidance states: \"Devices that can be used for intubation include: - Rigid laryngoscopic blades of alternative design or size - Fiberoptic guided intubation - An intubating stylet, tube changer, or gum elastic bougie - A lighted stylet or light wand - Retrograde intubation -\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "23364566-new-25",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8666693568229675,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "23364566-new-21",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8590678572654724,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "23364566-new-30",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8574177026748657,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      }
+    ],
+    "draft_answer": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2]. Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence ) [9]. Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence ) [1].",
+    "G0": {
+      "answer": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2]. Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence ) [9]. Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence ) [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands."
+        },
+        {
+          "chunk_id": "23364566-new-24",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence )."
+        },
+        {
+          "chunk_id": "23364566-new-25",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence )."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2]. Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence ) [9]. Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence ) [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands."
+        },
+        {
+          "chunk_id": "23364566-new-24",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence )."
+        },
+        {
+          "chunk_id": "23364566-new-25",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence )."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Noninvasive interventions intended to manage a difficult airway include, but are not limited to: (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation ( e.g. , LMA, laryngeal tube), (5) SGA for intubation ( e.g. , ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Observational studies indicate that the use of rigid laryngoscopic blades of alternative design may improve glottic visualization and facilitate successful intubation for difficult airway patients ( Category B3-B evidence ) .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Observational studies report successful intubation in 96.8–100% of difficult airway patients when lighted stylets or light wands were used ( Category B3-B evidence ) .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.7895,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0002",
+    "question": "What specific monitoring requirement is needed for the neonatal and young pediatric population during MR scans?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "27354454-new-58",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8480833172798157,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "27354454-new-2",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.851917028427124,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "27354454-new-1",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8310871720314026,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      }
+    ],
+    "draft_answer": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J [3]. https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J [2]. Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 [2].",
+    "G0": {
+      "answer": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J [3]. https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J [2]. Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "27354454-new-1",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J."
+        },
+        {
+          "chunk_id": "27354454-new-2",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J."
+        },
+        {
+          "chunk_id": "27354454-new-2",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J [3]. https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J [2]. Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 [2].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "27354454-new-1",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J."
+        },
+        {
+          "chunk_id": "27354454-new-2",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J."
+        },
+        {
+          "chunk_id": "27354454-new-2",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "the Time of Sedation Documentation During Treatment Documentation After Treatment Continuous Quality Improvement Preparation for Sedation Procedures Specific Guidelines for Intended Level of Sedation Minimal Sedation Moderate Sedation Deep Sedation/General Anesthesia Special Considerations Acknowledments References Lead Authors American Academy of Pediatrics American Academy of Pediatric Dentistry Staff Article Navigation From the American Academy of Pediatrics | Clinical Report | July 01 2016 Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 Charles J .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "https://doi.org/10.1542/peds.2016-1212 Split-Screen Views Icon Views Open Menu Article contents Figures & tables Video Audio Supplementary Material Peer Review CME Quiz Close Quiz Open the PDF for Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 in another window Share Icon Share Facebook X LinkedIn Tools Icon Tools Open Menu Get Permissions Cite Icon Cite Search Site Citation Charles J .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Coté , Stephen Wilson , AMERICAN ACADEMY OF PEDIATRICS , AMERICAN ACADEMY OF PEDIATRIC DENTISTRY; Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016 .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0004",
+    "question": "What are the diagnostic criteria used to identify autoimmune hepatitis?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_ped_hodgkin-new-84",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8437284231185913,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "21374666-new-1",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.842483639717102,
+        "title": "Management of hepatocellular carcinoma: an update."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "21374666-new-6",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8420026302337646,
+        "title": "Management of hepatocellular carcinoma: an update."
+      }
+    ],
+    "draft_answer": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 ) [5]. Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents [1]. Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al [5].",
+    "G0": {
+      "answer": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 ) [5]. Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents [1]. Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al [5].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "41358893-new-23",
+          "year": 2026,
+          "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 )."
+        },
+        {
+          "chunk_id": "nccn_ped_hodgkin-new-84",
+          "year": 2026,
+          "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026",
+          "supporting_quote": "Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents."
+        },
+        {
+          "chunk_id": "41358893-new-23",
+          "year": 2026,
+          "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 ) [5]. Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents [1]. Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al [5].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "41358893-new-23",
+          "year": 2026,
+          "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 )."
+        },
+        {
+          "chunk_id": "nccn_ped_hodgkin-new-84",
+          "year": 2026,
+          "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026",
+          "supporting_quote": "Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents."
+        },
+        {
+          "chunk_id": "41358893-new-23",
+          "year": 2026,
+          "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Alternative additional stage 2 diagnostic criteria of 30-, 60-, or 90-min plasma glucose on oral glucose tolerance test ≥200 mg/dL (≥11.1 mmol/L) and confirmatory testing in those aged ≥18 years have been used in clinical trials ( 82 ) .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Screening for a personal history of autoimmune disorder(s) is also recommended, as checkpoint inhibitors (CPIs) should be used with caution in those with active or previously documented autoimmune disease and/or current use of immunosuppressive agents .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Staging of type 1 diabetes Stage 1 Stage 2 Stage 3 Characteristics Autoimmunity Normoglycemia Presymptomatic Autoimmunity Dysglycemia Presymptomatic Autoimmunity Overt hyperglycemia Symptomatic Diagnostic criteria Multiple islet autoantibodies No IGT or IFG, normal A1C Islet autoantibodies (usually multiple) Dysglycemia: IFG: FPG 100–125 mg/dL (5.6–6.9 mmol/L) or IGT: 2-h PG 140–199 mg/dL (7.8–11.0 mmol/L) or A1C 5.7–6.4% (39–47 mmol/mol) or ≥10% increase in A1C Autoantibodies may become absent Diabetes by standard criteria Open in a new tab Adapted from Skyler et al .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  }
+]

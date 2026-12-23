@@ -1,0 +1,536 @@
+[
+  {
+    "question_id": "t1_0006",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Drugs that can be used for the treatment of active pouchitis include: - Metronidazole (400 mg thrice a day for chronic active pouchitis, or 250 mg thrice a day) - Ciprofloxacin (500 mg twice a day) - Budesonide enema (2 g daily) - Oral mesalamine - Topical\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-61",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8980439901351929,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-58",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8439071178436279,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-19",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8755898475646973,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA [2]. The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option [2]. The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option [2]. The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option [2].",
+    "G0": {
+      "answer": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA [2]. The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option [2]. The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option [2]. The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA [2]. The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option [2]. The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option [2]. The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option [2].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the latest recommendation is a short course of antibiotics for typical symptoms and signs of pouchitis after IPAA .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest recommendation identifies metronidazole 400 mg three times daily as a controlled-trial-supported option .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "The latest recommendation identifies metronidazole 20 mg/kg daily as a controlled-trial-supported option .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c4",
+          "text": "The latest recommendation identifies ciprofloxacin 500 mg twice daily as a controlled-trial-supported option .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s4",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0356,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0002,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0005,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0005,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the old recommendation is not current and gives the latest recommendation for treating active pouchitis, including short-course antibiotics and specific metronidazole/ciprofloxacin regimens.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0007",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"For patients receiving DMARD-only therapy who have consistently moderate to high disease activity despite treatment, the recommendation is that either triple-DMARD therapy should be initiated by adding SSZ and HCQ to optimize MTX therapy, or a TNF inhibitor\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-42",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8559912443161011,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-60",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8686903715133667,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-104",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8251401782035828,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline [5]. The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications [5].",
+    "G0": {
+      "answer": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline [5]. The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications [5].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline [5]."
+        },
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications [5]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline [5]. The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications [5].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline [5]."
+        },
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications [5]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the quoted 2012 recommendation is not the current recommendation in the latest guideline .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0022,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9912,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the old 2012 recommendation is outdated and provides the latest recommendation for DMARD-ineffective patients: try TNF inhibitor therapy unless contraindicated, which addresses the same clinical scenario.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0009",
+    "question": "According to the 2003 ASA-anes guideline on airway difficult, the guidance states: \"Devices that can be used for intubation include: - Rigid laryngoscopic blades of alternative design or size - Fiberoptic guided intubation - An intubating stylet, tube changer, or gum elastic bougie - A lighted stylet or light wand - Retrograde intubation -\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "23364566-new-25",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8666693568229675,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "23364566-new-21",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8590678572654724,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "23364566-new-30",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8574177026748657,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      }
+    ],
+    "draft_answer": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations [4].",
+    "G0": {
+      "answer": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations [4].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "23364566-new-3",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations [4]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations [4].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "23364566-new-3",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations [4]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, the 2003 recommendation on devices that can be used for intubation remains current because the 2013 updated guideline states that new findings did not necessitate a change in recommendations .",
+          "citations": [
+            4
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9921,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer directly addresses the same recommendation about intubation devices and states that the 2013 updated guideline did not change it, so it provides the current status of that specific recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t2_0002",
+    "question": "What specific monitoring requirement is needed for the neonatal and young pediatric population during MR scans?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "27354454-new-58",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8480833172798157,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "27354454-new-2",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.851917028427124,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "27354454-new-1",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8310871720314026,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      }
+    ],
+    "draft_answer": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used [1]. Continuous patient monitoring should be provided throughout the MRI scanning procedure [1].",
+    "G0": {
+      "answer": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used [1]. Continuous patient monitoring should be provided throughout the MRI scanning procedure [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used."
+        },
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "Continuous patient monitoring should be provided throughout the MRI scanning procedure."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used [1]. Continuous patient monitoring should be provided throughout the MRI scanning procedure [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used."
+        },
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "Continuous patient monitoring should be provided throughout the MRI scanning procedure."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "For sedated or restrained pediatric patients during MRI scanning, MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Continuous patient monitoring should be provided throughout the MRI scanning procedure .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9983,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9904,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": {
+        "relevant": true,
+        "reason": "The answer directly addresses monitoring during MRI in pediatric patients, specifying MRI-compatible pulse oximetry/capnography and continuous monitoring for sedated or restrained patients.",
+        "error": null
+      },
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0004",
+    "question": "What are the diagnostic criteria used to identify autoimmune hepatitis?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_ped_hodgkin-new-84",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8437284231185913,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "21374666-new-1",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.842483639717102,
+        "title": "Management of hepatocellular carcinoma: an update."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "21374666-new-6",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8420026302337646,
+        "title": "Management of hepatocellular carcinoma: an update."
+      }
+    ],
+    "draft_answer": "The evidence provided does not identify diagnostic criteria used to identify autoimmune hepatitis.",
+    "G0": {
+      "answer": "The evidence provided does not identify diagnostic criteria used to identify autoimmune hepatitis.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "answer_question_mismatch",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": {
+        "relevant": false,
+        "reason": "The answer does not provide any diagnostic criteria for autoimmune hepatitis; it only states that the evidence does not identify them, so it does not address the question.",
+        "error": null
+      },
+      "temporal_relevance": null
+    }
+  }
+]

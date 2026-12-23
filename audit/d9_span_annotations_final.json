@@ -1,0 +1,998 @@
+{
+  "benchmark_version": "v1.0-final",
+  "prediction_sha256": "f5cc3046c72771b4a88e96a5c9c00c07ac0ae411055809bb65a0e2ca18b0fa1e",
+  "gold_sha256": "36354a84c351dca0e6540a4ade1b2556e21e328cc1c4f35c4cfc0be8ad5861bc",
+  "offset_convention": "Unicode code point; zero-based, end exclusive",
+  "summary": {
+    "raw": {
+      "confirmed": {
+        "questions": 29,
+        "all_spans_found": 21,
+        "spans": 30,
+        "found_spans": 22
+      },
+      "uncertain": {
+        "questions": 10,
+        "all_spans_found": 3,
+        "spans": 16,
+        "found_spans": 7
+      }
+    },
+    "reranked": {
+      "confirmed": {
+        "questions": 29,
+        "all_spans_found": 24,
+        "spans": 30,
+        "found_spans": 25
+      },
+      "uncertain": {
+        "questions": 10,
+        "all_spans_found": 5,
+        "spans": 16,
+        "found_spans": 10
+      }
+    }
+  },
+  "rows": [
+    {
+      "question_id": "q_001",
+      "benchmark_question_id": "t1_0045",
+      "gold_chunk_id": "23529939-new-33",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "23529939-new-33",
+          "year": 2013,
+          "start": 390,
+          "end": 597,
+          "span": "I n the intensive care unit, intravenous regular insulin, as part of a standard intensive insulin therapy protocol, should be used to control hyperglycemia to a 140-180 mg/dL blood glucose target (Grade D) .",
+          "raw_rank": null,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_002",
+      "benchmark_question_id": "t1_0040",
+      "gold_chunk_id": "21828936-new-21",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "21828936-new-21",
+          "year": 2011,
+          "start": 802,
+          "end": 971,
+          "span": "0.25 mg of synthetic ACTH (tetracosac- tide acetate: Cortrosyn ®) is administered through the 3-way stopper of the line in the elbow vein to improve diagnostic accuracy.",
+          "raw_rank": null,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_003",
+      "benchmark_question_id": "t1_0032",
+      "gold_chunk_id": "25349312-new-64",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25349312-new-64",
+          "year": 2014,
+          "start": 1177,
+          "end": 1400,
+          "span": "Palivizumab prophylaxis should be administered to infants and children younger than 12 months who develop chronic lung disease of prematurity, defined as a requirement for 28 days of more than 21% oxygen beginning at birth.",
+          "raw_rank": 9,
+          "reranked_rank": 8
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_004",
+      "benchmark_question_id": "t1_0019",
+      "gold_chunk_id": "14999707-new-13",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "start": 959,
+          "end": 1136,
+          "span": "Patients with HBeAg-positive chronic hepatitis B: A. ALT greater than 2 times normal, or moderate/ severe hepatitis on biopsy. These patients should be considered for treatment.",
+          "raw_rank": 3,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_005",
+      "benchmark_question_id": "t1_0005",
+      "gold_chunk_id": "26304253-new-11",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "start": 225,
+          "end": 498,
+          "span": "Level B recommendations. With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication.",
+          "raw_rank": 10,
+          "reranked_rank": 9
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_007",
+      "benchmark_question_id": "t1_0046",
+      "gold_chunk_id": "25349312-new-142",
+      "status": "uncertain",
+      "note": "标题转述了禁用说法，委员会回复说明一般获益与风险原则。原段未完整陈述金标的药物类别范围和具体因果理由。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25349312-new-142",
+          "year": 2014,
+          "start": 793,
+          "end": 1315,
+          "span": "Re:The recommendation to not use bronchodilators is not supported by the evidence. November 3 2014 Shawn L. Ralston In response to the concerns raised by Walsh, et al that the guideline ignores the potential clinical benefit of bronchodilators in bronchiolitis, the committee respectfully disagrees and reiterates our logic. In order to recommend the use of a medication in any disease, the preponderance of benefit should outweigh the likelihood of harm across the entire population for whom the medication is prescribed.",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_008",
+      "benchmark_question_id": "t1_0017",
+      "gold_chunk_id": "23529939-new-32",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "23529939-new-32",
+          "year": 2013,
+          "start": 40,
+          "end": 559,
+          "span": "In patients with T2D, periodic fasting blood glucose con- centrations should be determined (Grade A; BEL 1) . Preprandial, 2-hour postprandial, and bedtime reflectance meter glucose (RMG; ‘‘fingerstick’’) determinations in the home setting should also be encouraged, depending on the patient’s ability to test, the level of glycemic control targeted, use of oral agents or insulin, and overall care plan (Grade A; BEL 1) . RMG determinations should also be performed if symptoms of hypoglycemia occur (Grade A; BEL 1) .",
+          "raw_rank": 10,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_009",
+      "benchmark_question_id": "t1_0053",
+      "gold_chunk_id": "25623737-new-132",
+      "status": "uncertain",
+      "note": "原文为文献题名，支持作者和研究主题，未给出问题所问的替代方案。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25623737-new-132",
+          "year": 2015,
+          "start": 161,
+          "end": 287,
+          "span": "Meng E , Hsu Y and Chuang Y (2018) Advances in intravesical therapy for bladder pain syndrome (BPS)/interstitial cystitis (IC)",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_010",
+      "benchmark_question_id": "t1_0027",
+      "gold_chunk_id": "17278083-new-41",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "17278083-new-41",
+          "year": 2007,
+          "start": 588,
+          "end": 896,
+          "span": "The general recommendation of the committee is to strongly encourage diagnostic testing whenever the result is likely to change individual antibiotic management. For other patients with CAP , the recommendations for diagnostic testing focus on patients in whom the diagnostic yield is thought to be greatest.",
+          "raw_rank": 9,
+          "reranked_rank": 7
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_011",
+      "benchmark_question_id": "t1_0056",
+      "gold_chunk_id": "nccn_breast-new-100",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "nccn_breast-new-100",
+          "year": 2026,
+          "start": 543,
+          "end": 732,
+          "span": "AI monotherapy maybe be useful in patients desiring single- agent treatment, if they have not received an AI as first -line treatment or if they may not be suitable for combination therapy.",
+          "raw_rank": null,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_012",
+      "benchmark_question_id": "t1_0034",
+      "gold_chunk_id": "22065485-new-54",
+      "status": "uncertain",
+      "note": "原文报告特定 PCI 研究中的替代用药剂量，不能从该段确认对所问的依诺肝素时间窗普遍适用。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "22065485-new-54",
+          "year": 2013,
+          "start": 35,
+          "end": 149,
+          "span": "a standard dose of UFH (85 U/kg, 60 U/kg with GP IIb/IIIa inhibitors) rather than by a low dose (50 U/kg) ( 674 ).",
+          "raw_rank": null,
+          "reranked_rank": 10
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_013",
+      "benchmark_question_id": "t1_0021",
+      "gold_chunk_id": "26304253-new-46",
+      "status": "uncertain",
+      "note": "金标称 Level C。同文档将 3 小时内给药列为 Level B，Level C 讨论共同决策。第二处标记保留的是反证。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "26304253-new-46",
+          "year": 2015,
+          "start": 0,
+          "end": 149,
+          "span": "atients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication.",
+          "raw_rank": 6,
+          "reranked_rank": 5
+        },
+        {
+          "chunk_id": "26304253-new-45",
+          "year": 2015,
+          "start": 1070,
+          "end": 1343,
+          "span": "Level B recommendations. With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication.",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_014",
+      "benchmark_question_id": "t1_0004",
+      "gold_chunk_id": "22065485-new-70",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "22065485-new-70",
+          "year": 2013,
+          "start": 894,
+          "end": 1062,
+          "span": "The importance of strict compliance with aspirin and P2Y 12 inhibitor therapy is ideally emphasized to the patient at the time of discharge and during follow-up visits.",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_016",
+      "benchmark_question_id": "t1_0064",
+      "gold_chunk_id": "nccn_sclc-new-36",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "nccn_sclc-new-36",
+          "year": 2027,
+          "start": 1172,
+          "end": 1249,
+          "span": "The preferred dose for PCI to the whole brain is 25 Gy in 10 daily fractions.",
+          "raw_rank": 3,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_017",
+      "benchmark_question_id": "t1_0018",
+      "gold_chunk_id": "25349312-new-65",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25349312-new-65",
+          "year": 2014,
+          "start": 20,
+          "end": 441,
+          "span": "who develop chronic lung disease of prematurity, defined as a requirement for 28 days of more than 21% oxygen beginning at birth. If a child meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season, monthly prophylaxis should be administered for the remainder of the season.",
+          "raw_rank": 3,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_018",
+      "benchmark_question_id": "t1_0041",
+      "gold_chunk_id": "17278083-new-55",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "17278083-new-55",
+          "year": 2007,
+          "start": 808,
+          "end": 1330,
+          "span": "2. Presence of comorbidities such as chronic heart, lung, liver or renal disease; diabetes mellitus; alcoholism; malignan- cies; asplenia; immunosuppressing conditions or use of immunosuppressing drugs; or use of antimicrobials within the previous 3 months (in which case an alternative from a different class should be selected) A respiratory ﬂuoroquinolone (moxiﬂoxacin, gemiﬂoxacin, or levoﬂoxacin [750 mg]) (strong recommendation; level I evidence) A b-lactam plus a macrolide (strong recommendation; level I evidence)",
+          "raw_rank": 6,
+          "reranked_rank": 5
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_019",
+      "benchmark_question_id": "t1_0061",
+      "gold_chunk_id": "nccn_sclc-new-2",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "nccn_sclc-new-2",
+          "year": 2027,
+          "start": 484,
+          "end": 570,
+          "span": "Lung Neuroendocrine Tumors – See NCCN Guidelines for Neuroendocrine and Adrenal Tumors",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_020",
+      "benchmark_question_id": "t1_0001",
+      "gold_chunk_id": "23529939-new-42",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "23529939-new-42",
+          "year": 2013,
+          "start": 166,
+          "end": 359,
+          "span": "Routine screening for zinc deficiency should occur after malabsorptive bariatric surgical procedures (Grade C; BEL 3) and should be routinely supplemented following BPD/BPDDS (Grade C; BEL 3) .",
+          "raw_rank": 1,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_022",
+      "benchmark_question_id": "t1_0031",
+      "gold_chunk_id": "23529939-new-33",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "23529939-new-33",
+          "year": 2013,
+          "start": 93,
+          "end": 390,
+          "span": "Insulin therapy, using a rapid-acting insulin analogue (insulin lispro, aspart, or glulisine) before meals and a basal long-acting insulin analogue (insulin glar- gine or detemir) should be used to attain glycemic targets (140-180 mg/dL) in nonintensive care unit hospitalized patients (Grade D) .",
+          "raw_rank": 1,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_023",
+      "benchmark_question_id": "t1_0059",
+      "gold_chunk_id": "25349312-new-141",
+      "status": "uncertain",
+      "note": "原金标段落是读者评论。同一文档的正式建议明确列出沙丁胺醇和肾上腺素，金标泛指这些治疗，类别适用范围待确认。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25349312-new-141",
+          "year": 2014,
+          "start": 736,
+          "end": 801,
+          "span": "I am not to use nebulizer treatments,corticosteroids, nor oxygen.",
+          "raw_rank": null,
+          "reranked_rank": null
+        },
+        {
+          "chunk_id": "25349312-new-7",
+          "year": 2014,
+          "start": 918,
+          "end": 1214,
+          "span": "2. Clinicians should not administer albuterol (or salbutamol) to infants and children with a diagnosis of bronchiolitis (Evidence Quality: B; Recommendation Strength: Strong Recommendation). 3. Clinicians should not administer epinephrine to infants and children with a diagnosis of bronchiolitis",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_026",
+      "benchmark_question_id": "t1_0054",
+      "gold_chunk_id": "21828936-new-10",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "21828936-new-10",
+          "year": 2011,
+          "start": 881,
+          "end": 1196,
+          "span": "Captopril-challenge test 1) Administration of 50mg captopril (four crushed 12.5-mg captopril (Captoril ®) tablets, crushed) 2) Sampling of blood after 60 (90)-minute bed rest (or rest in the sitting position) 3) Evaluation: Judged to be positive with a P AC/PRA ratio >200 (or a PAC>120 pg/mL) after administration.",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_027",
+      "benchmark_question_id": "t1_0049",
+      "gold_chunk_id": "39306386-new-13",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "39306386-new-13",
+          "year": 2024,
+          "start": 267,
+          "end": 513,
+          "span": "Level C recommendations. Due to the lack of quality evidence, use clinical judgment and hospital-speci ﬁc protocols to decide between selective CT and whole-body CT imaging in hemodynamically stable, adult, patients with blunt trauma. [Consensus]",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_028",
+      "benchmark_question_id": "t1_0033",
+      "gold_chunk_id": "14999707-new-18",
+      "status": "uncertain",
+      "note": "相邻章节说明原标注的疗程位于阿德福韦小节，题面询问 IFN 和拉米夫定。药物范围不一致。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "14999707-new-18",
+          "year": 2004,
+          "start": 47,
+          "end": 149,
+          "span": "B. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year.",
+          "raw_rank": 3,
+          "reranked_rank": 3
+        },
+        {
+          "chunk_id": "14999707-new-17",
+          "year": 2004,
+          "start": 970,
+          "end": 1200,
+          "span": "13. Adefovir is administered orally. A. The recommended adefovir dose for adults with normal renal function is 10 mg daily (I). B. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year.",
+          "raw_rank": 5,
+          "reranked_rank": 4
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_029",
+      "benchmark_question_id": "t1_0035",
+      "gold_chunk_id": "22921048-new-40",
+      "status": "uncertain",
+      "note": "两处是试验题名，未建立题面所问的给药方式更新建议。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "22921048-new-40",
+          "year": 2012,
+          "start": 18,
+          "end": 149,
+          "span": "Medical treatment of ectopic pregnancies: a randomized clinical trial comparing methotrexate-mifepristone and methotrexate-placebo.",
+          "raw_rank": null,
+          "reranked_rank": 9
+        },
+        {
+          "chunk_id": "22921048-new-40",
+          "year": 2012,
+          "start": 414,
+          "end": 550,
+          "span": "A randomized trial comparing single dose systemic methotrexate and laparoscopic surgery for the treatment of unruptured tubal pregnancy.",
+          "raw_rank": null,
+          "reranked_rank": 9
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_032",
+      "benchmark_question_id": "t1_0062",
+      "gold_chunk_id": "nccn_sclc-new-18",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "nccn_sclc-new-18",
+          "year": 2027,
+          "start": 328,
+          "end": 466,
+          "span": "Patients with N2 or N3 nodal metastases should be treated with postoperative concurrent or sequential systemic therapy and mediastinal RT.",
+          "raw_rank": 4,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_033",
+      "benchmark_question_id": "t1_0058",
+      "gold_chunk_id": "23529939-new-76",
+      "status": "uncertain",
+      "note": "两项观察结果将较少随访与较少减重联系起来，原文未把这些次数写成强制最低随访建议。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "23529939-new-76",
+          "year": 2013,
+          "start": 600,
+          "end": 786,
+          "span": "Dixon et al. (320 [EL 3, SS]) found that a follow-up frequency less than 13 times in 2 years for LAGB patients, especially males, was associated with less weight loss (% excess BMI loss)",
+          "raw_rank": 6,
+          "reranked_rank": 1
+        },
+        {
+          "chunk_id": "23529939-new-76",
+          "year": 2013,
+          "start": 953,
+          "end": 1157,
+          "span": "In another retrospective review of LAGB patients, Weichman et al. (321 [EL 3, SS]) found that <7 follow-up visits per year was associated with less loss of EBW than with /C21 7 follow- up visits per year.",
+          "raw_rank": 6,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_035",
+      "benchmark_question_id": "t1_0024",
+      "gold_chunk_id": "41358882-new-3",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "41358882-new-3",
+          "year": 2026,
+          "start": 481,
+          "end": 684,
+          "span": "8.2b Monitor obesity-related anthropometric measurements at least annually to inform treatment considerations. During active weight management treatment, increase monitoring to at least every 3 months. E",
+          "raw_rank": 1,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_038",
+      "benchmark_question_id": "t1_0003",
+      "gold_chunk_id": "21374666-new-1",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "21374666-new-1",
+          "year": 2011,
+          "start": 767,
+          "end": 989,
+          "span": "The application of dynamic imaging criteria should be applied only to patients with cirrhosis of any etiology and to patients with chronic hepatitis B who may not have fully developed cirrhosis or have regressed cirrhosis.",
+          "raw_rank": 1,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_039",
+      "benchmark_question_id": "t1_0047",
+      "gold_chunk_id": "14999707-new-15",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "14999707-new-15",
+          "year": 2004,
+          "start": 23,
+          "end": 232,
+          "span": "Treatment may be initiated with IFN- /H9251, lamivudine, or adefovir (I for ad- efovir and II-1 for IFN /H9251and lamivudine). In view of the need for long-term treatment, IFN /H9251or adefovir is pre- ferred.",
+          "raw_rank": 3,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_040",
+      "benchmark_question_id": "t1_0063",
+      "gold_chunk_id": "nccn_sclc-new-25",
+      "status": "uncertain",
+      "note": "两处为试验题录，能定位药物比较，无法据此确认一线方案推荐。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "nccn_sclc-new-25",
+          "year": 2027,
+          "start": 732,
+          "end": 962,
+          "span": "Randomized phase III Intergroup trial of etoposide and cisplatin with or without paclitaxel and granulocyte-colony stimulating factor in patients with extensive stage small-cell lung cancer: Cancer and Leukemia Group B trial 9732.",
+          "raw_rank": 2,
+          "reranked_rank": 1
+        },
+        {
+          "chunk_id": "nccn_sclc-new-25",
+          "year": 2027,
+          "start": 1201,
+          "end": 1361,
+          "span": "A randomized phase II trial of irinotecan plus carboplatin versus etoposide plus carboplatin treatment in patients with extended disease small-cell lung cancer.",
+          "raw_rank": 2,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_041",
+      "benchmark_question_id": "t1_0008",
+      "gold_chunk_id": "41358886-new-29",
+      "status": "confirmed",
+      "note": "原金标 chunk 的起首截断了初始用药名单。同版相邻块补全名单，原块保留阿片类陈述。两段都必须取回才算整题覆盖。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "41358886-new-28",
+          "year": 2026,
+          "start": 1088,
+          "end": 1296,
+          "span": "12.22 Gabapentinoids, serotonin-norepinephrine reuptake inhibitors, tricyclic antidepressants, and sodium channel blockers are recommended as initial pharmacologic treatments for neuropathic pain in diabetes.",
+          "raw_rank": 4,
+          "reranked_rank": 3
+        },
+        {
+          "chunk_id": "41358886-new-29",
+          "year": 2026,
+          "start": 239,
+          "end": 413,
+          "span": "Opioids, including tramadol and tapentadol, should not be used for neuropathic pain treatment in diabetes given the potential for adverse events except in rare circumstances.",
+          "raw_rank": 2,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_042",
+      "benchmark_question_id": "t1_0060",
+      "gold_chunk_id": "21374666-new-2",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "21374666-new-2",
+          "year": 2011,
+          "start": 1120,
+          "end": 1242,
+          "span": "resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.",
+          "raw_rank": 4,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_043",
+      "benchmark_question_id": "t1_0012",
+      "gold_chunk_id": "21828936-new-4",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "21828936-new-4",
+          "year": 2011,
+          "start": 187,
+          "end": 459,
+          "span": "The guideline for general practitioners recommends measurement of the plasma renin activity (PRA) and plasma aldosterone concentration (PAC) in all patients initially diagnosed as hypertensive with- out strictly restricting blood sampling conditions to screen them for PA.",
+          "raw_rank": 2,
+          "reranked_rank": 2
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_044",
+      "benchmark_question_id": "t1_0016",
+      "gold_chunk_id": "17325250-new-2",
+      "status": "confirmed",
+      "note": "该段是通信作者对后续综述的预期，支持金标的预期表述。文体为通信。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "17325250-new-2",
+          "year": 2007,
+          "start": 0,
+          "end": 149,
+          "span": "we believe that the upcoming review and recommendation will provide additional information about the utility of PAD screening in evaluating CVD risk.",
+          "raw_rank": 4,
+          "reranked_rank": 3
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_045",
+      "benchmark_question_id": "t1_0025",
+      "gold_chunk_id": "25623737-new-56",
+      "status": "uncertain",
+      "note": "原文只有综述题名，未回答题面有关证据质量、随访和审批的问题。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25623737-new-56",
+          "year": 2015,
+          "start": 203,
+          "end": 345,
+          "span": "Karaburun M and Gülpınar Ö (2023) Role of Onabotulinum Toxin-A Injection in the Management of Pain and Sexual Dysfunction in Women with BPS/IC",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_046",
+      "benchmark_question_id": "t1_0026",
+      "gold_chunk_id": "21828936-new-5",
+      "status": "confirmed",
+      "note": "",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "21828936-new-5",
+          "year": 2011,
+          "start": 339,
+          "end": 457,
+          "span": "PA screening should be performed with the criterion of ARR>200 on the basis of a report that the ARR is suitable [12].",
+          "raw_rank": 1,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_047",
+      "benchmark_question_id": "t1_0028",
+      "gold_chunk_id": "nccn_ped_sts-new-30",
+      "status": "confirmed",
+      "note": "",
+      "origin": "prior_pilot",
+      "spans": [
+        {
+          "chunk_id": "nccn_ped_sts-new-30",
+          "year": 2026,
+          "start": 1022,
+          "end": 1398,
+          "span": "Surgical excision should not be performed unless an R0 resection is believed to be possible without significant loss of form or function. While subjective, this should be discussed on a case-by-case basis and both short- and long-term complications and quality-of-life measures should be weighed while incorporating the patient’s expectations, risk tolerance, and preferences.",
+          "raw_rank": 4,
+          "reranked_rank": 1
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    },
+    {
+      "question_id": "q_048",
+      "benchmark_question_id": "t1_0002",
+      "gold_chunk_id": "25349312-new-62",
+      "status": "confirmed",
+      "note": "同一段内重复出现该建议，标第一处完整实例。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "25349312-new-62",
+          "year": 2014,
+          "start": 313,
+          "end": 503,
+          "span": "Fewer doses should be used if the bronchiolitis season ends before the completion of 5 doses; if the child is hospitalized with a breakthrough RSV, monthly prophylaxis should be discontinued",
+          "raw_rank": null,
+          "reranked_rank": null
+        }
+      ],
+      "raw_all_spans_found": false,
+      "raw_gold_chunk_found": false,
+      "reranked_all_spans_found": false,
+      "reranked_gold_chunk_found": false
+    },
+    {
+      "question_id": "q_049",
+      "benchmark_question_id": "t1_0013",
+      "gold_chunk_id": "17278083-new-63",
+      "status": "confirmed",
+      "note": "chunk 起首条件此前已截断。标注覆盖金标所列选项、剂量和替代药物。",
+      "origin": "supplement",
+      "spans": [
+        {
+          "chunk_id": "17278083-new-63",
+          "year": 2007,
+          "start": 147,
+          "end": 618,
+          "span": "A. A respiratory ﬂuoroquinolone (moxiﬂoxacin, gem- iﬂoxacin, or levoﬂoxacin [750 mg]) (strong rec- ommendation; level I evidence) B. A b-lactam plus a macrolide (strong recommen- dation; level I evidence) (High-dose amoxicillin [e.g., 1 g 3 times daily] or amoxicillin-clavulanate [2 g 2 times daily] is preferred; alternatives include cef- triaxone, cefpodoxime, and cefuroxime [500 mg 2 times daily]; doxycycline [level II evidence] is an alternative to the macrolide.)",
+          "raw_rank": 5,
+          "reranked_rank": 4
+        }
+      ],
+      "raw_all_spans_found": true,
+      "raw_gold_chunk_found": true,
+      "reranked_all_spans_found": true,
+      "reranked_gold_chunk_found": true
+    }
+  ]
+}

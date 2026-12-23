@@ -1,0 +1,602 @@
+[
+  {
+    "blind_id": "q_001",
+    "internal_id": "t1_0045",
+    "question": "According to the 2009 AACE guideline on bariatric cosponsored metabolic nonsurgical nutritional obes, the guidance states: \"In the ICU, all blood glucose levels should ideally be maintained within the range of 80–110 mg/dl using an intravenous insulin infusion. This can be achieved with a nurse-driven, dynamic intensive insulin therapy protocol.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "Intravenous regular insulin, as part of a standard intensive insulin therapy protocol, should be used to control hyperglycemia to a blood glucose target of 140-180 mg/dL (Grade D).",
+    "model_answer": "No, the 80–110 mg/dl ICU target is not stated in the latest guideline [5]. If a nurse-driven insulin infusion protocol is used, the infusion rate should be no less than 1 unit/h to allow for acidosis resolution [5]. Basal insulin should be administered 2–4 h before intravenous insulin is stopped to prevent recurrence of ketoacidosis and rebound hyperglycemia [5].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 0.6666666666666666,
+    "evidence": [
+      {
+        "chunk_id": "19319140-old-72",
+        "text": "nger-stick”) determina- tions in the home setting should be encouraged, depending on the patient’s ability to test and the level of glycemic control. Finger-stick glucose determinations should also be performed if symptoms of hypoglycemia occur (Grade A; BEL 1). R58.• Use of all insulin secretagogue drugs (sulfonylureas and meglitinides) should be discontinued (Grade D). R59.• In nonintensive care unit (ICU) hospitalized patients, a rapid-acting insulin analogue should be administered before meals and at bedtime to maintain maximal post- prandial values <180 mg/dl (Grade D). R60.• In non-ICU hospitalized patients, fasting blood glu- cose levels should be maintained between 80 and 110 mg/dl with the use of a long-acting insulin analogue, such as insu- lin glargine (Lantus) or detemir (Levemir) (Grade D). R61.• In the ICU, all blood glucose levels should be main- tained ideally within the range of 80–110 mg/dl by using an intravenous insulin infusion (Grade A; BEL 1). 1930739x, 2009, S1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1038/oby.2009.28, Wiley Online Library on [04/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on W",
+        "year": 2009,
+        "title": "American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "19319140-old-174",
+        "text": "es- sitates immediate and aggressive treatment so that sepsis, reser- voir removal, and peritoneal cavity adjustment tubing placement can be avoided. The band itself would not need to be removed. When sepsis has resolved, the tubing can be recovered laparo- scopically, and a new adjustment reservoir can be attached. 9.9.2. T2DM Patients requiring insulin before bariatric surgery should have their blood glucose concentrations monitored regularly and insulin administered to control significant hyperglycemia. In the ICU, euglycemia can be maintained with a nurse-driven, dynamic intensive insulin therapy protocol targeting a blood glucose level of 80–110 mg/dl (432 (EL 1), 433 (EL 1)). In non- ICU patients, target glycemic control is accomplished with subcutaneously administered insulin: “basal” insulinization contraindications to bariatric surgery, and signed informed consent regarding the risks and benefits of the procedure planned Documentation of previous weight-loss attempts• In comparison with previously, many third-party payers are currently requiring more detailed documentation of previ- ous weight-loss efforts with required medical supervision and detailed weigh-ins. Others require participation in a 6- to 12- month medically supervised weight-loss program before con- sideration.",
+        "year": 2009,
+        "title": "American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "19319140-old-181",
+        "text": "on-ICU setting, the evidence for target blood glucose values of <80–110 mg/dl (preprandially) and <180 mg/dl peak (postprandially) is provided in the 2007 AACE Medical Guidelines for Clinical Practice for the Management of Dia- betes Mellitus (373 (EL 4)) and the 2004 American College of Endocrinology Position Statement on Inpatient Diabetes and Metabolic Control (435 (EL 4)). The surgeon and floor nurses should be familiar with glycemic targets and subcutaneous insulin protocols as well as the use of dextrose-free intravenous fluids and low-sugar liquid sup- plements. Parameters for initiating intravenous insulin therapy and requesting an endocrine consultation should be explicitly discussed. Because of the risks of stress hyperglycemia, predia- betic patients (those patients with fasting blood glucose levels of 100–125 mg/dl or 2-h postoral glucose challenge blood glucose levels of 140–199 mg/dl) and even patients without any evidence of impaired glucose regulation should be treated with the same insulin protocols as those with established T2DM. Patients should be instructed in regular monitoring of metered blood glucose concentrations to guide adjustments in glucose- lowering therapy.",
+        "year": 2009,
+        "title": "American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "23630129-new-90",
+        "text": "ntensive care unit (ICU) were randomized to receive intensive insulin therapy (target blood glucose 80 to 110 mg per dL [4.4 to 6.1 mmol per liter]). Achievement of a mean blood glucose of 103 mg per dL (5.7 mmol per liter) reduced mortality during the ICU stay and decreased over - all in-hospital mortality. 908 Subsequent analysis demonstrated that for each 20-mg per dL (1.1-mmol per liter) glucose eleva- tion above 100 mg per dL (5.5 mmol per liter), the risk of death during the ICU stay increased. Hospital and ICU sur - vival were linearly associated with ICU glucose levels, with the highest survival rates occurring in patients achieving an average blood glucose less than or equal to 110 mg per dL (6.1 mmol per liter). Although beta blockers can mask the symptoms of hypo- glycemia or lead to it by blunting the hyperglycemic response, they nevertheless should be used with appropriate caution in patients with diabetes mellitus and UA/NSTEMI. Diuretics that cause hypokalemia can inhibit insulin release and thereby worsen glucose intolerance. Elevated blood glucose among critically ill patients even in the absence of clinical diabetes mellitus has received recent attention as an important risk factor for mortality.",
+        "year": 2013,
+        "title": "2012 ACCF/AHA focused update incorporated into the ACCF/AHA 2007 guidelines for the management of patients with unstable angina/non-ST-elevation myocardial infarction: a report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "41358892-new-53",
+        "text": "e disorder following a fixed-rate intravenous insulin infusion ( 165 ) or nurse-driven protocol with a variable rate based on glucose values ( 178 ). If a nurse-driven insulin infusion protocol is used, the infusion rate should be no less than 1 unit/h to allow for acidosis resolution. Successful transition from intravenous to subcutaneous insulin requires administration of basal insulin 2–4 h before the intravenous insulin is stopped to prevent recurrence of ketoacidosis and rebound hyperglycemia while the subcutaneous insulin action rises ( 63 , 179 ). Studies have reported that the administration of a low dose of basal insulin analog in addition to intravenous insulin infusion early in the course of treatment may prevent rebound hyperglycemia without increased risk of hypoglycemia ( 64–66 , 179 ). Individuals with mild and uncomplicated DKA can be managed with subcutaneous rapid-acting insulin doses given every 1–2 h ( 180 ), and this treatment may be administered in the emergency department or step-down units ( 181 ). This approach may be safer and more cost-effective than treatment with intravenous insulin. There is no significant difference in outcomes for intravenous human regular insulin versus subcutaneous rapid-acting analogs when combined with aggressive fluid management for treating mild or moderate DKA ( 182 ).",
+        "year": 2026,
+        "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_004",
+    "internal_id": "t1_0019",
+    "question": "According to the 2001 AASLD guideline on chronic hepatitis, the guidance states: \"Treatment should be considered for patients with HBeAg-positive chronic hepatitis B in the following scenarios: * Patients with ALT greater than 2 times normal or moderate/severe hepatitis on biopsy. * Children with elevated ALT greater than 2 times normal.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "Treatment should be considered for patients with ALT greater than 2 times normal, or moderate/severe hepatitis on biopsy.",
+    "model_answer": "Treatment should be delayed for 3 to 6 months in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs [3].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 1.0,
+    "evidence": [
+      {
+        "chunk_id": "11732013-old-62",
+        "text": "atedbutthedurabilityofresponseandthelong-termclinical signiﬁcanceoftheresistantmutantsareuncertain. 1. PatientswithHBeAg-positivechronichepatitisB a. ALT greater than 2 times normal or moderate/severe hepatitis on biopsy.Thesepatientsshouldbeconsid- ered for treatment. Treatment may result in viro- logic, biochemical, and histologic response (I) and also appear to improve clinical outcome (II). Treat- ment may be initiated with lamivudine or IFN- /H9251as the2treatmentshavesimilarefﬁcacy. b. ALT persistently normal or minimally elevated (/H110212 timesnormal). Thesepatientsshouldnotbeinitiated ontreatmentunlessthereissigniﬁcantnecroinﬂam- mationonliverbiopsy(II). c. Children with elevated ALT greater than 2 times nor- mal. These patients should be considered for treat- TABLE 8. Recommendations for Treatment of Chronic Hepatitis B HBeAg HBV DNA* ALT Treatment Strategy /H11001/H11001 /H110212/H11003normal LowefﬁcacyforbothIFN- /H9251and lamivudinetreatment. Observepatient,considertreatment whenALTbecomeselevated. /H11001/H11001 /H110222/H11003normal IFN- /H9251orlamivudinetherapy.InIFN- /H9251 nonrespondersandpatientswith contraindicationstoIFN- /H9251, lamivudineispreferred. /H11002/H11001 /H110222/H11003normal IFN- /H9251orlamivudine.Long-term treatmentrequired.",
+        "year": 2001,
+        "title": "Chronic hepatitis B.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "14999707-new-14",
+        "text": "Treatment should be delayed for 3 to 6 months in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs. Treatment may result in virologic, biochemical, and histologic response (I) and also appear to improve clinical outcome (II-3). Treatment may be initiated with IFN- /H9251, lamivudine or ad- efovir as the 3 treatments have similar efﬁcacy. B. ALT persistently normal or minimally elevated (/H110212 times normal). These patients should not be initiated on treatment (I). Liver biopsy may be considered in patients with ﬂuctuating or minimally elevated ALT levels and treatment initiated if there is moderate or severe necroin- ﬂammation. C. Children with elevated ALT greater than 2 times normal. These patients should be considered for treatment if ALT levels remain elevated at this level for longer than 6 months (I). Both IFN- /H9251 and lamivudine are approved treatments for children with chronic hepatitis B. 5. Patients with HBeAg-negative chronic hepatitis B (serum HBV DNA /H1102210 5 copies/mL, elevated ALT /H110222 times normal or moderate/severe hepatitis on biopsy) should be considered for treatment (I). Treatment may be initiated with IFN- /H9251, lamivudine, or adefovir (I for ad- efovir and II-1 for IFN /H9251and lamivudine).",
+        "year": 2004,
+        "title": "Chronic hepatitis B: update of recommendations.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "14999707-new-13",
+        "text": "03ULN No treatment required /H11006/H11001Cirrhosis Compensated: LAM or ADV Decompensated: LAM (or ADV); coordinate treatment with transplant center. Refer for liver transplant. IFN- /H9251 contraindicated /H11006/H11002Cirrhosis Compensated: Observe Decompensated: Refer for liver transplant Abbreviations: HBeAg, hepatitis B e antigen; HBV, hepatitis B virus; ALT, alanine aminotransferase; ULN, upper limit of normal; IFN- /H9251, interferon alfa; LAM, lamivudine; ADV, adefovir; PCR, polymerase chain reaction. *HBV DNA /H11022105 copies/mL; this value is arbitrarily chosen. HEPATOLOGY, Vol. 39, No. 3, 2004 LOK AND M CMAHON 859 15273350, 2004, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/hep.20110, Wiley Online Library on [02/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License 4. Patients with HBeAg-positive chronic hepatitis B: A. ALT greater than 2 times normal, or moderate/ severe hepatitis on biopsy. These patients should be considered for treatment. Treatment should be delayed for 3 to 6 months in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs.",
+        "year": 2004,
+        "title": "Chronic hepatitis B: update of recommendations.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "11732013-old-20",
+        "text": "DNA levels greater than 105 copies/mL after a 3- to 6-month period of elevated ALT levels should be considered for liver biopsyandantiviraltreatment. Recommendations for Monitoring Patients With Chronic HBV In- fection: (1) HBeAg-positive patients with elevated ALT levels maybeobservedfor3to6monthsforspontaneousserocon- version from HBeAg to anti-HBe prior to initiation of treat- ment(III). (2) Patients who meet the criteria for chronic hepatitis B (serumHBVDNA /H1102210 5 copies/mLandpersistentorintermit - tentelevationinaminotransferaselevels)shouldbeevaluated furtherwithaliverbiopsy(III). (3) Patients in the inactive HBsAg carrier state should be monitored with periodic liver biochemistries as liver disease maybecomeactiveevenaftermanyyearsofquiescence(III). COUNSELING AND PREVENTION OF HEPATITIS B Patients with chronic HBV infection should be counseled regarding lifestyle modiﬁcations and prevention of transmis- sion. There are no speciﬁc dietary measures that have been showntohaveanyeffectontheprogressionofchronichepa- titis B. However, heavy use of alcohol (/H1102240 g/d) has been associated with higher ALT levels 102,103 and development of cirrhosis.104 In addition, the development of cirrhosis and HCC occurs at a younger age in heavy drinkers with chronic hepatitisB.",
+        "year": 2001,
+        "title": "Chronic hepatitis B.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "11732013-old-47",
+        "text": "es normal, and more than 5 times normal. 187 The corresponding ﬁgures for 196 pa- tients in the placebo group were 0%, 5%, 11%, and 14%,respectively. b. Normal ALT levels.HBeAg seroconversion rate after 1yearoftreatmentislessthan10%inpatientswith pretreatment ALT levels less than 2 times nor- mal. 186,187 c. Asian patients. Asians respond similarly to lamivu- dineaswhitepatients. d. Children. Experiencewithlamivudineinchildrenis limited. One controlled trial involved 286 children, aged 2 to 17 years, with ALT levels greater than 1.3 timesnormal.Thechildrenwererandomizedina2:1 ratio to lamivudine (3 mg/kg/d up to 100 mg/d) or placebo for 52 weeks. A preliminary report of this trial showed that a signiﬁcantly higher proportion of treated children developed HBeAg seroconver- sion compared with placebo controls, 23% versus 13%. 187a As with adults, the HBeAg seroconversion rate was higher among children with pretreatment ALT levels greater than 2 times normal (34% vs. 16%). The adverse event proﬁle of the two groups was similar. These data indicate that lamivudine is safeandeffectiveinchildrenbutthebeneﬁtmustbe carefully balanced against the risk of selecting drug resistant mutants. In this trial, lamivudine-resistant HBV mutants were detected in 18% of treated chil- dren.",
+        "year": 2001,
+        "title": "Chronic hepatitis B.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_007",
+    "internal_id": "t1_0046",
+    "question": "According to the 2006 AAP guideline on bronchiolitis clinical diagnosis management practice prevent, the guidance states: \"The committee's recommendations regarding the use of bronchodilators are as follows: * **RECOMMENDATION 2a:** Bronchodilators should not be used routinely in the management of bronchiolitis.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "The committee recommends against the use of bronchodilators, stating that the preponderance of benefit does not outweigh the likelihood of harm across the population for whom the medication is prescribed.",
+    "model_answer": "The current guideline recommendation is that bronchodilators not be used [2]. Bronchodilators should not be used routinely in the management of bronchiolitis [1].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 0.5,
+    "evidence": [
+      {
+        "chunk_id": "17015575-old-62",
+        "text": "d routinely in the management of bronchiolitis (recommendation). A carefully monitored trial of α-adrenergic or β-adrenergic medication is an option. Inhaled bronchodilators should be continued only if there is a documented positive clinical response to the trial using an objective means of evaluation (option). Corticosteroid medications should not be used routinely in the management of bronchiolitis (recommendation). Ribavirin should not be used routinely in children with bronchiolitis (recommendation). Antibacterial medications should only be used in children with bronchiolitis who have specific indications of the coexistence of a bacterial infection. When present, bacterial infection should be treated in the same manner as in the absence of bronchiolitis (recommendation). Clinicians should assess hydration and ability to take fluids orally (strong recommendation). Chest physiotherapy should not be used routinely in the management of bronchiolitis (recommendation). Supplemental oxygen is indicated if Sp o 2 falls persistently below 90% in previously healthy infants. If the Sp o 2 does persistently fall below 90%, adequate supplemental oxygen should be used to maintain an Sp o 2 at or above 90%.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "25349312-new-144",
+        "text": ", we fail to see the significance of that particular critique, or of comparing albuterol to epinephrine when placebo controlled trials are available. Finally, we offer no response to Walsh, et al's non-standard use of the term \"trend\" to describe clearly negative results in hypothesis testing on the impact of albuterol on hospitalization rates except to note that such usage is expressly forbidden in the instructions to authors for this and most other high quality medical journals. Shawn Ralston, MD on behalf of the AAP Committee on the Diagnosis and Management of Bronchiolitis Conflict of Interest: None declared Submitted on November 03 2014 The recommendation to not use bronchodilators is not supported by the evidence. November 2 2014 Paul Walsh Dear Editor: We read with interest the current guidelines on the management of bronchiolitis.(1) Here we raise our concern with the recommendation that bronchodilators not be used. The guideline authors imply that our RCT of 703 children with bronchiolitis to supports their assertion that \"clinical scores may vary from between observers\".(1,2) This is a very selective reading of our limitations section. The cited article in fact showed an 18% (aRR 1.18, (95% CI1.02-1.36) relative increase in successful hospital discharges from the emergency department (ED) when albuterol rather than epinephrine was administered.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "17015575-old-60",
+        "text": "Currently, such multicentered studies are being conducted in the United States and Canada on the use of corticosteroids in the emergency department. Future research should include: development of rapid, cost-effective tests for viruses other than RSV that may also play a role in bronchiolitis; studies to determine if there are selected patients who may benefit from bronchodilators or corticosteroids; clinical studies of the target Sp o 2 for the most efficient use of oxygen and oxygen monitoring; development of new therapies including new antiviral medications; continued research into the development of an RSV vaccine; and continued development of immunoprophylaxis that would require fewer doses and decreased cost. SUMMARY This clinical practice guideline provides evidence-based recommendations on the diagnosis and management of bronchiolitis in infants less than 2 years of age. It emphasizes using only diagnostic and management modalities that have been shown to affect clinical outcomes. Bronchiolitis is a clinical diagnosis that does not require diagnostic testing. Many of the commonly used management modalities have not been shown to be effective in improving the clinical course of the illness.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "17015575-old-20",
+        "text": "ge gained from such testing rarely alters management decisions or outcomes for the vast majority of children with clinically diagnosed bronchiolitis. 1 Virologic testing may be useful when cohorting of patients is feasible. Evidence Profile 1a: Diagnosis Aggregate evidence quality: B; diagnostic studies with minor limitations and observational studies with consistent findings Benefit: cost saving, limitation of radiation and blood tests Harm: risk of misdiagnosis Benefits-harms assessment: preponderance of benefit over harm Policy level: recommendation Evidence Profile 1b: Risk Factors Aggregate evidence quality: B; observational studies with consistent findings Benefit: improved care of patients with risk factors for severe disease Harm: increased costs, increased radiation and blood testing Benefits-harms assessment: preponderance of benefit over harm Policy level: recommendation RECOMMENDATION 2a Bronchodilators should not be used routinely in the management of bronchiolitis (recommendation: evidence level B; RCTs with limitations; preponderance of harm of use over benefit) . RECOMMENDATION 2b A carefully monitored trial of α - adrenergic or β - adrenergic medication is an option .",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "25349312-new-11",
+        "text": "to environmental tobacco smoke and smoking cessation when assessing a child for bronchiolitis (Evidence Quality: B; Recommendation Strength: Strong). 13. Clinicians should encourage exclusive breastfeeding for at least 6 months to decrease the morbidity of respiratory infections. (Evidence Quality: B; Recommendation Strength: Moderate Recommendation). 14. Clinicians and nurses should educate personnel and family members on evidence-based diagnosis, treatment, and prevention in bronchiolitis. (Evidence Quality: C; observational studies; Recommendation Strength: Moderate Recommendation). Introduction In October 2006, the American Academy of Pediatrics (AAP) published the clinical practice guideline “Diagnosis and Management of Bronchiolitis.” 1 The guideline offered recommendations ranked according to level of evidence and the benefit-harm relationship. Since completion of the original evidence review in July 2004, a significant body of literature on bronchiolitis has been published. This update of the 2006 AAP bronchiolitis guideline evaluates published evidence, including that used in the 2006 guideline as well as evidence published since 2004. Key action statements (KASs) based on that evidence are provided.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_016",
+    "internal_id": "t1_0064",
+    "question": "According to the 2011 NCCN guideline on cancer cell lung non small, the guidance states: \"The recommended dose for PCI is a total dose of 25 Gy in 10 fractions (using 2.5 Gy/ fraction) or a total dose of 30 Gy in 15 fractions. For patients with extensive-stage SCLC, a total dose of 20 Gy in 5 fractions may be considered.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "The preferred dose is 25 Gy delivered in 10 daily fractions.",
+    "model_answer": "For PCI to the whole brain, the preferred dose is 25 Gy in 10 daily fractions [5]. A shorter course such as 20 Gy in 5 fractions may be appropriate in selected patients with extensive-stage disease [5].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 1.0,
+    "evidence": [
+      {
+        "chunk_id": "21975911-old-87",
+        "text": "s.146 Before the decision is made to administer PCI, a balanced discussion between the patient and phy - sician is necessary. PCI is recommended (category 1) for patients with either limited- or extensive- stage disease who attain a complete or partial re - sponse.146,147 The recommended dose for PCI is a total dose of 25 Gy in 10 fractions (using 2.5 Gy/ fraction) or a total dose of 30 Gy in 15 fractions (see page 1096). 146,147 However, a total dose of 20 Gy in 5 fractions may be considered for patients NCCN Clinical Practice Guidelines in Oncology Small Cell Lung Cancer © JNCCN–Journal of the National Comprehensive Cancer Network | Volume 9 Number 10 | October 2011 1106 with extensive-stage SCLC. 146 PCI should not be given concurrently with systemic chemotherapy because of the increased risk of neurotoxicity. Fa - tigue, headache, and nausea/vomiting are the most common acute toxic effects after PCI. 147,148 Palliative Treatment For patients with localized symptomatic sites of dis - ease (e.g., painful bony lesions, obstructive atelectasis, brain metastases), radiotherapy can provide excellent palliation (see page 1091).149,150 Orthopedic stabiliza- tion may be useful in patients at high risk for fracture.",
+        "year": 2011,
+        "title": "Small cell lung cancer.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "21975911-old-42",
+        "text": "on). The volume of both lungs (total lungs minus the clinical target volume) that receives > 20 Gy (V ) Mean dose to the esophagus should be < 34 Gy. Heart: 60 Gy to < 1/3, 45 Gy to < 2/3, 40 Gy to < 100%. 1-6 7 8-10 12 20 11 13,14 15,16 Normal Tissue Constraints: Normal tissue doses will be dependent on tumor size and location. The following normal tissue constraints from CALGB 30610/ RTOG 0538 protocol should be used as a guide: should be < 40%.A lternatively the mean dose to the total lung volume should be 20 Gy. Prophylactic Cranial Radiotherapy: Parallel opposed fields should be used to encompass the whole brain. The field edges should be at least 1 cm from the outer skull margin. The recommended dose is 25 Gy in 10 fractions or 30 Gy in 15 fractions. For patients with extensive-stage disease, 20 Gy in 5 fractions may be considered. /uni27A4 /uni27A4 /uni27A4 /uni27A4 (http://www.icru.org/index.php?option=com_content&task=view&id=171). PRINCIPLES OF RADIATIONT HERAPY 1 2 3 4 5 8 Turisi AT III, Kim K, Blum R, et al.T wice daily compared with once-daily thoracic radiotherapy in limited small-cell lung cancer treated concurrently with cisplatin and etoposide. N Engl J Med 1999;340:265-271.",
+        "year": 2011,
+        "title": "Small cell lung cancer.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "21975911-old-49",
+        "text": "rom CALGB 30610/ RTOG 0538 protocol should be used as a guide: should be < 40%.A lternatively the mean dose to the total lung volume should be 20 Gy. Prophylactic Cranial Radiotherapy: Parallel opposed fields should be used to encompass the whole brain. The field edges should be at least 1 cm from the outer skull margin. The recommended dose is 25 Gy in 10 fractions or 30 Gy in 15 fractions. For patients with extensive-stage disease, 20 Gy in 5 fractions may be considered. /uni27A4 /uni27A4 /uni27A4 /uni27A4 (http://www.icru.org/index.php?option=com_content&task=view&id=171). PRINCIPLES OF RADIATIONT HERAPY 1 2 3 4 5 8 Turisi AT III, Kim K, Blum R, et al.T wice daily compared with once-daily thoracic radiotherapy in limited small-cell lung cancer treated concurrently with cisplatin and etoposide. N Engl J Med 1999;340:265-271. Schild SE, Bonner JA, Shanahan TG, et al. Long-term results of a phase III trial comparing once-daily radiotherapy with twice-daily radiotherapy in limited- stage small-cell lung cancer. Int J Radiat Oncol Biol Phys 2004;59:943-951. Miller KL, Marks LB, Sibley GS, et al. Routine use of approximately 60 Gy once-daily thoracic irradiation for patients with limited-stage small-cell lung cancer.",
+        "year": 2011,
+        "title": "Small cell lung cancer.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "nccn_cns-new-84",
+        "text": "NCCN©), All rights reserved. NCCN Guidelines® and this illustration may not be reproduced in any form without the express written permission of NCCN. NCCN Guidelines Version 2.2026 Central Nervous System Cancers MS-14 with an initial RT plan to 46 Gy in 2 Gy fractions or 45 to 50.4 Gy in 1.8 fractions, respectively, followed by a boost plan of 14 Gy in 2 Gy fractions or 9 to 14.4 Gy in 1.8 Gy fractions, respectively.153 WHO grade 3 oligodendrogliomas are conventionally treated with the same dose of radiation as WHO grade 3 and 4 IDH-mutant astrocytomas and glioblastoma; however, given the better prognosis in patients with oligodendroglioma, radiation treatments are generally administered in a lower dose per fraction (1.8 Gy/fraction vs. 2.0 Gy/fraction) to theoretically decrease the risk of late side effects. Accordingly, as per trials such as RTOG 9813,68 these gliomas are treated to 50.4 Gy in 1.8 Gy fractions for 28 fractions followed by a five-fraction boost of 1.8 Gy/fraction to a total of 59.4 Gy. Recurrence of glioma can be managed with reirradiation in select scenarios when clinical trial options and systemic therapy options are limited. This can be performed with either hi",
+        "year": 2026,
+        "title": "Central Nervous System Cancers, NCCN Guidelines Version-2026",
+        "rank": 4
+      },
+      {
+        "chunk_id": "nccn_sclc-new-37",
+        "text": "metastases is recommended for all patients regardless of PCI status. • The preferred dose for PCI to the whole brain is 25 Gy in 10 daily fractions. A shorter course (eg, 20 Gy in 5 fractions) may be appropriate in selected patients with extensive-stage disease. In a large randomized trial (PCI 99-01), patients receiving a dose of 36 Gy had higher mortality and higher chronic neurotoxicity compared to patients treated with 25 Gy.47,48 • Neurocognitive function: Increasing age and higher doses are the most predictive factors for development of chronic neurotoxicity. In trial RTOG 0212, 83% of patients >60 years experienced chronic neurotoxicity 12 months after PCI versus 56% of patients <60 years (P = .009).47 PCI is not recommended in patients with poor PS or impaired neurocognitive function.47 The role of PCI in MRI and FDG-PET staged SCLC in patients who are fit with normal neurocognitive function is the subject of ongoing debate, particularly in limited stage, and is being evaluated in the phase III SWOG S1827/MAVERICK trial comparing PCI (active comparator) to MRI surveillance (experimental) in both limited and extensive stage (https:// clinicaltrials.gov/ct2/show/NCT04155034).",
+        "year": 2027,
+        "title": "Small Cell Lung Cancer, NCCN Guidelines Version-2027",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_023",
+    "internal_id": "t1_0059",
+    "question": "According to the 2006 AAP guideline on bronchiolitis clinical diagnosis management practice prevent, the guidance states: \"- Nebulizer treatments (bronchodilators): A carefully monitored trial of α-adrenergic or β-adrenergic medication is an option.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "The recommendations state that these treatments should not be used.",
+    "model_answer": "Bronchodilators should not be used routinely in the management of bronchiolitis [3].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 1.0,
+    "evidence": [
+      {
+        "chunk_id": "17015575-old-21",
+        "text": "ponderance of harm of use over benefit) . RECOMMENDATION 2b A carefully monitored trial of α - adrenergic or β - adrenergic medication is an option . Inhaled bronchodilators should be continued only if there is a documented positive clinical response to the trial using an objective means of evaluation (option: evidence level B; RCTs with limitations and expert opinion; balance of benefit and harm) . The use of bronchodilator agents continues to be controversial. RCTs have failed to demonstrate a consistent benefit from α-adrenergic or β-adrenergic agents. Several studies and reviews have evaluated the use of bronchodilator medications for viral bronchiolitis. A Cochrane systematic review 44 found 8 RCTs involving 394 children. 33 , 45 – 50 Some of the studies included infants who had a history of previous wheezing. Several used agents other than albuterol/salbutamol or epinephrine/adrenaline (eg, ipratropium and metaproterenol). Overall, results of the meta-analysis indicated that, at most, 1 in 4 children treated with bronchodilators might have a transient improvement in clinical score of unclear clinical significance. This needs to be weighed against the potential adverse effects and cost of these agents and the fact that most children treated with bronchodilators will not benefit from their use.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "17015575-old-62",
+        "text": "d routinely in the management of bronchiolitis (recommendation). A carefully monitored trial of α-adrenergic or β-adrenergic medication is an option. Inhaled bronchodilators should be continued only if there is a documented positive clinical response to the trial using an objective means of evaluation (option). Corticosteroid medications should not be used routinely in the management of bronchiolitis (recommendation). Ribavirin should not be used routinely in children with bronchiolitis (recommendation). Antibacterial medications should only be used in children with bronchiolitis who have specific indications of the coexistence of a bacterial infection. When present, bacterial infection should be treated in the same manner as in the absence of bronchiolitis (recommendation). Clinicians should assess hydration and ability to take fluids orally (strong recommendation). Chest physiotherapy should not be used routinely in the management of bronchiolitis (recommendation). Supplemental oxygen is indicated if Sp o 2 falls persistently below 90% in previously healthy infants. If the Sp o 2 does persistently fall below 90%, adequate supplemental oxygen should be used to maintain an Sp o 2 at or above 90%.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "17015575-old-20",
+        "text": "ge gained from such testing rarely alters management decisions or outcomes for the vast majority of children with clinically diagnosed bronchiolitis. 1 Virologic testing may be useful when cohorting of patients is feasible. Evidence Profile 1a: Diagnosis Aggregate evidence quality: B; diagnostic studies with minor limitations and observational studies with consistent findings Benefit: cost saving, limitation of radiation and blood tests Harm: risk of misdiagnosis Benefits-harms assessment: preponderance of benefit over harm Policy level: recommendation Evidence Profile 1b: Risk Factors Aggregate evidence quality: B; observational studies with consistent findings Benefit: improved care of patients with risk factors for severe disease Harm: increased costs, increased radiation and blood testing Benefits-harms assessment: preponderance of benefit over harm Policy level: recommendation RECOMMENDATION 2a Bronchodilators should not be used routinely in the management of bronchiolitis (recommendation: evidence level B; RCTs with limitations; preponderance of harm of use over benefit) . RECOMMENDATION 2b A carefully monitored trial of α - adrenergic or β - adrenergic medication is an option .",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "17015575-old-60",
+        "text": "Currently, such multicentered studies are being conducted in the United States and Canada on the use of corticosteroids in the emergency department. Future research should include: development of rapid, cost-effective tests for viruses other than RSV that may also play a role in bronchiolitis; studies to determine if there are selected patients who may benefit from bronchodilators or corticosteroids; clinical studies of the target Sp o 2 for the most efficient use of oxygen and oxygen monitoring; development of new therapies including new antiviral medications; continued research into the development of an RSV vaccine; and continued development of immunoprophylaxis that would require fewer doses and decreased cost. SUMMARY This clinical practice guideline provides evidence-based recommendations on the diagnosis and management of bronchiolitis in infants less than 2 years of age. It emphasizes using only diagnostic and management modalities that have been shown to affect clinical outcomes. Bronchiolitis is a clinical diagnosis that does not require diagnostic testing. Many of the commonly used management modalities have not been shown to be effective in improving the clinical course of the illness.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "25349312-new-11",
+        "text": "to environmental tobacco smoke and smoking cessation when assessing a child for bronchiolitis (Evidence Quality: B; Recommendation Strength: Strong). 13. Clinicians should encourage exclusive breastfeeding for at least 6 months to decrease the morbidity of respiratory infections. (Evidence Quality: B; Recommendation Strength: Moderate Recommendation). 14. Clinicians and nurses should educate personnel and family members on evidence-based diagnosis, treatment, and prevention in bronchiolitis. (Evidence Quality: C; observational studies; Recommendation Strength: Moderate Recommendation). Introduction In October 2006, the American Academy of Pediatrics (AAP) published the clinical practice guideline “Diagnosis and Management of Bronchiolitis.” 1 The guideline offered recommendations ranked according to level of evidence and the benefit-harm relationship. Since completion of the original evidence review in July 2004, a significant body of literature on bronchiolitis has been published. This update of the 2006 AAP bronchiolitis guideline evaluates published evidence, including that used in the 2006 guideline as well as evidence published since 2004. Key action statements (KASs) based on that evidence are provided.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_028",
+    "internal_id": "t1_0033",
+    "question": "According to the 2001 AASLD guideline on chronic hepatitis, the guidance states: \"The recommended treatment duration for HBeAg-positive chronic hepatitis B depends on the medication used: - For IFN- /H9251, the recommended duration is 16 to 24 weeks. - For lamivudine, the recommended treatment duration is 1 year.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "The recommended treatment duration is a minimum of 1 year (I).",
+    "model_answer": "The recommended treatment duration for HBeAg-positive chronic hepatitis B with IFN-alpha is 16 weeks [1]. The recommended treatment duration for HBeAg-positive chronic hepatitis B with lamivudine is a minimum of 1 year [1].",
+    "abstained": false,
+    "reason": "core_claim_supported",
+    "temporal_fallback": false,
+    "support_ratio": 1.0,
+    "evidence": [
+      {
+        "chunk_id": "14999707-new-16",
+        "text": "If adefovir is used, close monitoring of renal function with testing of blood urea nitrogen and creati- nine every 1 to 3 months should be performed. Treatment should be coordinated with transplant centers. IFN- /H9251 should not be used in patients with decompensated cir- rhosis (II-3). 10. For patients with an inactive HBsAg carrier state, antiviral treatment is not indicated. Dose Regimens 11. IFN- /H9251is administered as subcutaneous injections. A. The recommended IFN-/H9251dose for adults is 5 mil- lion units (MU) daily or 10 MU thrice weekly (I). B. The recommended IFN-/H9251dose for children is 6 MU/m2 thrice weekly with a maximum of 10 MU (I). C. The recommended treatment duration for HBeAg- positive chronic hepatitis B is 16 weeks (I). D. The recommended treatment duration for HBeAg- negative chronic hepatitis B is 12 months (II-3). 12. Lamivudine is administered orally. A. The recommended lamivudine dose for adults with normal renal function and no HIV coinfec- tion is 100 mg daily (I). B. The recommended lamivudine dose for children is 3 mg/kg/d with a maximum of 100 mg/d (I). C. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year (I).",
+        "year": 2004,
+        "title": "Chronic hepatitis B: update of recommendations.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "14999707-new-17",
+        "text": "3 mg/kg/d with a maximum of 100 mg/d (I). C. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year (I). Patients in whom HBeAg seroconversion has occurred should be main- tained on treatment for 3 to 6 months after HBeAg seroconversion is conﬁrmed (two occasions at least 2 months apart) to reduce posttreatment relapse. Treatment may be con- tinued in patients who have not developed HBeAg seroconversion. Treatment may be continued in patients who have breakthrough infection due to lamivudine-resistant mutants as long as beneﬁt to the patient (based on clin- ical assessment, ALT level, and HBV DNA level) is maintained. D. The recommended treatment duration for HBeAg-negative chronic hepatitis B is longer than 1 year, but the optimal duration has not been established (II-3). E. The recommended dose of lamivudine for persons coinfected with HIV is 150 mg twice daily, along with other antiretroviral medications (I). 13. Adefovir is administered orally. A. The recommended adefovir dose for adults with normal renal function is 10 mg daily (I). B. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year.",
+        "year": 2004,
+        "title": "Chronic hepatitis B: update of recommendations.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "14999707-new-18",
+        "text": "with normal renal function is 10 mg daily (I). B. The recommended treatment duration for HBeAg-positive chronic hepatitis B is a mini- mum of 1 year. The beneﬁts versus risks of 860 LOK AND M CMAHON HEPATOLOGY, March 2004 15273350, 2004, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/hep.20110, Wiley Online Library on [02/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License longer duration of treatment are unknown (I). C. The recommended treatment duration for HBeAg-negative chronic hepatitis B is longer than 1 year. Longer duration of treatment is likely necessary for sustained response, but the optimal duration of treatment and the beneﬁts versus risks of longer duration of treatment remain to be determined (I). D. The recommended treatment duration for pa- tients with lamivudine-resistant mutants has not been determined. Long-term treatment is re- quired particularly for patients with decom- pensated cirrhosis or allograft infection. For patients with compensated liver disease, there appears to be no advantage to continuing lamivudine therapy in patients switched to ad- efovir but an overlap period of 2–3 months is advisable to minimize the risk of hepatitis ﬂares during the transition (III).",
+        "year": 2004,
+        "title": "Chronic hepatitis B: update of recommendations.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "11732013-old-61",
+        "text": "dhigh-dose IFN- /H9251.227 Lamivudine has been evaluated in a small number of pa- tients and found to be ineffective in inhibiting HDV replica- tion. 228 Based on available data, high-dose IFN-/H9251(9 MU 3 times a week)for1yearappearstohavelong-termbeneﬁcialeffectsin patients with chronic hepatitis D. Because of the rarity of hepatitis D, patients with chronic hepatitis D should be re- ferredtospecializedcentersfortreatment. RecommendationsfortheTreatmentofChronicHepatitisB: Who totreatandwhattreatmenttouse(Table8): Currenttherapyof chronichepatitisBhaslimitedlong-termefﬁcacy.Thus,care- fulbalanceofpatient’sage,severityofliverdisease,likelihood ofresponse,andpotentialadverseeventsandcomplicationsis neededbeforetreatmentisinitiated.Exceptforpatientswith decompensatedcirrhosis,eitherIFN- /H9251orlamivudinemaybe usedasinitialtherapy.TheadvantagesofIFN- /H9251includeﬁnite duration of treatment and lack of resistant mutants. The dis- advantagesofIFN- /H9251arethecostsandsideeffects.Lamivudine is more economical (if given for 1 year only) and well toler- atedbutthedurabilityofresponseandthelong-termclinical signiﬁcanceoftheresistantmutantsareuncertain. 1. PatientswithHBeAg-positivechronichepatitisB a.",
+        "year": 2001,
+        "title": "Chronic hepatitis B.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "11732013-old-41",
+        "text": "usinjec- tions. The recommended dose for adults is 5 MU daily or 10 MU thrice weekly and for children 6 MU/m 2 thrice weekly with a maximum of 10 MU. The recommended duration of treatmentforpatientswithHBeAgpositivechronichepatitisB is16to24weeks.Thereareverylittledataonlongercourses oftreatmentinpatientswithHBeAg-positivechronichepatitis B. 168-170 One study found that the response was similar in patients who received 12 versus 24 weeks of IFN-/H9251.169 An- other study reported that among patients who have not clearedHBeAgafter16weeksofIFN- /H9251,thoserandomizedto continue treatment until week 32 had signiﬁcantly higher rates of HBeAg clearance compared with those who stopped treatment. 170 CurrentdatasuggestthatpatientswithHBeAg- negative chronic hepatitis B should be treated for at least 12 monthsbutitisnotcleariflongerdurationoftreatmentwill increasetherateofsustainedresponse. Prednisone Priming.Therationaleforadministeringataper- ing course of steroids prior to antiviral therapy (prednisone priming) is that recovery of immune function following ste- roidwithdrawalmaybebeneﬁcialparticularlyifthisistimed with the initiation of IFN- /H9251therapy. A meta-analysis of 7 randomizedtrialsofIFN- /H9251withorwithoutprednisoneprim- ing in 376 patients with HBeAg-positive chronic hepatitis failedtoshowasigniﬁcantbeneﬁtofsteroidpretreatment.",
+        "year": 2001,
+        "title": "Chronic hepatitis B.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_003",
+    "internal_id": "t1_0032",
+    "question": "According to the 2006 AAP guideline on bronchiolitis clinical diagnosis management practice prevent, the guidance states: \"Palivizumab prophylaxis should be considered for infants and children younger than 24 months of age with chronic lung disease (CLD) of prematurity who have required medical therapy (supplemental oxygen, bronchodilator or diuretic or corticosteroid therapy)\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "Prophylaxis should be administered to infants and children younger than 12 months who require more than 21% oxygen for 28 days beginning at birth.",
+    "model_answer": "No; the latest recommendation is that palivizumab prophylaxis should be administered to infants and children younger than 12 months who develop chronic lung disease of prematurity, defined as a requirement for 28 days of more than 21% oxygen beginning at birth [2].",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "17015575-old-43",
+        "text": "dose administered intramuscularly (recommendation: evidence level C; observational studies and expert opinion; preponderance of benefit over cost) . The 2006 Report of the Committee on Infectious Disease ( Red Book ) included the following recommendations for the use of palivizumab 136 : Palivizumab prophylaxis should be considered for infants and children younger than 24 months of age with chronic lung disease of prematurity who have required medical therapy (supplemental oxygen, bronchodilator or diuretic or corticosteroid therapy) for CLD within 6 months before the start of the RSV season. Patients with more severe CLD who continue to require medical therapy may benefit from prophylaxis during a second RSV season. Data are limited regarding the effectiveness of palivizumab during the second year of life. Individual patients may benefit from decisions made in consultation with neonatologists, pediatric intensivists, pulmonologists, or infectious disease specialists. Infants born at 32 weeks of gestation or earlier may benefit from RSV prophylaxis, even if they do not have CLD. For these infants, major risk factors to consider include their gestational age and chronologic age at the start of the RSV season.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "25349312-new-64",
+        "text": "n before 29 weeks, 0 days’ gestation, except for infants who qualify on the basis of congenital heart disease or chronic lung disease of prematurity. Data show that infants born at or after 29 weeks, 0 days’ gestation have an RSV hospitalization rate similar to the rate of full-term infants. 11 , 198 Infants with a gestational age of 28 weeks, 6 days or less who will be younger than 12 months at the start of the RSV season should receive a maximum of 5 monthly doses of palivizumab or until the end of the RSV season, whichever comes first. Depending on the month of birth, fewer than 5 monthly doses will provide protection for most infants for the duration of the season. Congenital Heart Disease Despite the large number of subjects enrolled, little benefit from palivizumab prophylaxis was found in the industry-sponsored cardiac study among infants in the cyanotic group (7.9% in control group versus 5.6% in palivizumab group, or 23 fewer hospitalizations per1000 children; P = .285). 197 In the acyanotic group (11.8% vs 5.0%), there were 68 fewer RSV hospitalizations per 1000 prophylaxis recipients ( P = .003). 197 , 199 , 200 Chronic Lung Disease of Prematurity Palivizumab prophylaxis should be administered to infants and children younger than 12 months who develop chronic lung disease of prematurity, defined as a requirement for 28 days of more than 21% oxygen beginning at birth.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "17015575-old-48",
+        "text": "substantially more than 20 weeks of protective serum antibody concentrations for most of the RSV season, even with variation in season onset and end. Changes from this recommendation of 5 monthly doses require careful consideration of the benefits and costs. Children who are 24 months of age or younger with hemodynamically significant cyanotic and acyanotic congenital heart disease will benefit from palivizumab prophylaxis. Decisions regarding prophylaxis with palivizumab in children with congenital heart disease should be made on the basis of the degree of physiologic cardiovascular compromise. Children younger than 24 months of age with congenital heart disease who are most likely to benefit from immunoprophylaxis include: • Infants who are receiving medication to control congestive heart failure• Infants with moderate to severe pulmonary hypertension• Infants with cyanotic heart disease Results from 2 blinded, randomized, placebo-controlled trials with palivizumab involving 2789 infants and children with prematurity, CLD, or congenital heart disease demonstrated a reduction in RSV hospitalization rates of 39% to 78% in different groups. 137 , 138 Results from postlicensure observational studies suggest that monthly immunoprophylaxis may reduce hospitalization rates to an even greater extent than that described in the prelicensure clinical trials.",
+        "year": 2006,
+        "title": "Diagnosis and management of bronchiolitis.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "25349312-new-65",
+        "text": "nger than 12 months who develop chronic lung disease of prematurity, defined as a requirement for 28 days of more than 21% oxygen beginning at birth. If a child meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season, monthly prophylaxis should be administered for the remainder of the season. Number of Doses Community outbreaks of RSV disease usually begin in November or December, peak in January or February, and end by late March or, at times, in April. 4 Figure 1 shows the 2011–2012 bronchiolitis season, which is typical of most years. Because 5 monthly doses will provide more than 24 weeks of protective serum palivizumab concentration, administration of more than 5 monthly doses is not recommended within the continental United States. For infants who qualify for 5 monthly doses, initiation of prophylaxis in November and continuation for a total of 5 doses will provide protection into April. 201 If prophylaxis is initiated in October, the fifth and final dose should be administered in February, and protection will last into March for most children.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "25349312-new-66",
+        "text": "phylaxis is initiated in October, the fifth and final dose should be administered in February, and protection will last into March for most children. Second Year of Life Because of the low risk of RSV hospitalization in the second year of life, palivizumab prophylaxis is not recommended for children in the second year of life with the following exception. Children who satisfy the definition of chronic lung disease of infancy and continue to require supplemental oxygen, chronic corticosteroid therapy, or diuretic therapy within 6 months of the onset of the second RSV season may be considered for a second season of prophylaxis. Other Conditions Insufficient data are available to recommend routine use of prophylaxis in children with Down syndrome, cystic fibrosis, pulmonary abnormality, neuromuscular disease, or immune compromise. Down Syndrome Routine use of prophylaxis for children in the first year of life with Down syndrome is not recommended unless the child qualifies because of cardiac disease or prematurity. 202 Cystic Fibrosis Routine use of palivizumab prophylaxis in patients with cystic fibrosis is not recommended. 203 , 204 Available studies indicate the incidence of RSV hospitalization in children with cystic fibrosis is low and unlikely to be different from children without cystic fibrosis.",
+        "year": 2014,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_010",
+    "internal_id": "t1_0027",
+    "question": "According to the 2003 IDSA guideline on acquired adults community consensus management pneumonia tho, the guidance states: \"The committee recommends diagnostic testing for Legionella species for any patient hospitalized with enigmatic pneumonia (C-II).\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "Diagnostic testing is strongly encouraged whenever the result is likely to change individual antibiotic management or for patients in whom the diagnostic yield is thought to be greatest.",
+    "model_answer": "The latest supported recommendation is to ensure Legionella species coverage for all patients admitted to the ICU.",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "14614663-old-64",
+        "text": "ex- pensive, and there are no FDA-cleared reagents. The 2 recom- mended tests are the urinary antigen assay and culture of res- piratory secretions. The urinary antigen assay for Legionella pneumophila serogroup 1 is not technically demanding and re- liably and rapidly detects up to 80%–95% of community- acquired cases of legionnaires’ disease, but it is substantially less sensitive for nosocomial cases because of frequent involvement of serogroups other than serogroup 1 [60]. Culture on selective media detects all but very rare strains but is technically de- manding and requires 3–7 days [58, 67]. T esting for Legionella species is appropriate for any patient hospitalized with enigmatic pneumonia; testing is recommended for patients with enigmatic pneumonia sufﬁciently severe to require hospitalization in an ICU, pneumonia in a compromised host, in the presence of an epidemic, and failure to respond to treatment with a b-lactam. It should also be emphasized that no laboratory test for legion- naires’ disease detects all patients with the disease. In the ap- propriate clinical and epidemiologic settings, therapy for legion- naires’ disease should be given or continued even if the results of Legionella-speciﬁc tests are negative [58, 67].",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "14614663-old-61",
+        "text": "es to consider include the patient’s age and any comorbid conditions, as well as the clinical, bacteriological, and radiographic response to therapy. If a single agent is to be used, the committee believes that bacteremic pneumococcal pneumonia should be treated with penicillin G or ampicillin if the pathogen is penicillin suscep- tible, and it should be treated with cefotaxime, ceftriaxone, a respiratory ﬂuoroquinolone, or other agent indicated by in vitro testing, if the pathogen is penicillin resistant. SPECIAL CONSIDERATIONS: UPDATE ON LEGIONNAIRES’ DISEASE Recommendation 1. Preferred diagnostic tests are the urinary antigen assay and culture of respiratory secretions on selective media (A-II). Recommendation 2. T esting for Legionella species is ap- propriate for any patient hospitalized with enigmatic pneu- monia (C-II). This test is recommended in patients with en- igmatic pneumonia sufﬁciently severe to require care in the ICU, in the presence of an epidemic, or if there is failure to respond to a b-lactam (A-III). Recommendation 3. Treatment for legionnaires’ disease is appropriate when there is epidemiologic evidence of this dis- ease, despite negative diagnostic test results (B-III).",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "14614663-old-31",
+        "text": "expertise (B-III). Testing of induced sputum has established merit only for detection of Mycobacterium tuberculosis and Pneumo- cystis carinii (A-I). Recommended agent-speciﬁc tests: Legionella: T esting forLegionella species is appropriate for any patient hospitalized with enigmatic pneumonia (C-II). This test is recommended for patients with enigmatic pneumonia sufﬁciently severe to require care in the intensive care unit, in the presence of an epidemic, or failure to respond to a b-lactam (A-III). Chlamydophilia pneumoniae: Acceptable diagnostic methods for C. pneumoniae pulmonary infections are the demonstration of a 4-fold increase in IgG titer or single IgM titer of /H110911:16 using a microimmunoﬂuorescence serologic test or isolation in tissue culture or a PCR assay of respiratory secretions using reagents that satisfy optimal criteria for validation (B-III). Streptococcus pneumoniae: Standard methods are blood culture and sputum for Gram stain and culture (B-II). The pneumococcal uri- nary antigen assay is an acceptable test to augment the standard diagnostic methods of blood culture and sputum Gram stain and culture, with the potential advantage of rapid results similar to those for sputum Gram stain (B-II).",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "17278083-new-117",
+        "text": "(Suppl 2) • S65 acquired pneumonia severity on presentation to hospital: an inter- national derivation and validation study. Thorax 2003; 58:377–82. 46. Marrie TJ, Durant H, Y ates L. Community-acquired pneumonia re- quiring hospitalization: 5-year prospective study. Rev Infect Dis 1989; 11:586–99. 47. Ortqvist A, Hedlund J, Grillner L, et al. Aetiology, outcome and prognostic factors in community-acquired pneumonia requiring hos- pitalization. Eur Respir J 1990; 3:1105–13. 48. Porath A, Schlaeffer F, Lieberman D. Appropriateness of hospitali- zation of patients with community-acquired pneumonia. Ann Emerg Med 1996; 27:176–83. 49. Auble TE, Y ealy DM, Fine MJ. Assessing prognosis and selecting an initial site of care for adults with community-acquired pneumonia. Infect Dis Clin North Am 1998; 12:741–59, x. 50. Y ealy DM, Auble TE, Stone RA, et al. Effect of increasing the intensity of implementing pneumonia guidelines: a randomized, controlled trial. Ann Intern Med 2005; 143:881–94. 51. Neill AM, Martin IR, Weir R, et al. Community acquired pneumonia: aetiology and usefulness of severity criteria on admission. Thorax 1996; 51:1010–6. 52. Dean NC. Use of prognostic scoring and outcome assessment tools in the admission decision for community-acquired pneumonia.",
+        "year": 2007,
+        "title": "Infectious Diseases Society of America/American Thoracic Society consensus guidelines on the management of community-acquired pneumonia in adults.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "17278083-new-69",
+        "text": "ases, in con- junction with case series and retrospective analyses of cohorts with severe CAP . For all patients admitted to the ICU, coverage for S. pneu- moniae and Legionella species should be ensured [78, 230] by using a potent antipneumococcal b-lactam and either a mac- rolide or a ﬂuoroquinolone. Therapy with a respiratory ﬂuo- roquinolone alone is not established for severe CAP [229], and, if the patient has concomitant pneumococcal meningitis, the efﬁcacy of ﬂuoroquinolone monotherapy is uncertain. In ad- dition, 2 prospective observational studies [231, 232] and 3 retrospective analyses [233–235] have found that combination therapy for bacteremic pneumococcal pneumonia is associated with lower mortality than monotherapy. The mechanism of this beneﬁt is unclear but was principally found in the patients with the most severe illness and has not been demonstrated in nonbacteremic pneumococcal CAP studies. Therefore, com- bination empirical therapy is recommended for at least 48 h or until results of diagnostic tests are known. In critically ill patients with CAP , a large number of micro- organisms other than S. pneumoniae and Legionella species must be considered. A review of 9 studies that included 890 patients with CAP who were admitted to the ICU demonstrates that the most common pathogens in the ICU population were (in descending order of frequency) S.",
+        "year": 2007,
+        "title": "Infectious Diseases Society of America/American Thoracic Society consensus guidelines on the management of community-acquired pneumonia in adults.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_018",
+    "internal_id": "t1_0041",
+    "question": "According to the 2003 IDSA guideline on acquired adults community consensus management pneumonia tho, the guidance states: \"For outpatients with comorbidities (such as COPD, diabetes, renal or congestive heart failure, or malignancy) who have not been previously treated with antibiotics, an advanced macrolide (such as azithromycin or clarithromycin) or a respiratory\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "A respiratory fluoroquinolone (moxifloxacin, gemifloxacin, or levofloxacin [750 mg]) (strong recommendation; level I evidence) or a b-lactam plus a macrolide (strong recommendation; level I evidence).",
+    "model_answer": "The 2003 guideline listed an advanced macrolide or a respiratory fluoroquinolone for outpatients with comorbidities and no recent antibiotic therapy [2]. The 2007 guideline states that azithromycin is preferred for outpatients with comorbidities such as COPD [3]. The 2007 guideline states that monotherapy with a macrolide is not recommended for patients with a significant risk of DRSP infection [3].",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "14614663-old-96",
+        "text": ". Why is this? There are a number of possible answers. First of all, mortality may be a relatively insensitive measure of the impact of resis- tance. Also, to detect treatment failures, one would have to use monotherapy with a drug to which the etiologic agent is known to be resistant. In support of the IDSA approach is the relatively small num- ber of reported failures and the fact that, when patients such as those described by Kelley et al. [151] and Lonks et al. [152] were hospitalized and treated with a b-lactam and a macrolide, they all survived. What then is the role for macrolides in 2003? For outpatients, we believe that, for those who have previously been healthy and who have not been treated with antibiotics for any reason within the preceding 3 months, a macrolide alone is adequate (table 1). An advanced macrolide, such as azithromycin or clarithromycin, may be used alone for patients with comor- bidities, such as chronic obstructive pulmonary disease, dia- betes, renal or congestive heart failure, or malignancy, who have not been previously treated with antibiotics. For selected out- patients and inpatients, it is clear that, given together with a b-lactam, the macrolides still play an important role.",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "14614663-old-4",
+        "text": "antibiotic therapyb A respiratory ﬂuoroquinolone c alone, an advanced macrolide d plus high-dose amoxi- cillin,e or an advanced macrolide plus high-dose amoxicillin-clavulanate f Comorbidities (COPD, diabetes, renal or conges- tive heart failure, or malignancy) No recent antibiotic therapy An advanced macrolide d or a respiratory ﬂuoroquinolone Recent antibiotic therapy A respiratory ﬂuoroquinolone c alone or an advanced macrolide plus a b-lactamg Suspected aspiration with infection Amoxicillin-clavulanate or clindamycin Inﬂuenza with bacterial superinfection A b-lactamg or a respiratory ﬂuoroquinolone Inpatient Medical ward No recent antibiotic therapy A respiratory ﬂuoroquinolone alone or an advanced macrolide plus a b-lactamh Recent antibiotic therapy An advanced macrolide plus a b-lactam or a respiratory ﬂuoroquinolone alone (regimen selected will depend on nature of recent antibiotic therapy) ICU Pseudomonas infection is not an issue A b-lactamh plus either an advanced macrolide or a respiratory ﬂuoroquinolone Pseudomonas infection is not an issue but patient has a b-lactam allergy A respiratory ﬂuoroquinolone, with or without clindamycin Pseudomonas infection is an issue i E",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "17278083-new-64",
+        "text": "d the atypical pathogens. This class includes the erythromycin-type agents (including dir- ithromycin), clarithromycin, and the azalide azithromycin. Al- though the least expensive, erythromycin is not often used now, because of gastrointestinal intolerance and lack of activity against H. inﬂuenzae. Because of H. inﬂuenzae, azithromycin is preferred for outpatients with comorbidities such as COPD. Numerous randomized clinical trials have documented the efﬁcacy of clarithromycin and azithromycin as monotherapy for outpatient CAP , although several studies have demonstrated that clinical failure can occur with a resistant isolate. When such patients were hospitalized and treated with a b-lactam and a macrolide, however, all survived and generally recovered with- out signiﬁcant complications [188, 189]. Most of these patients had risk factors for which therapy with a macrolide alone is not recommended in the present guidelines. Thus, for patients with a signiﬁcant risk of DRSP infection, monotherapy with a macrolide is not recommended. Doxycycline is included as a cost-effective alternative on the basis of in vitro data indicating effectiveness equivalent to that of erythromycin for pneumo- coccal isolates.",
+        "year": 2007,
+        "title": "Infectious Diseases Society of America/American Thoracic Society consensus guidelines on the management of community-acquired pneumonia in adults.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "14614663-old-93",
+        "text": "mended after 5 years for persons with immune system disorders and for persons aged 165 years whose ﬁrst dose was received before the age of 65 years. The efﬁcacy of revaccination is unknown. A recent model suggested that it may be cost-effective to vaccinate all adults aged /H1109150 years, especially African American persons and those with comorbid conditions [136]. The ACIP is considering changes to the vaccine recommendations that would include vaccinating all adults aged/H1109150 years and listing smokers among those with chronic illnesses who should be vaccinated at an earlier age. UPDATE ON MACROLIDES Recommendation 1. A macrolide is recommended as mono- therapy for selected outpatients, such as those who were pre- viously healthy and not recently treated with antibiotics (A-I). Recommendation 2. A macrolide plus a b-lactam is rec- ommended for initial empiric treatment of outpatients in whom resistance is an issue and for hospitalized patients (A-I). Comment. The macrolides constitute one of the most pop- ular and long-standing classes of antibiotics in clinical use. The class includes 3 drugs in North America: erythromycin, azith- romycin, and clarithromycin and has played a signiﬁcant role in the management of CAP because of its activity against S.",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "14614663-old-3",
+        "text": "xt CAP treatment guidelines. UPDATE ON THE INITIAL SITE OF TREATMENT DECISION Recommendation 1. The initial site of treatment should be based on a 3-step process: (1) assessment of preexisting conditions that compromise safety of home care; (2) calculation of the pneumonia PORT (Pneu- monia Outcomes Research T eam) Severity Index (PSI) with recommendation for home care for risk classes I, II, and III; and (3) clinical judgment (A-II). Recommendation 2. For discharge criteria, during the 24 h prior to discharge to the home, the patient should have no more than 1 of the following charac- teristics (unless this represents the baseline status): tem- Downloaded from https://academic.oup.com/cid/article/37/11/1405/370614 by guest on 05 July 2026 1406 • CID 2003:37 (1 December) • Mandell Table 1. Initial empiric therapy for suspected bacterial community-acquired pneumonia (CAP) in immunocompetent adults. Patient variable Preferred treatment options Outpatient Previously healthy No recent antibiotic therapy A macrolide a or doxycycline Recent antibiotic therapyb A respiratory ﬂuoroquinolone c alone, an advanced macrolide d plus high-dose amoxi- cillin,e or an advanced macrolide plus high-d",
+        "year": 2003,
+        "title": "Update of practice guidelines for the management of community-acquired pneumonia in immunocompetent adults.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_033",
+    "internal_id": "t1_0058",
+    "question": "According to the 2009 AACE guideline on bariatric cosponsored metabolic nonsurgical nutritional obes, the guidance states: \"During the first postoperative year, patients need to have follow-up visits every 2–4 weeks until a satisfactorily stable optimal zone adjustment level is achieved. Additionally, patients with LAGB should have follow-up examinations every year indefinitely.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "LAGB patients should have at least 7 follow-up visits per year and at least 13 visits over 2 years to avoid less weight loss (% excess BMI loss and EBW).",
+    "model_answer": "No; the latest 2013 guideline supports at least 13 follow-up visits in 2 years for LAGB patients and at least 7 follow-up visits per year for LAGB patients.",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "19319140-old-195",
+        "text": "ted data involving patients undergoing an LAGB procedure, EBW loss was compa- rable between those who ate sweets and those who did not (467 (EL 3)). In general, the bariatric surgery patient should adhere to recommendations for a healthful lifestyle, including increased consumption of fresh fruits and vegetables, limitation of foods high in saturated fats, reduction of stress, and participation in exercise ≥30 min a day to achieve optimal body weight. Increased physical activity was found to improve body composition in bari- atric surgery patients, as measured by bioelectrical impedance analysis (468 (EL 3)). Knowledge and experience are needed for appropriate LAGB adjustment. During the first postoperative year, regu- lar consultations for advice and adjustments are critical in providing good weight loss (469 (EL 3)). Patients need to have follow-up visits every 2–4 weeks until a satisfactorily stable optimal zone adjustment level is achieved (470 (EL 4), 471 (EL 3)). Patients with LAGB should have follow-up examina- tions every year indefinitely. There is a slow diffusion from all bands, which will cause a gradual reduction in restriction over many months to years (472 (EL 3)). Adjustments for special 1930739x, 2009, S1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1038/oby.2009.28, Wiley Online Library on [04/07/2026].",
+        "year": 2009,
+        "title": "American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "23529939-new-76",
+        "text": "; 261 [EL 2, PCS]) and patients in these higher risk categories may benefit from routine postoperative CK testing (316 [EL 1, RCT]; 317 [EL 2, PCS]). Q6. How can optimal follow-up of bariatric sur- gery be achieved? R42(78-83/85/88). Adherence with follow-up visits (missing <25% of appointments, cf. >25%) was associated with greater loss of EBW for LAGB but not RYGB patients (318 [EL 3, SS]). This cor- roborated findings by Shen et al. (319 [EL 3, SS]) that the associa- tion of follow- up frequency impacted weight loss success to a greater degree in LAGB patients, compared with RYGB patients. Dixon et al. (320 [EL 3, SS]) found that a follow-up frequency less than 13 times in 2 years for LAGB patients, especially males, was associated with less weight loss (% excess BMI loss); similar find- ings were noted when patients were motivated by appearance (espe- cially young females) but there were no associations with ‘‘readi- ness-to-change.’’ In another retrospective review of LAGB patients, Weichman et al. (321 [EL 3, SS]) found that <7 follow-up visits per year was associated with less loss of EBW than with /C21 7 follow- up visits per year. Binge eating disorder (BED) and grazing are associated with inad- equate weight loss or weight regain after RYGB (322 [EL 3, SS]).",
+        "year": 2013,
+        "title": "Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient--2013 update: cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "19319140-old-190",
+        "text": "ircumstances, including major surgical procedures, intercur - rent illness, pregnancy, and remote travel, can be beneficial (243 (EL 2), 470 (EL 4)). The frequency of follow-up visits proposed varies among surgeons. Most surgeons agree on the need for frequent visits during the first year after bariatric surgery when rapid changes are occurring, usually within 2 weeks after surgery, at 6 months, and at 12 months postoperatively. After the first year, despite the absence of clinically evident complications, annual follow-up vis- its should always be encouraged, even after intestinal adaptation has occurred (140 (EL 4), 330 (EL 4)). The outcomes that should be evaluated routinely include initial weight loss, maintenance of weight loss, nutritional status including micronutrient blood levels, comorbidities, and psychosocial status (331 (EL 4)). Typically, the perioperative management of the bariatric surgery patient is multidisciplinary, and patients can be over - whelmed with the magnitude of postoperative follow-up visits and the number of physicians including covering physicians as well as physician-extenders and nutritionists. The bariatric sur- geon, the obesity specialist, and the team’s registered dietitian generally function as the primary caregivers postoperatively.",
+        "year": 2009,
+        "title": "American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "23529939-new-0",
+        "text": "Clinical Practice Guidelines for the Perioperative Nutritional, Metabolic, and Nonsurgical Support of the Bariatric Surgery Patient—2013 Update: Cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery* Jeffrey I. Mechanick, M.D. 1, Adrienne Youdim, M.D. 2, Daniel B. Jones, M.D., M.S. 3, W. Timothy Garvey, M.D. 4, Daniel L. Hurley, M.D. 5, M. Molly McMahon, M.D. 5, Leslie J. Heinberg, Ph.D. 6, Robert Kushner, M.D. 7, Ted D. Adams, Ph.D., M.P.H. 8, Scott Shikora, M.D. 9, John B. Dixon, M.B.B.S., Ph.D. 10 and Stacy Brethauer, M.D. 11 Abstract: The development of these updated guidelines was commissioned by the AACE, TOS, and ASMBS Board of Directors and adheres to the AACE 2010 protocol for standardized production of clinical practice guidelines (CPG). Each recommendation was re-evaluated and updated based on the evidence and subjective factors per protocol. Examples of expanded topics in this update include: the roles of sleeve gastrectomy, bariatric surgery in patients with type-2 diabetes, bariatric surgery for patients with mild obesity, copper deficiency, informed consent, and behavioral issues. There are 74 recommendations (of which 56 are revised and 2 are new) in this 2013 update, compared with 164 original recommendations in 2008.",
+        "year": 2013,
+        "title": "Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient--2013 update: cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "23529939-new-5",
+        "text": "ychological co-morbidity. Indeed, obesity is not only a chronic medical condition but should be regarded as a bona fide disease state (3 [EL 4, NE]). Nonsurgical management can effectively induce 5%-10% weight loss and improve health in severely obese individuals (4 [EL 1, RCT]) resulting in cardiometabolic benefit. Bariatric surgery procedures are indicated for patients with clinically severe obesity. Currently, these procedures are the most successful and durable treatment for obesity. Furthermore, although overall obesity rates and bariatric surgery procedures have plateaued in the United States, rates of severe obesity are still increasing and now there are approximately 15 million people in the United States with a BMI /C21 40 kg/m 2 (1 [EL 3, SS]; 5 [EL 3, SS]). Only 1% of the clinically eligible population receives surgical treatment for obesity (6 [EL 3, SS]). Given the potentially increased need for bariatric surgery as a treatment for obesity, it is apparent that clinical practice guidelines (CPG) on the subject keep pace and are kept current. Since the 2008 TOS/ASMBS/AACE CPG for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric sur- gery patient (7 [EL 4; CPG]), significant data have emerged regard- ing a broader range of available surgeries for the treatment of obe- sity.",
+        "year": 2013,
+        "title": "Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient--2013 update: cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_035",
+    "internal_id": "t1_0024",
+    "question": "According to the 2024 ADA guideline on management obesity prevention standards treatment weight, the guidance states: \"Obesity-related anthropometric measurements should be monitored at least annually to inform treatment considerations.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "Monitor at least annually, increasing to at least every 3 months during active weight management treatment (Grade E).",
+    "model_answer": "Yes. The latest 2026 guideline retains monitoring of obesity-related anthropometric measurements at least annually to inform treatment considerations, and it adds more frequent monitoring during active weight management treatment.",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "41358882-new-3",
+        "text": "s, including person-first language (e.g., “person with obesity” rather than “obese person” and “person with diabetes” rather than “diabetic person”). E 8.2a Screen for overweight and obesity using BMI annually. To confirm excess adiposity, additional assessments of body fat using anthropometric assessments (e.g., waist-to-hip ratio) or direct measurements (e.g., dual-energy X-ray absorptiometry, bioelectrical impedance analysis) could be considered where available/feasible. E 8.2b Monitor obesity-related anthropometric measurements at least annually to inform treatment considerations. During active weight management treatment, increase monitoring to at least every 3 months. E 8.3 Accommodations should be made to provide privacy during anthropometric measurements. E 8.4 In people with type 2 diabetes and overweight or obesity, weight management should represent a primary goal of treatment along with glycemic management. A 8.5 Provide weight management treatment, aiming for any magnitude of weight loss. Weight loss of 5–7% of baseline weight improves glycemia and other intermediate cardiovascular risk factors. A Sustained loss of >10% of body weight usually confers greater benefits, including disease-modifying effects and possible remission of type 2 diabetes A and may improve long-term cardiovascular outcomes and mortality.",
+        "year": 2026,
+        "title": "8. Obesity and Weight Management for the Prevention and Treatment of Diabetes: Standards of Care in Diabetes-2026.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "38078578-old-7",
+        "text": "c measurements should be performed at least annually to aid the diagnosis of obesity and to monitor its progression and re- sponse to treatment (33). Clinical consider- ations, such as the presence of comorbid heart failure or unexplained weight change, may warrant more frequent evaluation (34,35). If such measurements are ques- tioned or declined by the individual, the practitioner should be mindful of possible prior stigmatizing experiences and query for concerns, and the value of monitoring should be explained as a part of the medi- cal evaluation process that helps to inform treatment decisions (36,37). Accommoda- tions should be made to ensure privacy during weighing and other anthropometric measurements, particularly for those indi- viduals who report or exhibit a high level of disease-related distress or dissatisfaction. Anthropometric measurements should be performed and reported nonjudgmentally; such information should be regarded as sensitive health information. Health care professionals should advise individuals with overweight or obesity and those with increasing weight trajectories that, in general, greater fat accumulation increases the risk of diabetes, cardiovascu- lar disease, and all-cause mortality and has multiple adverse health and quality of life consequences.",
+        "year": 2024,
+        "title": "8. Obesity and Weight Management for the Prevention and Treatment of Type 2 Diabetes: Standards of Care in Diabetes-2024.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "41358882-new-8",
+        "text": "ty. More frequent assessments (at least every 3 months) should be undertaken to monitor response to treatment during active weight management ( 36 ). Clinical considerations, such as the presence of comorbid heart failure or unexplained weight change, may warrant more frequent evaluation ( 37 , 38 ). If such measurements are questioned or declined by the individual, the health care professional should be mindful of possible prior stigmatizing experiences and query for concerns, and the value of monitoring should be explained as a part of the medical evaluation process that helps to inform treatment decisions ( 39 , 40 ). Accommodations should be made to ensure privacy during weighing and other anthropometric measurements, particularly for those individuals who report or exhibit a high level of disease-related distress or dissatisfaction. Anthropometric measurements should be performed and reported nonjudgmentally; such information should be regarded as sensitive health information. Health care professionals should advise individuals with overweight or obesity and those with increasing weight trajectories that, in general, greater fat accumulation increases the risk of diabetes, cardiovascular disease, and all-cause mortality and has multiple adverse health and quality of life consequences.",
+        "year": 2026,
+        "title": "8. Obesity and Weight Management for the Prevention and Treatment of Diabetes: Standards of Care in Diabetes-2026.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "38078578-old-3",
+        "text": "onal Practice Committee. 8. Obesity and weight management for the prevention and treatment of type 2 diabetes: Standards of Care in Diabetes — 2024 . Diabetes Care 2024;47 (Suppl. 1):S145–S157 © 2023 by the American Diabetes Association. Readers may use this article as long as the work is properly cited, the use is educational and not for pro ﬁt, and the work is not altered. More information is available at https://www .diabetesjournals.org/journals/pages/license. 8. OBESITY AND WEIGHT MANAGEMENT Diabetes Care Volume 47, Supplement 1, January 2024 S145 Downloaded from http://diabetesjournals.org/care/article-pdf/47/Supplement_1/S145/740333/dc24s008.pdf by guest on 02 July 2026 8.2a To support the diagnosis of obesity, measure height and weight to calculate BMI and perform addi- tional measurements of body fat distri- bution, like waist circumference, waist- to-hip ratio, and/or waist-to-height ratio. E 8.2b Monitor obesity-related anthropo- metric measurements at least annually to inform treatment considerations.E 8.3 Accommodations should be made to provide privacy during anthropo- metric measurements. E 8.4 In people with type 2 diabetes and overweight or obesity, weight manage- ment should represent a primary goal of treatment along with glycemic man- agement.A 8.5 People with diabetes and over- weight or obesity may bene ﬁtf r o m any magnitude of weight loss.",
+        "year": 2024,
+        "title": "8. Obesity and Weight Management for the Prevention and Treatment of Type 2 Diabetes: Standards of Care in Diabetes-2024.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "41358882-new-7",
+        "text": "l public. Health care professionals are strongly encouraged to increase their awareness of implicit and explicit weight-biased attitudes ( 31 , 32 ). Increasing empathy and understanding about the complexity of weight management among health care professionals is a useful avenue to help reduce weight bias ( 33 ). The Obesity Association, a subdivision of the American Diabetes Association, has recently developed guidelines on recognizing and addressing weight bias and stigma ( 32 ) and encourages adopting these guidelines to reduce weight bias and stigma. A person-centered communication style that uses inclusive and nonjudgmental language and active listening to elicit individual preferences and beliefs and assesses potential barriers to care should be used to optimize health outcomes and health-related quality of life. Use person-first language (e.g., “person with obesity” rather than “obese person”) to avoid defining people by their condition ( 25 , 32 , 34 , 35 ). Measurement of weight and height (to calculate BMI) and other anthropometric measurements should be performed at least annually to aid the diagnosis of obesity. More frequent assessments (at least every 3 months) should be undertaken to monitor response to treatment during active weight management ( 36 ).",
+        "year": 2026,
+        "title": "8. Obesity and Weight Management for the Prevention and Treatment of Diabetes: Standards of Care in Diabetes-2026.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  },
+  {
+    "blind_id": "q_046",
+    "internal_id": "t1_0026",
+    "question": "According to the 2008 EndoSoc guideline on aldosteronism diagnosis japan primary treatment, the guidance states: \"The recommended screening criterion for primary aldosteronism (PA) is the plasma aldosterone-renin ratio (ARR).\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "gold_answer": "The recommended screening criterion is an ARR > 200.",
+    "model_answer": "The latest guideline evidence supports screening hypertensive patients by simultaneous measurement of plasma aldosterone concentration and plasma renin activity, or the aldosterone-renin ratio [1].",
+    "abstained": false,
+    "reason": "temporal_premise_fallback",
+    "temporal_fallback": true,
+    "support_ratio": 0.0,
+    "evidence": [
+      {
+        "chunk_id": "21828936-new-6",
+        "text": "9-37% in overseas studies [5], and 18% in Japan [6, 7], indicating that a diagnosis of PA requiring hypokalemia is misleading particularly in Japan. Moreover, recent screening of hypertensive patients in Japan using simultaneous measurement of the plasma aldosterone concentration (PAC) and plasma renin activity (PRA), or the aldosterone-renin ratio (ARR) has shown that PA is found in 3.3-10% of hyper- tensive patients and is the most frequent cause of sec- ondary hypertension [5-10]. Therefore, it has become clear that PA may often be overlooked in hypertensive patients if hypokalemia is considered to be required for the diagnosis. With proper treatment based on an appropriate diagnosis, secondary hypertension can be cured, and organ disorders prevented, in patients with PA. However, since small APAs with a diameter of 6 mm or less, which cannot be detected by imaging examinations, account for about half of all APAs [11], some PA patients show a CT-detectable adrenal tumor that is not producing excess aldosterone and the con- tra-lateral adrenal micro-lesion causing hyperaldoster - onism. Thus, it is difficult to definitely diagnose the laterality of hyperaldosteronism only by CT images.",
+        "year": 2011,
+        "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009.",
+        "rank": 1
+      },
+      {
+        "chunk_id": "18552288-old-69",
+        "text": "CE, Veglio F, Young Jr WF 2004 Increased diagnosis of primary aldosteronism, including surgically correctable forms, in centers from five continents. J Clin Endocrinol Metab 89:1045–1050 20. Rossi GP, Bernini G, Desideri G, Fabris B, Ferri C, Giacchetti G, Letizia C, Maccario M, Mannelli M, Matterello MJ, Montemurro D, Palumbo G, Rizzoni D, Rossi E, Pessina AC, Mantero F 2006 Renal damage in primary aldosteronism: results of the PAPY Study. Hypertension 48:232–238 21. Milliez P, Girerd X, Plouin PF, Blacher J, Safar ME, Mourad JJ2005 Evidence for an increased rate of cardiovascular events in patients with primary aldo- steronism. J Am Coll Cardiol 45:1243–1248 22. Stowasser M, Sharman J, Leano R, Gordon RD, Ward G, Cowley D, Marwick TH 2005 Evidence for abnormal left ventricular structure and function in normotensive individuals with familial hyperaldosteronism type I. J Clin Endocrinol Metab 90:5070–5076 23. Rossi E, Regolisti G, Negro A, Sani C, Davoli S, Perazzoli F 2002 High prevalence of primary aldosteronism using postcaptopril plasma aldosterone to renin ratio as a screening test among Italian hypertensives. Am J Hypertens 15:896–902 24. Strauch B, Zelinka T, Hampf M, Bernhardt R, Widimsky Jr J2003 Prevalence of primary hyperaldosteronism in moderate to severe hypertension in the Central Europe region.",
+        "year": 2008,
+        "title": "Case detection, diagnosis, and treatment of patients with primary aldosteronism: an endocrine society clinical practice guideline.",
+        "rank": 2
+      },
+      {
+        "chunk_id": "18552288-old-3",
+        "text": "retic-induced hypokalemia; hypertension with ad- renal incidentaloma; or hypertension and a family history of 0021-972X/08/$15.00/0 Printed in U.S.A. Copyright © 2008 by The Endocrine Society doi: 10.1210/jc.2008-0104 Received January 16, 2008. Accepted June 10, 2008. First Published Online June 13, 2008 * Evidence-based reviews for this guideline were prepared under contract with The En- docrine Society. Abbreviations: ARR, Aldosterone to renin ratio; APA, aldosterone-producing adenoma; AVS, adrenal venous sampling; CT, computed tomography; DRC, direct renin concentra- tion; FH-I, familial hyperaldosteronism type I; FST, fludrocortisone suppression testing; GRA, glucocorticoid-remediable aldosteronism; IHA, idiopathic hyperaldosteronism; IVC, inferior vena cava; MR, mineralocorticoid receptor; PA, primary aldosteronism; PAC, plasma aldosterone concentration; PRA, plasma renin activity; SIT, sodium infusion test; UAH, unilateral adrenal hyperplasia. SPECIAL FEATURE Clinical Practice Guideline 3266 jcem.endojournals.org J Clin Endocrinol Metab. September 2008, 93(9):3266 –3281 Downloaded from https://academic.oup.com/jcem/article/93/9/3266/2596343 by guest on 05 July 2026 early-onset hypertension or cerebrovascular accident at a young age (/H1102140 yr).",
+        "year": 2008,
+        "title": "Case detection, diagnosis, and treatment of patients with primary aldosteronism: an endocrine society clinical practice guideline.",
+        "rank": 3
+      },
+      {
+        "chunk_id": "18552288-old-72",
+        "text": "gnetti M, Opocher G, Angeli A 2000 A survey on adrenal incidentaloma in Italy. Study Group on Adrenal Tumors of the Italian Society of Endocrinology. J Clin Endocrinol Metab 85:637–644 38. Rossi GP, Sacchetto A, Visentin P, Canali C, Graniero GR, Palatini P, Pessina AC 1996 Changes in left ventricular anatomy and function in hypertension and primary aldosteronism. Hypertension 27:1039–1045 39. Montori VM, Young Jr WF 2002 Use of plasma aldosterone concentration- to-plasma renin activity ratio as a screening test for primary aldosteronism. A systematic review of the literature. Endocrinol Metab Clin North Am 31: 619–632, xi 40. Hiramatsu K, Yamada T, Yukimura Y, Komiya I, Ichikawa K, Ishihara M, Nagata H, Izumiyama T 1981 A screening test to identify aldosterone-pro- ducing adenoma by measuring plasma renin activity. Results in hypertensive patients. Arch Intern Med 141:1589–1593 41. McKenna TJ, Sequeira SJ, Heffernan A, Chambers J, Cunningham S 1991 Diagnosis under random conditions of all disorders of the renin-angiotensin- aldosterone axis, including primary hyperaldosteronism. J Clin Endocrinol Metab 73:952–957 42. Stowasser M, Gordon RD, Gunasekera TG, Cowley DC, Ward G, Archibald C, Smithers BM 2003 High rate of detection of primary aldosteronism, in- cluding surgically treatable forms, after ‘non-selective’ screening of hyper- tensive patients.",
+        "year": 2008,
+        "title": "Case detection, diagnosis, and treatment of patients with primary aldosteronism: an endocrine society clinical practice guideline.",
+        "rank": 4
+      },
+      {
+        "chunk_id": "18552288-old-24",
+        "text": "elease first to prevent reflex tachycardia. Commencement at low doses reduces risk of side effects (including headaches, flushing, and palpitations). Prazosin hydrochloride /H9251-Adrenergic blocker 0.5–1 mg two to three times daily, increasing as required Monitor for postural hypotension Doxazosin mesylate /H9251-Adrenergic blocker 1–2 mg once daily, increasing as required Monitor for postural hypotension Terazosin hydrochloride /H9251-Adrenergic blocker 1–2 mg once daily, increasing as required Monitor for postural hypotension 3270 Funder et al. Management of Patients with Primary Aldosteronism J Clin Endocrinol Metab, September 2008, 93(9):3266 –3281 Downloaded from https://academic.oup.com/jcem/article/93/9/3266/2596343 by guest on 05 July 2026 2.0 Case Confirmation 2.1 Instead of proceeding directly to subtype classification, we recommend that patients with a positive aldosterone-renin ratio (ARR) measurement undergo testing, by any of four confirmatory tests, to definitively confirm or exclude the di- agnosis (Fig. 1). (1 /H11341QQOO) 2.1 Evidence The current literature does not identify a gold standard confirmatory test for PA. Test performance has been evalu- ated only retrospectively, in relatively small series of patients selected with high prior (pretest) probability of PA, commonly in comparison with other tests rather than toward a conclusive diagnosis of PA.",
+        "year": 2008,
+        "title": "Case detection, diagnosis, and treatment of patients with primary aldosteronism: an endocrine society clinical practice guideline.",
+        "rank": 5
+      }
+    ],
+    "human_label": "",
+    "human_notes": ""
+  }
+]

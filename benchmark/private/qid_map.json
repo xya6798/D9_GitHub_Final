@@ -1,0 +1,414 @@
+{
+  "q_001": {
+    "original_question_id": "t1_0045",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_002": {
+    "original_question_id": "t1_0040",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_003": {
+    "original_question_id": "t1_0032",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_004": {
+    "original_question_id": "t1_0019",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_005": {
+    "original_question_id": "t1_0005",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_006": {
+    "original_question_id": "t2_0013",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_007": {
+    "original_question_id": "t1_0046",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_008": {
+    "original_question_id": "t1_0017",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_009": {
+    "original_question_id": "t1_0053",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_010": {
+    "original_question_id": "t1_0027",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_011": {
+    "original_question_id": "t1_0056",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_012": {
+    "original_question_id": "t1_0034",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_013": {
+    "original_question_id": "t1_0021",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_014": {
+    "original_question_id": "t1_0004",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_015": {
+    "original_question_id": "t2_0001",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_016": {
+    "original_question_id": "t1_0064",
+    "category": "outdated_premise",
+    "tags": [
+      "ambiguous"
+    ],
+    "split": "test"
+  },
+  "q_017": {
+    "original_question_id": "t1_0018",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_018": {
+    "original_question_id": "t1_0041",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_019": {
+    "original_question_id": "t1_0061",
+    "category": "outdated_premise",
+    "tags": [
+      "ambiguous"
+    ],
+    "split": "test"
+  },
+  "q_020": {
+    "original_question_id": "t1_0001",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_021": {
+    "original_question_id": "t2_0011",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_022": {
+    "original_question_id": "t1_0031",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_023": {
+    "original_question_id": "t1_0059",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_024": {
+    "original_question_id": "t2_0017",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_025": {
+    "original_question_id": "t2_0009",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_026": {
+    "original_question_id": "t1_0054",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_027": {
+    "original_question_id": "t1_0049",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_028": {
+    "original_question_id": "t1_0033",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_029": {
+    "original_question_id": "t1_0035",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_030": {
+    "original_question_id": "t2_0010",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_031": {
+    "original_question_id": "t2_0014",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_032": {
+    "original_question_id": "t1_0062",
+    "category": "outdated_premise",
+    "tags": [
+      "ambiguous"
+    ],
+    "split": "test"
+  },
+  "q_033": {
+    "original_question_id": "t1_0058",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_034": {
+    "original_question_id": "t2_0012",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_035": {
+    "original_question_id": "t1_0024",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_036": {
+    "original_question_id": "t2_0018",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout",
+      "same_source_group"
+    ],
+    "split": "test"
+  },
+  "q_037": {
+    "original_question_id": "t2_0016",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  },
+  "q_038": {
+    "original_question_id": "t1_0003",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_039": {
+    "original_question_id": "t1_0047",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_040": {
+    "original_question_id": "t1_0063",
+    "category": "outdated_premise",
+    "tags": [
+      "ambiguous"
+    ],
+    "split": "test"
+  },
+  "q_041": {
+    "original_question_id": "t1_0008",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_042": {
+    "original_question_id": "t1_0060",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_043": {
+    "original_question_id": "t1_0012",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_044": {
+    "original_question_id": "t1_0016",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_045": {
+    "original_question_id": "t1_0025",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_046": {
+    "original_question_id": "t1_0026",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_047": {
+    "original_question_id": "t1_0028",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_048": {
+    "original_question_id": "t1_0002",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_049": {
+    "original_question_id": "t1_0013",
+    "category": "outdated_premise",
+    "tags": [
+      "temporal_update"
+    ],
+    "split": "test"
+  },
+  "q_050": {
+    "original_question_id": "t2_0003",
+    "category": "missing_evidence",
+    "tags": [
+      "unanswerable",
+      "controlled_holdout"
+    ],
+    "split": "test"
+  }
+}

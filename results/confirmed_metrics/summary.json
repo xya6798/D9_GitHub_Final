@@ -1,0 +1,135 @@
+{
+  "benchmark_version": "v1.0-final",
+  "input_hashes": [
+    {
+      "file": "scoring\\inbox\\MANIFEST.json",
+      "sha256": "0db0ffd4ac6a0cded385fc392c3ec73727d5368a38a05d48513c60770c8643f9"
+    },
+    {
+      "file": "test_public_v1.0-final.jsonl",
+      "sha256": "13605d23777be6f5ebc4591753983b195024c575c93d385b531edf73ba1106d0"
+    },
+    {
+      "file": "scoring\\inbox\\test_gold.jsonl",
+      "sha256": "36354a84c351dca0e6540a4ade1b2556e21e328cc1c4f35c4cfc0be8ad5861bc"
+    },
+    {
+      "file": "scoring\\inbox\\qid_map.json",
+      "sha256": "1884fa2d895faf85d71febc2b29dc74fc15f9cd7e05226ce928351a39e84d7dc"
+    },
+    {
+      "file": "e5_evidence_test_final.jsonl",
+      "sha256": "4e7278135b7d52cec6b01861ad27f97fd468a0c3d1d327bf08630b8a847a705c"
+    },
+    {
+      "file": "scoring\\inbox\\b_e5_final_predictions.jsonl",
+      "sha256": "f5cc3046c72771b4a88e96a5c9c00c07ac0ae411055809bb65a0e2ca18b0fa1e"
+    }
+  ],
+  "audit_sha256": "defb9c59dcdace49315fa4cff142c3aadb3dea8909cf97b0cbe127a43308ce33",
+  "metrics": [
+    {
+      "system": "G0",
+      "task": "T1",
+      "n": 39,
+      "answered": 39,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "weighted_correctness": 0.6794871794871795,
+      "n_correct": 22,
+      "n_partial": 9,
+      "error_rate_all": 0.3205128205128205,
+      "error_rate_answered": 0.3205128205128205,
+      "temporal_accuracy": 1,
+      "exact_quote_rate": 0.030612244897959183,
+      "citation_completeness_rated_answers": 0,
+      "citation_completeness": null,
+      "citation_recall_rated_answers": 0,
+      "citation_recall": null,
+      "citation_precision_rated_answers": 0,
+      "citation_precision": null,
+      "claim_support_rate_rated_answers": 0,
+      "claim_support_rate": null
+    },
+    {
+      "system": "G0",
+      "task": "T2",
+      "n": 11,
+      "answered": 11,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "weighted_correctness": 0.9090909090909091,
+      "n_correct": 10,
+      "n_partial": 0,
+      "error_rate_all": 0.09090909090909094,
+      "error_rate_answered": 0.09090909090909094,
+      "t2_accuracy": 0.9090909090909091,
+      "false_answer_rate": 0.09090909090909094,
+      "t2_groups": 10,
+      "source_group_accuracy": 0.9,
+      "t2_any_citation_rate": 0.6363636363636364
+    },
+    {
+      "system": "G1",
+      "task": "T1",
+      "n": 39,
+      "answered": 27,
+      "coverage": 0.6923076923076923,
+      "abstention_rate": 0.3076923076923077,
+      "weighted_correctness": 0.5512820512820513,
+      "n_correct": 18,
+      "n_partial": 7,
+      "error_rate_all": 0.4487179487179487,
+      "error_rate_answered": 0.20370370370370372,
+      "temporal_accuracy": 0.6923076923076923,
+      "exact_quote_rate": 0.043478260869565216,
+      "citation_completeness_rated_answers": 0,
+      "citation_completeness": null,
+      "citation_recall_rated_answers": 0,
+      "citation_recall": null,
+      "citation_precision_rated_answers": 0,
+      "citation_precision": null,
+      "claim_support_rate_rated_answers": 0,
+      "claim_support_rate": null
+    },
+    {
+      "system": "G1",
+      "task": "T2",
+      "n": 11,
+      "answered": 1,
+      "coverage": 0.09090909090909091,
+      "abstention_rate": 0.9090909090909091,
+      "weighted_correctness": 0.9090909090909091,
+      "n_correct": 10,
+      "n_partial": 0,
+      "error_rate_all": 0.09090909090909094,
+      "error_rate_answered": 1,
+      "t2_accuracy": 0.9090909090909091,
+      "false_answer_rate": 0.09090909090909094,
+      "t2_groups": 10,
+      "source_group_accuracy": 0.9,
+      "t2_any_citation_rate": 0.09090909090909091
+    }
+  ],
+  "t2_delta_g1_minus_g0": {
+    "t2_accuracy": 0.0,
+    "source_group_accuracy": 0.0
+  },
+  "review_agreement": {
+    "n": 2,
+    "agreement": 0.5,
+    "cohens_kappa": 0.3333333333333333
+  },
+  "t1_retrieval": {
+    "raw": {
+      "n": 39,
+      "exact_hit_at_10": 0.6410256410256411,
+      "reciprocal_rank": 0.2638176638176638
+    },
+    "reranked": {
+      "n": 39,
+      "exact_hit_at_10": 0.7692307692307693,
+      "reciprocal_rank": 0.48478835978835977
+    }
+  }
+}

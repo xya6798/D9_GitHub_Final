@@ -1,0 +1,5 @@
+﻿system,task,n,answered,coverage,abstention_rate,weighted_correctness,n_correct,n_partial,error_rate_all,error_rate_answered,temporal_accuracy,exact_quote_rate,citation_completeness_rated_answers,citation_completeness,citation_recall_rated_answers,citation_recall,citation_precision_rated_answers,citation_precision,claim_support_rate_rated_answers,claim_support_rate,t2_accuracy,false_answer_rate,t2_groups,source_group_accuracy,t2_any_citation_rate
+G0,T1,39,39,1.0,0.0,0.6794871794871795,22,9,0.3205128205128205,0.3205128205128205,1,0.030612244897959183,0,,0,,0,,0,,,,,,
+G0,T2,11,11,1.0,0.0,0.9090909090909091,10,0,0.09090909090909094,0.09090909090909094,,,,,,,,,,,0.9090909090909091,0.09090909090909094,10,0.9,0.6363636363636364
+G1,T1,39,27,0.6923076923076923,0.3076923076923077,0.5512820512820513,18,7,0.4487179487179487,0.20370370370370372,0.6923076923076923,0.043478260869565216,0,,0,,0,,0,,,,,,
+G1,T2,11,1,0.09090909090909091,0.9090909090909091,0.9090909090909091,10,0,0.09090909090909094,1,,,,,,,,,,,0.9090909090909091,0.09090909090909094,10,0.9,0.09090909090909091

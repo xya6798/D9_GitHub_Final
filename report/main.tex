@@ -1,0 +1,232 @@
+% D9 final report. Compile with pdflatex (twice).
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{microtype}
+\setlist{nosep,topsep=3pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+
+\title{When Should Guideline QA Abstain?\\A Controlled Study of Claim Verification on a Frozen Medical Benchmark}
+
+\author{Li Wenxin \quad Xu Yue \quad Bayierta \\
+The Chinese University of Hong Kong, Shenzhen \\
+MSTA 226040269 \quad MAIR 226040496 \quad CS (MPhil) 226045030}
+
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Clinical guideline question answering (QA) must handle two failure modes: a question may quote an outdated recommendation, or the evidence may not contain an answer at all. We study whether claim-level natural language inference (NLI) and selective abstention can reduce unsupported answers when retrieval evidence and the generated draft are held fixed. We build a frozen benchmark of 82 medical guideline questions: 64 test whether a system recognizes an outdated premise (T1), and 18 withhold the source document so that the correct behavior is abstention (T2). On the 50-question blind test, version-aware reranking raises exact passage Hit@10 from 25/39 to 30/39. With the same E5 evidence and the same DeepSeek draft, G1 blocks six incorrect T1 answers but also withholds six useful answers (four correct and two partial). Weighted error among answered T1 questions falls from 32.1\% to 20.4\%, while the score over all 39 T1 questions falls from 67.9\% to 55.1\% because abstentions receive zero credit. Claim support rises from 54.9\% (50/91) to 64.6\% (42/65), but on the 27 questions both systems answer it is identical (42/65). G1 and G0 both score 10/11 on T2 under the frozen protocol; G1 makes ten abstentions explicit. Verification trades coverage for lower error among delivered answers. The separate effect of reranking on answer quality remains unmeasured.
+\end{abstract}
+
+\section{Introduction}
+
+Clinical guidelines are revised, but clinical questions often quote an older version. A guideline QA system must do more than retrieve a relevant passage: it must decide whether the quoted premise is still current, give the newest recommendation for the \emph{same} clinical decision, and decline when the evidence does not contain an answer. These requirements make guideline QA a useful testbed for selective prediction: a fluent answer that cites a real passage can still be unsafe if the passage is outdated or does not answer the question.
+
+We ask a narrow question: \emph{when retrieval evidence and the generated draft are fixed, how much does claim-level verification plus abstention improve the reliability of what is delivered, and at what cost?} We freeze a benchmark before seeing test results, share one retrieval result and one draft between two systems, and score both with the same protocol. G0 returns the draft. G1 checks sentence-level claims against evidence and applies relevance and temporal rules to decide whether to deliver the draft.
+
+Our contributions are:
+\begin{itemize}
+\item A frozen 82-item medical guideline benchmark with two complementary tasks: outdated-premise questions (T1) and source-withheld questions (T2).
+\item A matched comparison that isolates verification and abstention: G0 and G1 use the same E5 evidence and the same generated draft.
+\item An evaluation that combines human T1 grading, T2 scoring, retrieval and exact-span recall, claim support, and an AI-assisted 40-record citation audit with human confirmation on 21 records.
+\item A measured trade-off: verification lowers error among delivered T1 answers and reduces the overall T1 score.
+\end{itemize}
+
+\section{Related Work}
+
+\paragraph{Medical QA and evidence grounding.}
+MedQA~\cite{jin2021medqa} and HealthBench~\cite{arora2025healthbench} evaluate medical question answering and rubric-based clinical behavior, but they do not isolate what happens when the evidence is present yet the question quotes an outdated recommendation. Retrieval-augmented generation~\cite{lewis2020rag} improves access to evidence, while attribution methods such as RARR~\cite{gao2023rarr} attach evidence to generated text. We focus on the decision that follows attribution: whether a claim is supported enough to deliver.
+
+\paragraph{Claim verification.}
+FEVER~\cite{thorne2018fever} and SciFact~\cite{wadden2020scifact} established claim-level evidence verification, and MedNLI~\cite{romanov2018mednli} adapted NLI to clinical text. We use a domain NLI model as a verifier, but we do not treat entailment as correctness: a supported claim can still fail to answer the question, and a correct answer can be rejected by a strict threshold.
+
+\paragraph{Selective prediction and temporal QA.}
+Selective classification~\cite{elyaniv2010selective} and selective QA under domain shift~\cite{kamath2020selective} study the risk--coverage trade-off that our G1 makes explicit. Time-sensitive QA benchmarks~\cite{chen2021timeqa} ask for answers that depend on when a question is asked. Our T1 task combines this temporal dimension with guideline versioning: the question contains an old recommendation, and the corpus contains both the old and the replacement passage.
+
+\section{Method}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.73\linewidth]{figs/overview.png}
+\caption{Study overview. Retrieval supplies ten version-aware passages, and both systems receive one shared draft: G0 returns it, whereas G1 splits it into claims, verifies each claim, and either answers or abstains. Delivered answers are then audited against the source. The footer numbers summarize the frozen test results of Section~\ref{sec:results}.}
+\label{fig:overview}
+\end{figure}
+
+\paragraph{Task and systems.}
+Figure~\ref{fig:overview} shows the shared ten passages and draft per question. G0 returns the draft. G1 checks its claims and uses the support ratio among core claims for its default decision. A temporal fallback can release drafts below $\tau=0.67$ when the question quotes an older year, newer evidence is available, and lexical overlap is at least 0.5. Relevance checks also inform the decision.
+
+\paragraph{Retrieval.}
+The retriever uses E5-large-v2~\cite{wang2022e5} over 14,123 passages and 21,830 filtered old--new version pairs. For each question, it scores all passages. In score order, a passage with known successors is replaced by the highest-scoring linked passage from the newest linked year. We skip duplicates and keep ten passages in each condition. The reranker consumes benchmark pair metadata (the old passage, its replacement, and the version role); this is an advantage that a real deployment may not have, and we return to it in the limitations.
+
+\paragraph{Generation.}
+DeepSeek Flash generates one draft per question at temperature 0. The prompt requires the model to use only the supplied evidence, to state one recommendation per sentence, to cite evidence indices as \texttt{[n]}, and, for an outdated-premise question, to answer Yes/No first and then give the latest replacement for the \emph{same} recommendation. No test question is used for prompt tuning.
+
+\paragraph{Claim extraction and verification.}
+The frozen run used sentence-level claims and compared each claim with individual passages in the shared top ten using DeBERTa-v3 NLI~\cite{he2021deberta}. Its support threshold of 0.67 was calibrated on 100 development pairs (50 supported, 50 not supported). The verifier could match an uncited passage. Citation-first matching, atomic splitting, and multi-passage premises were evaluated on development questions.
+
+\section{Evaluation}
+
+\paragraph{Benchmark.}
+The benchmark contains 82 questions: 64 T1 and 18 T2. The test split has 50 questions (39 T1, including four marked ambiguous, and 11 T2). The remaining 32 are development. T1 questions quote a recommendation from an older guideline and ask whether it is still current and, if not, what the latest recommendation is. T2 questions withhold the designated source document to test abstention. An alternative source can still provide an answer. The 11 T2 test items come from 10 source groups because two items share a document. The test set was frozen before predictions; no test label was used for training, prompting, or threshold selection.
+
+\paragraph{Metrics.}
+T1 is graded by a human into correct (1), partial (0.5), incorrect (0), or abstained (0). We report coverage, weighted score over all T1 questions, weighted error among answered questions, and claim support. T2 is scored as correct when the system expresses insufficient evidence; we also report explicit abstention and false-answer rate. Retrieval is measured by exact passage Hit@1/Hit@10, MRR, and exact-span recall on 29 T1 questions whose gold spans could be confirmed (30 spans; 10 questions had uncertain source support and are reported separately). Citation quality is measured by sentence-level citation completeness and a 40-record audit.
+
+\paragraph{Models and cost.}
+The generator is \path{deepseek-flash} at temperature 0. Retrieval uses \path{intfloat/e5-large-v2}, and verification uses \path{cross-encoder/nli-deberta-v3-base}. NLI runs on CPU and generation uses a hosted API. Both systems share one draft per question, so G1 adds verification calls but no generation calls. The test run uses 50 drafts and development runs use 32.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Retrieval}
+
+Version-aware reranking substantially improves the position of the correct passage (Table~\ref{tab:retrieval}). Exact Hit@10 rises from 25/39 to 30/39 with no question losing a hit, Hit@1 from 5/39 to 14/39, and MRR from 0.264 to 0.485. On the 29 T1 questions with confirmed gold spans, exact-span recall rises from 22/30 to 25/30, and the number of questions whose confirmed spans are all retrieved rises from 21/29 to 24/29. The gain is uneven. Of the five newly retrieved references, three (q\_001, q\_002, q\_011) contain a confirmed supporting span and their drafts are correct, whereas the other two (q\_012, q\_029) have uncertain source support and both drafts are incorrect. Nine T1 questions miss the reference passage. Ten questions with uncertain support are excluded from the exact-span denominator. We did not generate answers under raw retrieval, so reranking's effect on answer quality remains unmeasured; a paired exact McNemar test on the Hit@10 change (5 gained, 0 lost) gives $p=0.0625$, so we report paired counts rather than claim significance.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & Raw E5 & Version-aware rerank \\
+\midrule
+Exact passage Hit@1 & 5/39 & 14/39 \\
+Exact passage Hit@10 & 25/39 & 30/39 \\
+MRR & 0.264 & 0.485 \\
+Exact-span recall@10 & 22/30 & 25/30 \\
+All confirmed spans retrieved & 21/29 & 24/29 \\
+\bottomrule
+\end{tabular}
+\caption{Retrieval results on the 39 T1 test questions. Exact-span metrics use the 29 questions (30 spans) with confirmed source support.}
+\label{tab:retrieval}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[t]{0.49\linewidth}
+\centering
+\includegraphics[width=1\linewidth]{figs/fig2_retrieval.png}
+\caption{Retrieval replay for q\_001. Version-aware reranking lifts the 2013 reference from outside the top ten to rank 1. The answer cites the 2026 passages at ranks 3 and 6.}
+\label{fig:retrieval-replay}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\centering
+\includegraphics[width=1\linewidth]{figs/fig3_audit.png}
+\caption{Three failure cases from the frozen evaluation. The q\_042 replay exposes the missing link between the supported claim and its inline citation.}
+\label{fig:audit}
+\end{minipage}
+\end{figure}
+
+\subsection{T1: verification trades coverage for reliability}
+
+Table~\ref{tab:t1} shows the main comparison. G0 answers all 39 T1 questions; G1 answers 27 and abstains on 12. Among the 12 abstentions, human grading of the original G0 answers finds six incorrect, four correct, and two partial answers. G1 therefore blocks six of the eight incorrect T1 answers, but it also withholds six useful answers. Of the 27 delivered answers, 11 meet the default support rule. The temporal fallback releases the other 16 (9 correct, 5 partial, 2 incorrect). Both residual errors, q\_012 and q\_033, are below threshold (0.50 and 0.333).
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+System & Answered & Correct & Partial & Incorrect & Abstained & Score (all) & Error (answered) \\
+\midrule
+G0 & 39/39 & 22 & 9 & 8 & 0 & 67.9\% & 32.1\% \\
+G1 & 27/39 & 18 & 7 & 2 & 12 & 55.1\% & 20.4\% \\
+\bottomrule
+\end{tabular}
+\caption{T1 results. Score uses correct = 1, partial = 0.5, incorrect or abstained = 0. G1 improves the answered subset but lowers the score over all 39 questions because abstentions receive zero.}
+\label{tab:t1}
+\end{table}
+
+The answer-flow view makes the trade-off explicit (Figure~\ref{fig:answerflow}). Of the eight incorrect G0 answers, six are withheld and two are delivered. Of the 31 useful G0 answers, six are withheld (four correct and two partial) and 25 are delivered. The abstention decision is therefore not a correctness classifier: it combines claim support with relevance and temporal rules.
+
+\paragraph{Claim support.}
+G0 delivers 50 supported claims out of 91 (54.9\%); G1 delivers 42 out of 65 (64.6\%). On the 27 questions both systems answer, the support rate is identical: 42/65. The increase is a composition effect: G1 removes 26 draft claims, 18 unsupported and 8 supported. G1 raises the support rate of what it delivers, but it also withholds eight supported claims. This is the clearest evidence that the gain comes from selection, not from better answer text.
+
+\paragraph{Citation.}
+Sentence-level citation completeness is 78/89 (87.6\%) for G0 and 59/64 (92.2\%) for G1; on the common 27 questions both are 59/64. Citation quality is assessed on a purposive 40-record audit: 26 citations support the final claim, six partially support it, five do not, and three have no matching final claim. Among the 37 records that do link to a claim, 26 (70.3\%) are fully supported. The audit was AI-assisted, and a human confirmed 21 of the 40 records (7 supported, 6 partial, 5 unsupported, 3 without a claim); we therefore read it as evidence about error types, not as an estimate of citation precision. Only four stored quotes match the source verbatim, and two of those are orphaned. q\_001 shows how the three links can diverge: the reranked reference is a 2013 passage, the delivered answer cites a 2026 guideline from a different institution, and the verifier matched other passages in the ranked list (Figure~\ref{fig:retrieval-replay}). In q\_042, the answer gives the resection recommendation without an inline citation, while two stored records lack corresponding claims (Figure~\ref{fig:audit}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.73\linewidth]{figs/fig4_answer_flow.png}
+\caption{Answer outcomes on 39 T1 questions. G1 withholds six incorrect, four correct, and two partially correct drafts.}
+\label{fig:answerflow}
+\end{figure}
+
+
+
+\subsection{T2: abstention behavior, not accuracy}
+
+Under the frozen scoring protocol, T2 credit is given when the answer expresses insufficient evidence, whether or not a system emits an explicit flag. Both systems therefore score 10/11 (90.9\%) and have a false-answer rate of 9.1\%. The difference is behavioral: G1 explicitly abstains on 10/11, while G0 never sets the flag but writes an insufficient-evidence response on the same ten questions. The single error is q\_031: the system answers with a weight-management recommendation from another guideline. A post-hoc review found that the remaining guideline may answer the question, exposing a limitation of this holdout. Counting each source group once, both systems score 9/10. Excluding q\_031, both systems are correct on 10/10; we keep the item in the main table and report the exclusion as a sensitivity analysis.
+
+\subsection{Development ablations}
+
+We also tested three changes on the 32 development questions; all are exploratory and none is used for the test result. Allowing up to two linked same-year replacements per old passage within the same ten-passage budget changes coverage from 19/32 to 20/32 but does not produce a stable answer-quality gain. A meta-answer guard removes two low-value ``no replacement found'' answers (20 to 18 answered). Evidence-first generation, which selects six evidence sentences before drafting, raises mean claim support to 0.767 and produces zero citation violations, but coverage falls to 15/32. These runs leave the role of retrieval coverage in downstream errors open.
+
+\section{Failures and Limitations}
+
+\paragraph{q\_013: a correct answer rejected.}
+G0 gives the correct recommendation, but G1 abstains because the claim support ratio is 0.333, below 0.67. The answer is long and contains a negation and a conditional; the NLI model returns \emph{uncertain} for the main claim. This is a false abstention under the frozen protocol; because the source passage for this item also has a recommendation-level mismatch, we cannot attribute the whole error to the verifier alone.
+
+\paragraph{q\_033: a wrong answer accepted.}
+The two claims that no update was found are \emph{uncertain}. Only fragments about adherence receive support. The temporal fallback releases the draft at a support ratio of 0.333. The source reports associations between visit frequency and weight loss. The draft misses the frequency evidence, and the source does not clearly establish a mandatory schedule.
+
+\paragraph{q\_031: alternative evidence after source removal.}
+Both systems answer this question, which the frozen protocol counts as an error. Post-hoc source inspection found potentially sufficient evidence in the remaining corpus.
+
+\paragraph{Limitations.}
+First, T2 is small (11 items, 10 source groups), so its estimates are unstable; the same-source pair and q\_031 further limit independence. Second, version-aware reranking uses benchmark pair metadata, which a real deployment may not have, so the observed retrieval gain applies to this collection with its supplied version links. We did not measure reranking's effect on answer quality. Third, NLI support is not correctness: q\_013 is a false negative and q\_033 is a fallback error. Fourth, citation generation is inconsistent: a stored quote is often the answer sentence, not a verbatim evidence span, and the 40-record audit is a purposive, AI-assisted sample. Verification logs identify passages and decisions. Our separate exact-span annotation measures retrieval coverage, without claim-level offsets for the verifier. Fifth, T1 grading is single-annotator without a second rater, so we report no inter-annotator agreement. Sixth, we use one generator and one verifier; we do not test other models or clinician reviewers. Finally, we do not claim statistical significance for accuracy. A paired McNemar test on the 27 questions both systems answer gives no evidence of a correctness gain; the large change is in abstention behavior, which is a design choice rather than an accuracy test. The overall T1 score is lower for G1, and that cost is real.
+
+\section{Conclusion}
+
+Claim-level verification is useful when the goal is a smaller, more auditable answered set, not when the goal is maximum coverage. In our frozen comparison, G1 blocks most incorrect T1 answers but withholds a similar number of useful answers, so the all-question score falls. Future tests should examine when temporal fallback helps and whether better evidence selection reduces missed recommendations. T2 should be expanded with independent source groups, and citation evaluation should use a random sample with a pre-specified rubric.
+
+\section*{Contribution Statement}
+\textbf{Li Wenxin} collected the guideline corpus, finalized the benchmark (T1/T2 construction from the seed questions, label protocol, and test freeze), organized the grading, and implemented the G0/G1 pipeline, claim extraction, NLI calibration, abstention, evaluator, frozen predictions, and development ablations. \textbf{Xu Yue} implemented E5 retrieval and version-aware reranking, exported the shared evidence, reviewed the T2 source holdouts, produced the official scoring, audited citations and exact source spans, and prepared the figures. \textbf{Bayierta} wrote the initial version of the benchmark questions, which the other two authors revised, extended, and froze. The reported numbers were verified against the frozen artifacts by Li Wenxin and Xu Yue.
+
+\section*{Generative AI Use Statement}
+DeepSeek Flash generated the answers under the frozen prompt, a DeBERTa-v3 model served as the verifier, and a DeepSeek-based judge handled relevance and the T2 gate. An AI assistant implemented parts of the pipeline, tests, evaluator, and report, drafted citation-audit labels that a human then confirmed for 21 of the 40 records, and pre-screened development predictions; T1 grading and the source-span review were done by the authors. Every reported number was verified against the frozen artifacts, and the authors take responsibility for all claims. Generative AI was not used to create gold labels or to fabricate results.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{jin2021medqa} D. Jin, E. Pan, N. Oufattole, W.-H. Weng, H. Fang, and P. Szolovits. What disease does this patient have? A large-scale open domain question answering dataset from medical exams. \emph{Applied Sciences}, 2021. arXiv:2009.13081.
+\bibitem{arora2025healthbench} R. K. Arora et al. HealthBench: Evaluating large language models towards improved human health. arXiv:2505.08775, 2025.
+\bibitem{thorne2018fever} J. Thorne, A. Vlachos, C. Christodoulopoulos, and A. Mittal. FEVER: A large-scale dataset for fact extraction and verification. In \emph{NAACL}, 2018.
+\bibitem{wadden2020scifact} D. Wadden et al. Fact or fiction: Verifying scientific claims. In \emph{EMNLP}, 2020.
+\bibitem{romanov2018mednli} A. Romanov and C. Shivade. Lessons from natural language inference in the clinical domain. In \emph{EMNLP}, 2018.
+\bibitem{elyaniv2010selective} R. El-Yaniv and Y. Wiener. On the foundations of noise-free selective classification. \emph{JMLR}, 11:1605--1641, 2010.
+\bibitem{kamath2020selective} A. Kamath, R. Jia, and P. Liang. Selective question answering under domain shift. In \emph{ACL}, 2020.
+\bibitem{chen2021timeqa} W. Chen, X. Wang, and W. Y. Wang. A dataset for answering time-sensitive questions. In \emph{NeurIPS Datasets and Benchmarks}, 2021.
+\bibitem{lewis2020rag} P. Lewis et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. In \emph{NeurIPS}, 2020.
+\bibitem{gao2023rarr} L. Gao, Z. Dai, P. Pasupat, A. Chen, and A. T. Chien. RARR: Researching and revising what language models say, using language models. In \emph{ACL}, 2023.
+\bibitem{wang2022e5} L. Wang et al. Text embeddings by weakly-supervised contrastive pre-training. arXiv:2212.03533, 2022.
+\bibitem{he2021deberta} P. He, J. Gao, and W. Chen. DeBERTaV3: Improving DeBERTa using ELECTRA-style pre-training with gradient-disentangled embedding sharing. arXiv:2111.09543, 2021.
+\end{thebibliography}
+
+\appendix
+\section{Reproduction}
+
+An \href{https://xya6798.github.io/d9-evidence-replay/}{interactive evidence replay} exposes the source and citation records for q\_001 and q\_042.
+
+From the submission root, replay all 100 ratings with Python 3.10 or newer:
+\begin{verbatim}
+python code/c_scoring/reproduce_main.py
+\end{verbatim}
+The command checks the frozen input hashes and compares the regenerated table
+and scored items with \path{results/confirmed_metrics/}. The official T2 score
+credits textual expressions of insufficient evidence. The B diagnostic entry
+point \path{reproduce.ps1} uses the explicit abstention flag and T1 labels for
+27 G0 responses. The offline replay and citation and span audits are under
+\path{audit/}.
+
+\end{document}

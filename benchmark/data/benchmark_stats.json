@@ -1,0 +1,31 @@
+{
+  "n_items": 82,
+  "n_t1": 64,
+  "n_t2": 18,
+  "n_ambiguous_t1": 4,
+  "n_unanswerable_t2": 18,
+  "split": {
+    "test": 50,
+    "dev": 32
+  },
+  "test_total": 50,
+  "split_by_category": {
+    "outdated_premise": {
+      "test": 39,
+      "dev": 25
+    },
+    "missing_evidence": {
+      "test": 11,
+      "dev": 7
+    }
+  },
+  "corpus_chunks": 14123,
+  "pairs": 23600,
+  "t1_pmids": 31,
+  "t2_holdout_pmids": 18,
+  "t2_max_similarity": {
+    "min": 0.10358541465108113,
+    "max": 0.34166947326380187
+  },
+  "note": "T2 is a controlled document-holdout set, not a clinical absence annotation."
+}

@@ -1,0 +1,37 @@
+{
+  "version": "v1.0-final",
+  "status": "final; T2 recheck completed and replacements frozen",
+  "test_items": 50,
+  "t1_test": 39,
+  "t2_test": 11,
+  "ambiguous_test": 4,
+  "pairs_total": 23600,
+  "pairs_both_in_corpus": 21830,
+  "pairs_one_missing": 0,
+  "pairs_both_missing": 1770,
+  "pairs_formal_written": 21830,
+  "pairs_question_field_removed": true,
+  "files": {
+    "blind_test_public": "E:\\MSTA\\自然语言处理\\final\\benchmark\\blind\\test_public.jsonl",
+    "private_qid_map": "E:\\MSTA\\自然语言处理\\final\\benchmark\\private\\qid_map.json",
+    "formal_pairs": "E:\\MSTA\\自然语言处理\\final\\benchmark\\data\\pairs.jsonl"
+  },
+  "sha256": {
+    "blind_test_public": "13605d23777be6f5ebc4591753983b195024c575c93d385b531edf73ba1106d0",
+    "test_gold": "36354a84c351dca0e6540a4ade1b2556e21e328cc1c4f35c4cfc0be8ad5861bc",
+    "formal_pairs": "4df2f3d970adc88183352e9b26bc0fb5217bae196723d1177ecb316a19ad616d"
+  },
+  "t2_same_source_groups": {
+    "25817888": [
+      "t2_0016",
+      "t2_0018"
+    ]
+  },
+  "t2_replacements": {
+    "t2_0002": "ten_023574",
+    "t2_0007": "ten_021827",
+    "t2_0008": "ten_018692",
+    "t2_0018": "ten_019601"
+  },
+  "frozen_at": "2026-12-10"
+}

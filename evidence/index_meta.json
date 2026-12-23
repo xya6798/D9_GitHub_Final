@@ -1,0 +1,14 @@
+{
+  "index_version": 1,
+  "embedding_model": "intfloat/e5-large-v2",
+  "corpus_sha256": "a10edd693a901d237fcf85f1d2c1b881c734d7911d05474c0eef65fbe61f402e",
+  "chunk_count": 14123,
+  "dimension": 1024,
+  "vector_file": "embeddings-a10edd693a901d237fcf85f1d2c1b881c734d7911d05474c0eef65fbe61f402e.npy",
+  "benchmark_version": "v1.0-final",
+  "corpus_chunks": 14123,
+  "top_k": 50,
+  "blind_top_k": 10,
+  "t2_holdout_removed": true,
+  "built_at": "2026-12-08"
+}

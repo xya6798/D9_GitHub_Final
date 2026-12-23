@@ -1,0 +1,131 @@
+[
+  {
+    "question_id": "t1_0006",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Drugs that can be used for the treatment of active pouchitis include: - Metronidazole (400 mg thrice a day for chronic active pouchitis, or 250 mg thrice a day) - Ciprofloxacin (500 mg twice a day) - Budesonide enema (2 g daily) - Oral mesalamine - Topical\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-61",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8980441093444824,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-136",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8486369252204895,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-58",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8439071774482727,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "Yes; metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis [1].",
+    "G0": {
+      "answer": "Yes; metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Yes; metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis, and metronidazole in a dose of 250 mg three times daily is often used in clinical practice [1]."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily, or with budesonide enema 2 g daily (not available in the United States) [1]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [3]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes; metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Yes; metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis, and metronidazole in a dose of 250 mg three times daily is often used in clinical practice [1]."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily, or with budesonide enema 2 g daily (not available in the United States) [1]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [3]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "20068560-new-61"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "20068560-new-61"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  }
+]

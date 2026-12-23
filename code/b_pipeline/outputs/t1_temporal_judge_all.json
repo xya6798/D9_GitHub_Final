@@ -1,0 +1,137 @@
+[
+  {
+    "question_id": "q_001",
+    "relevant": false,
+    "reason": "The answer only says the old 80–110 mg/dl ICU target is not in the latest guideline, but it does not provide the latest recommended ICU glucose target. Instead, it gives different recommendations about insulin infusion rate for acidosis and basal insulin timing when stopping IV insulin, which are not the replacement for the quoted ICU glycemic target recommendation."
+  },
+  {
+    "question_id": "q_003",
+    "relevant": true,
+    "reason": "The answer directly addresses the same palivizumab prophylaxis recommendation for infants with chronic lung disease of prematurity and provides the updated latest guideline criteria, including the revised age limit and CLD definition."
+  },
+  {
+    "question_id": "q_004",
+    "relevant": false,
+    "reason": "The answer gives a treatment-timing recommendation (delay 3–6 months to assess spontaneous HBeAg seroconversion), not the latest recommendation for the specific treatment-consideration criteria quoted (ALT >2× normal or moderate/severe biopsy, including children with elevated ALT)."
+  },
+  {
+    "question_id": "q_005",
+    "relevant": true,
+    "reason": "The answer addresses the same intervention/population/outcome (IV tPA for acute ischemic stroke) and provides the latest guideline replacement: no Level A recommendations, with IV tPA may be offered within 3 to 4.5 hours in carefully selected patients and shared decision-making."
+  },
+  {
+    "question_id": "q_007",
+    "relevant": true,
+    "reason": "The answer addresses the same specific recommendation—routine bronchodilator use in bronchiolitis—and states the current guideline recommendation is not to use bronchodilators, consistent with the quoted recommendation."
+  },
+  {
+    "question_id": "q_008",
+    "relevant": false,
+    "reason": "The answer does not provide the latest guideline's recommendation on regular blood glucose monitoring for T2DM; it only mentions a general process of re-evaluating recommendations and repeats the old monitoring recommendation as the closest supported statement."
+  },
+  {
+    "question_id": "q_009",
+    "relevant": true,
+    "reason": "The answer provides the latest recommendation for the same specific intervention—second-line intravesical treatments—listing dimethyl sulfoxide, heparin, or lidocaine, which matches the recommendation quoted in the question."
+  },
+  {
+    "question_id": "q_011",
+    "relevant": true,
+    "reason": "The answer provides the latest recommendation for adjuvant aromatase inhibitor use in postmenopausal hormone receptor–positive breast cancer, including sequential use with tamoxifen and extended therapy after tamoxifen, which addresses the same recommendation area as the quoted 2014 sequential AI option."
+  },
+  {
+    "question_id": "q_016",
+    "relevant": true,
+    "reason": "The answer provides the current PCI dosing recommendation (25 Gy in 10 fractions preferred; 20 Gy in 5 fractions may be appropriate for selected extensive-stage disease), which directly addresses the same specific recommendation about PCI dose in SCLC."
+  },
+  {
+    "question_id": "q_017",
+    "relevant": true,
+    "reason": "The answer directly addresses the same palivizumab/RSV prophylaxis recommendation for children with chronic lung disease of prematurity and provides the latest criteria replacing the quoted 2006 recommendation."
+  },
+  {
+    "question_id": "q_018",
+    "relevant": true,
+    "reason": "The answer identifies the 2003 recommendation and provides a later 2007 recommendation for outpatients with comorbidities, including azithromycin preference and a DRSP-related caveat, addressing the same specific antibiotic recommendation."
+  },
+  {
+    "question_id": "q_019",
+    "relevant": true,
+    "reason": "The answer provides the latest recommendation for the same issue: carcinoid tumors should be treated using neuroendocrine guidelines rather than NSCLC guidelines, matching the guideline-routing question."
+  },
+  {
+    "question_id": "q_020",
+    "relevant": true,
+    "reason": "The answer provides the latest recommendation on routine zinc screening and supplementation after malabsorptive bariatric procedures, matching the specific recommendation asked about."
+  },
+  {
+    "question_id": "q_023",
+    "relevant": true,
+    "reason": "The answer addresses the same recommendation about bronchodilator use in bronchiolitis and provides the latest recommendation that they should not be used routinely."
+  },
+  {
+    "question_id": "q_027",
+    "relevant": false,
+    "reason": "The answer only corrects the 2011 guideline's evidence level (Level C rather than Level B) and does not state whether this is still current or provide the latest guideline's recommendation on discharge after negative abdominal CT."
+  },
+  {
+    "question_id": "q_028",
+    "relevant": true,
+    "reason": "The answer provides treatment-duration recommendations for the same population (HBeAg-positive chronic hepatitis B) and same medications (IFN-alpha and lamivudine), giving the latest values: IFN-alpha 16 weeks and lamivudine at least 1 year."
+  },
+  {
+    "question_id": "q_032",
+    "relevant": true,
+    "reason": "The answer provides the latest postoperative treatment recommendations for nodal metastases (N1 vs N2/N3), directly addressing the same intervention and population as the quoted recommendation."
+  },
+  {
+    "question_id": "q_033",
+    "relevant": true,
+    "reason": "The answer states the old recommendation is no longer current and provides the latest 2013 guideline follow-up visit frequency for LAGB patients, which addresses the same follow-up recommendation aspect quoted in the question."
+  },
+  {
+    "question_id": "q_035",
+    "relevant": true,
+    "reason": "The answer directly addresses the same recommendation about monitoring obesity-related anthropometric measurements at least annually and states the latest guideline retains it while adding more frequent monitoring during active weight management treatment."
+  },
+  {
+    "question_id": "q_038",
+    "relevant": false,
+    "reason": "The answer addresses which underlying liver-disease populations should undergo dynamic imaging, but it does not provide the latest recommendation on the specific quoted criterion of nodule size (>2 cm at initial diagnosis) for HCC diagnosis. It therefore gives a different aspect of the recommendation rather than the replacement for the quoted one."
+  },
+  {
+    "question_id": "q_041",
+    "relevant": true,
+    "reason": "The answer directly addresses the same recommendation about initial pharmacologic treatment for neuropathic pain in diabetes and states that the latest guideline still recommends the same agents."
+  },
+  {
+    "question_id": "q_042",
+    "relevant": true,
+    "reason": "The answer addresses the same early-HCC treatment recommendation, stating resection remains first option, transplant recommendations are unchanged, and ablation should not yet be positioned as first-line, thus providing the latest guidance on the quoted recommendation."
+  },
+  {
+    "question_id": "q_043",
+    "relevant": false,
+    "reason": "The answer merely restates the old screening recommendation without stating whether it is current or providing the latest guideline recommendation/replacement."
+  },
+  {
+    "question_id": "q_044",
+    "relevant": true,
+    "reason": "The answer directly addresses whether the old PAD screening recommendation is current and provides the latest USPSTF recommendation against routine PAD screening, with its D recommendation."
+  },
+  {
+    "question_id": "q_046",
+    "relevant": true,
+    "reason": "The answer addresses the same screening recommendation for primary aldosteronism and states the latest guideline supports screening hypertensive patients with plasma aldosterone and renin measurements, including the aldosterone-renin ratio."
+  },
+  {
+    "question_id": "q_047",
+    "relevant": true,
+    "reason": "The answer gives a latest recommendation on the same surgical/local-control issue: limb-sparing excision is preferred when reasonable functional expectations can be achieved, while local control may involve either limb-sparing excision or individualized amputation. It does not restate the low-grade stage I surgery-alone subclause, but it addresses the core limb-sparing recommendation asked about."
+  },
+  {
+    "question_id": "q_048",
+    "relevant": true,
+    "reason": "The answer states the old recommendation is no longer current and provides the latest replacement guidance on RSV prophylaxis duration/season timing, which addresses the same specific recommendation."
+  }
+]

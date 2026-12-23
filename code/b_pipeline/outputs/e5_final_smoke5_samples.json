@@ -1,0 +1,721 @@
+[
+  {
+    "question_id": "q_001",
+    "question": "According to the 2009 AACE guideline on bariatric cosponsored metabolic nonsurgical nutritional obes, the guidance states: \"In the ICU, all blood glucose levels should ideally be maintained within the range of 80–110 mg/dl using an intravenous insulin infusion. This can be achieved with a nurse-driven, dynamic intensive insulin therapy protocol.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "23529939-new-33",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8490994572639465,
+        "title": "Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient--2013 update: cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "41358892-new-8",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8735041618347168,
+        "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "41358892-new-6",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.871828556060791,
+        "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026."
+      }
+    ],
+    "draft_answer": "No. The current ICU glycemic goal is not 80–110 mg/dL. Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia [3]. Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [4]. More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia [3].",
+    "G0": {
+      "answer": "No. The current ICU glycemic goal is not 80–110 mg/dL. Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia [3]. Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [4]. More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia [3].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "No, maintaining all ICU blood glucose levels at 80–110 mg/dL using an intravenous insulin infusion is not the current recommendation [3]."
+        },
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia [3]."
+        },
+        {
+          "chunk_id": "41358892-new-18",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [4]."
+        },
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia [3]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No. The current ICU glycemic goal is not 80–110 mg/dL. Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia [3]. Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [4]. More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia [3].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "No, maintaining all ICU blood glucose levels at 80–110 mg/dL using an intravenous insulin infusion is not the current recommendation [3]."
+        },
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia [3]."
+        },
+        {
+          "chunk_id": "41358892-new-18",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [4]."
+        },
+        {
+          "chunk_id": "41358892-new-6",
+          "year": 2026,
+          "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia [3]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No. The current ICU glycemic goal is not 80–110 mg/dL.",
+          "citations": [],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Once therapy is initiated, a glycemic goal of 140–180 mg/dL is recommended for most critically ill individuals in the ICU with hyperglycemia .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals .",
+          "citations": [
+            4
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c4",
+          "text": "More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s4",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9965,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8333,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8672,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer directly updates the same ICU glycemic target recommendation, stating that 80–110 mg/dL is no longer current and that 140–180 mg/dL is recommended for most critically ill patients, with IV insulin and possible individualized stricter goals.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "q_002",
+    "question": "According to the 2008 EndoSoc guideline on aldosteronism diagnosis japan primary treatment, the guidance states: \"For continuous cosyntropin, an infusion of 50 $\\mu$g cosyntropin per hour is begun 30 min before adrenal vein catheterization and continued throughout the procedure. For the bolus technique, 250 $\\mu$g cosyntropin is administered via iv administration.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "21828936-new-21",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.843226969242096,
+        "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "21828936-new-23",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8408348560333252,
+        "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "21828936-new-26",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8452355861663818,
+        "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009."
+      }
+    ],
+    "draft_answer": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling [1]. The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein [1].",
+    "G0": {
+      "answer": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling [1]. The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "21828936-new-21",
+          "year": 2011,
+          "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009.",
+          "supporting_quote": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling [1]."
+        },
+        {
+          "chunk_id": "21828936-new-21",
+          "year": 2011,
+          "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009.",
+          "supporting_quote": "The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling [1]. The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein [1].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "21828936-new-21",
+          "year": 2011,
+          "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009.",
+          "supporting_quote": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling [1]."
+        },
+        {
+          "chunk_id": "21828936-new-21",
+          "year": 2011,
+          "title": "Guidelines for the diagnosis and treatment of primary aldosteronism--the Japan Endocrine Society 2009.",
+          "supporting_quote": "The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the latest guideline recommends administering 0.25 mg of synthetic ACTH (tetracosactide acetate: Cortrosyn) through the 3-way stopper of the line in the elbow vein for adrenal vein sampling .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest guideline recommends sampling blood within 15 to 45 minutes after ACTH stimulation from the right adrenal vein, femoral or peripheral vein (or inferior vena cava distal to the renal vein), and left adrenal vein .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0023,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.85,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer gives the latest recommendation for ACTH/cosyntropin administration during adrenal vein sampling, the same specific intervention addressed by the quoted old guideline, rather than merely saying the old recommendation is outdated.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "q_003",
+    "question": "According to the 2006 AAP guideline on bronchiolitis clinical diagnosis management practice prevent, the guidance states: \"Palivizumab prophylaxis should be considered for infants and children younger than 24 months of age with chronic lung disease (CLD) of prematurity who have required medical therapy (supplemental oxygen, bronchodilator or diuretic or corticosteroid therapy)\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "25349312-new-9",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8906958103179932,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "25349312-new-6",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8631194233894348,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "25349312-new-63",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8833128213882446,
+        "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis."
+      }
+    ],
+    "draft_answer": "No, the quoted 2006 recommendation is not current. Clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life. Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season.",
+    "G0": {
+      "answer": "No, the quoted 2006 recommendation is not current. Clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life. Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "25349312-new-9",
+          "year": 2014,
+          "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+          "supporting_quote": "No, clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life."
+        },
+        {
+          "chunk_id": "25349312-new-65",
+          "year": 2014,
+          "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+          "supporting_quote": "Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the quoted 2006 recommendation is not current. Clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life. Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season.",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "25349312-new-9",
+          "year": 2014,
+          "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+          "supporting_quote": "No, clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life."
+        },
+        {
+          "chunk_id": "25349312-new-65",
+          "year": 2014,
+          "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis.",
+          "supporting_quote": "Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the quoted 2006 recommendation is not current.",
+          "citations": [],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Clinicians should administer palivizumab during the first year of life to infants with chronic lung disease of prematurity defined as preterm infants <32 weeks 0 days’ gestation who require >21% oxygen for at least the first 28 days of life.",
+          "citations": [],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "Clinicians should administer monthly prophylaxis for the remainder of the season to a child who meets these criteria and is in the first 24 months of life and continues to require supplemental oxygen, diuretic therapy, or chronic corticosteroid therapy within 6 months of the start of the RSV season.",
+          "citations": [],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9987,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9953,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.913,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the old recommendation is outdated and provides the latest palivizumab prophylaxis recommendation for infants with chronic lung disease of prematurity, including updated gestational age and oxygen criteria and timing of prophylaxis.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "q_004",
+    "question": "According to the 2001 AASLD guideline on chronic hepatitis, the guidance states: \"Treatment should be considered for patients with HBeAg-positive chronic hepatitis B in the following scenarios: * Patients with ALT greater than 2 times normal or moderate/severe hepatitis on biopsy. * Children with elevated ALT greater than 2 times normal.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "14999707-new-14",
+        "year": 2004,
+        "version_role": "new",
+        "score": 0.8747240304946899,
+        "title": "Chronic hepatitis B: update of recommendations."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "14999707-new-13",
+        "year": 2004,
+        "version_role": "new",
+        "score": 0.8595296144485474,
+        "title": "Chronic hepatitis B: update of recommendations."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "14999707-new-5",
+        "year": 2004,
+        "version_role": "new",
+        "score": 0.8284728527069092,
+        "title": "Chronic hepatitis B: update of recommendations."
+      }
+    ],
+    "draft_answer": "No. The latest identified AASLD update retains treatment consideration for HBeAg-positive chronic hepatitis B with ALT greater than 2 times normal or moderate/severe hepatitis on biopsy, but adds a 3- to 6-month delay in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs. For children, treatment should be considered if ALT greater than 2 times normal remains elevated for longer than 6 months.",
+    "G0": {
+      "answer": "No. The latest identified AASLD update retains treatment consideration for HBeAg-positive chronic hepatitis B with ALT greater than 2 times normal or moderate/severe hepatitis on biopsy, but adds a 3- to 6-month delay in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs. For children, treatment should be considered if ALT greater than 2 times normal remains elevated for longer than 6 months.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "No, the quoted 2001 recommendation is not current as stated [2]."
+        },
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Treatment should be considered for patients with HBeAg-positive chronic hepatitis B who have ALT greater than 2 times normal or moderate/severe hepatitis on biopsy [2]."
+        },
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Treatment should be delayed for 3 to 6 months in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs [2]."
+        },
+        {
+          "chunk_id": "14999707-new-14",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Children with elevated ALT greater than 2 times normal should be considered for treatment if ALT levels remain elevated at this level for longer than 6 months [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "support_ratio_below_threshold",
+      "citations": [
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "No, the quoted 2001 recommendation is not current as stated [2]."
+        },
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Treatment should be considered for patients with HBeAg-positive chronic hepatitis B who have ALT greater than 2 times normal or moderate/severe hepatitis on biopsy [2]."
+        },
+        {
+          "chunk_id": "14999707-new-13",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Treatment should be delayed for 3 to 6 months in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs [2]."
+        },
+        {
+          "chunk_id": "14999707-new-14",
+          "year": 2004,
+          "title": "Chronic hepatitis B: update of recommendations.",
+          "supporting_quote": "Children with elevated ALT greater than 2 times normal should be considered for treatment if ALT levels remain elevated at this level for longer than 6 months [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No. The latest identified AASLD update retains treatment consideration for HBeAg-positive chronic hepatitis B with ALT greater than 2 times normal or moderate/severe hepatitis on biopsy, but adds a 3- to 6-month delay in persons with compensated liver disease to determine whether spontaneous HBeAg seroconversion occurs.",
+          "citations": [],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "For children, treatment should be considered if ALT greater than 2 times normal remains elevated for longer than 6 months.",
+          "citations": [],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0002,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.998,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "q_005",
+    "question": "According to the 2013 ACEP guideline on activator acute clinical intravenous ischemic management pla, the guidance states: \"IV tPA should be offered to acute ischemic stroke patients who meet National Institute of Neurological Disorders and Stroke (NINDS) inclusion/exclusion criteria and can be treated within 3 hours after symptom onset (Level A recommendation).\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26304253-new-21",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8843827247619629,
+        "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26304253-new-4",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8876488208770752,
+        "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26304253-new-3",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8867844939231873,
+        "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department."
+      }
+    ],
+    "draft_answer": "No, the quoted 2013 Level A recommendation is not current [9]. The latest ACEP policy specifies no Level A recommendations for IV tPA within 3 hours of symptom onset [9]. With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication [9]. The increased risk of symptomatic intracerebral hemorrhage should be considered when deciding whether to administer IV tPA to patients with acute ischemic stroke [9]. When feasible, shared decisionmaking between the patient and/or his or her surrogate and a member of the health care team should include a discussion of potential benefits and harms prior to the decision whether to administer IV tPA for acute ischemic stroke [9].",
+    "G0": {
+      "answer": "No, the quoted 2013 Level A recommendation is not current [9]. The latest ACEP policy specifies no Level A recommendations for IV tPA within 3 hours of symptom onset [9]. With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication [9]. The increased risk of symptomatic intracerebral hemorrhage should be considered when deciding whether to administer IV tPA to patients with acute ischemic stroke [9]. When feasible, shared decisionmaking between the patient and/or his or her surrogate and a member of the health care team should include a discussion of potential benefits and harms prior to the decision whether to administer IV tPA for acute ischemic stroke [9].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "No, the quoted 2013 Level A recommendation is not current [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "The latest ACEP policy specifies no Level A recommendations for IV tPA within 3 hours of symptom onset [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "The increased risk of symptomatic intracerebral hemorrhage should be considered when deciding whether to administer IV tPA to patients with acute ischemic stroke [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "When feasible, shared decisionmaking between the patient and/or his or her surrogate and a member of the health care team should include a discussion of potential benefits and harms prior to the decision whether to administer IV tPA for acute ischemic stroke [9]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "support_ratio_below_threshold",
+      "citations": [
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "No, the quoted 2013 Level A recommendation is not current [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "The latest ACEP policy specifies no Level A recommendations for IV tPA within 3 hours of symptom onset [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "The increased risk of symptomatic intracerebral hemorrhage should be considered when deciding whether to administer IV tPA to patients with acute ischemic stroke [9]."
+        },
+        {
+          "chunk_id": "26304253-new-11",
+          "year": 2015,
+          "title": "Clinical Policy: Use of Intravenous Tissue Plasminogen Activator for the Management of Acute Ischemic Stroke in the Emergency Department.",
+          "supporting_quote": "When feasible, shared decisionmaking between the patient and/or his or her surrogate and a member of the health care team should include a discussion of potential benefits and harms prior to the decision whether to administer IV tPA for acute ischemic stroke [9]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the quoted 2013 Level A recommendation is not current .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest ACEP policy specifies no Level A recommendations for IV tPA within 3 hours of symptom onset .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c3",
+          "text": "With a goal to improve functional outcomes, IV tPA should be offered and may be given to selected patients with acute ischemic stroke within 3 hours after symptom onset at institutions where systems are in place to safely administer the medication .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s3",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c4",
+          "text": "The increased risk of symptomatic intracerebral hemorrhage should be considered when deciding whether to administer IV tPA to patients with acute ischemic stroke .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s4",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c5",
+          "text": "When feasible, shared decisionmaking between the patient and/or his or her surrogate and a member of the health care team should include a discussion of potential benefits and harms prior to the decision whether to administer IV tPA for acute ischemic stroke .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s5",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0005,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0004,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0526,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0012,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9966,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  }
+]

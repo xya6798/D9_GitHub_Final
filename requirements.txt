@@ -1,0 +1,4 @@
+transformers==5.24.1
+torch==2.15.0
+requests
+numpy

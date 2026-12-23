@@ -1,0 +1,486 @@
+[
+  {
+    "question_id": "t1_0006",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Drugs that can be used for the treatment of active pouchitis include: - Metronidazole (400 mg thrice a day for chronic active pouchitis, or 250 mg thrice a day) - Ciprofloxacin (500 mg twice a day) - Budesonide enema (2 g daily) - Oral mesalamine - Topical\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-61",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8980439901351929,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-58",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8439071178436279,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-19",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8755898475646973,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) [2]. Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [2].",
+    "G0": {
+      "answer": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) [2]. Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) [2]. Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [2].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) [2]."
+        },
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No; patients who develop typical symptoms and signs of pouchitis after the IPAA should be treated with a short course of antibiotics (Evidence A) .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "Controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0002,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the old recommendation is not current and provides the latest guideline recommendation for treating pouchitis, including short-course antibiotics with metronidazole or ciprofloxacin, which addresses the same specific recommendation about drug treatment for active pouchitis.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0007",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"For patients receiving DMARD-only therapy who have consistently moderate to high disease activity despite treatment, the recommendation is that either triple-DMARD therapy should be initiated by adding SSZ and HCQ to optimize MTX therapy, or a TNF inhibitor\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-42",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8559912443161011,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-60",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8686903715133667,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-104",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8251401782035828,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "No; the latest 2015 ACR guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications for its use [5].",
+    "G0": {
+      "answer": "No; the latest 2015 ACR guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications for its use [5].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "In patients whose DMARDs have not been effective and who have not yet received TNFi therapy, TNFi therapy should be tried unless there are contraindications for its use."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; the latest 2015 ACR guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications for its use [5].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "26545825-new-52",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "In patients whose DMARDs have not been effective and who have not yet received TNFi therapy, TNFi therapy should be tried unless there are contraindications for its use."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No; the latest 2015 ACR guideline recommends that TNFi therapy should be tried when DMARDs have not been effective and TNFi therapy has not yet been given, unless there are contraindications for its use .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0029,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer says the old recommendation is outdated and gives the 2015 ACR latest recommendation for TNFi use after DMARD failure in the same DMARD-refractory RA population; omitting the triple-DMARD alternative does not make it a different recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0009",
+    "question": "According to the 2003 ASA-anes guideline on airway difficult, the guidance states: \"Devices that can be used for intubation include: - Rigid laryngoscopic blades of alternative design or size - Fiberoptic guided intubation - An intubating stylet, tube changer, or gum elastic bougie - A lighted stylet or light wand - Retrograde intubation -\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "23364566-new-25",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8666693568229675,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "23364566-new-21",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8590678572654724,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "23364566-new-30",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8574177026748657,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      }
+    ],
+    "draft_answer": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change [4]. The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway [2].",
+    "G0": {
+      "answer": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change [4]. The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "23364566-new-3",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change [4]."
+        },
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change [4]. The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway [2].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "23364566-new-3",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change [4]."
+        },
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, the 2013 updated guideline recommends no change to the prior recommendations because new findings did not necessitate a change .",
+          "citations": [
+            4
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest guideline recommends a preplanned preinduction strategy that includes consideration of noninvasive interventions intended to manage a difficult airway .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s2",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0036,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer directly states that the 2013 updated guideline made no change to the prior recommendations, so the listed intubation devices remain current; although it also mentions a broader preinduction strategy, it still addresses the same recommendation by affirming no change.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t2_0002",
+    "question": "What specific monitoring requirement is needed for the neonatal and young pediatric population during MR scans?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "27354454-new-58",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8480833172798157,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "27354454-new-2",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.851917028427124,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "27354454-new-1",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8310871720314026,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      }
+    ],
+    "draft_answer": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient [1].",
+    "G0": {
+      "answer": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "27354454-new-58",
+          "year": 2016,
+          "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016.",
+          "supporting_quote": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "MRI-compatible pulse oximeters and capnographs capable of continuous function during scanning should be used in any sedated or restrained pediatric patient .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": {
+        "relevant": true,
+        "reason": "The answer directly addresses the question by specifying MRI-compatible pulse oximeters and capnographs with continuous function during scanning for sedated or restrained pediatric patients, which covers the neonatal and young pediatric population during MR scans.",
+        "error": null
+      },
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0004",
+    "question": "What are the diagnostic criteria used to identify autoimmune hepatitis?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_ped_hodgkin-new-84",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8437284231185913,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "21374666-new-1",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.842483639717102,
+        "title": "Management of hepatocellular carcinoma: an update."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "21374666-new-6",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8420026302337646,
+        "title": "Management of hepatocellular carcinoma: an update."
+      }
+    ],
+    "draft_answer": "No diagnostic criteria for autoimmune hepatitis were identified in the evidence [3].",
+    "G0": {
+      "answer": "No diagnostic criteria for autoimmune hepatitis were identified in the evidence [3].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "21374666-new-6",
+          "year": 2011,
+          "title": "Management of hepatocellular carcinoma: an update.",
+          "supporting_quote": "No diagnostic criteria for autoimmune hepatitis were identified in the evidence [3]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "no_core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "21374666-new-6",
+          "year": 2011,
+          "title": "Management of hepatocellular carcinoma: an update.",
+          "supporting_quote": "No diagnostic criteria for autoimmune hepatitis were identified in the evidence [3]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No diagnostic criteria for autoimmune hepatitis were identified in the evidence .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s1",
+          "method": "sentence_fallback"
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": {
+        "relevant": true,
+        "reason": "The answer directly addresses the question about diagnostic criteria for autoimmune hepatitis by stating that no such criteria were identified in the evidence.",
+        "error": null
+      },
+      "temporal_relevance": null
+    }
+  }
+]

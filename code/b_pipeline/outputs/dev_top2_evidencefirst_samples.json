@@ -1,0 +1,2719 @@
+[
+  {
+    "question_id": "t1_0006",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Drugs that can be used for the treatment of active pouchitis include: - Metronidazole (400 mg thrice a day for chronic active pouchitis, or 250 mg thrice a day) - Ciprofloxacin (500 mg twice a day) - Budesonide enema (2 g daily) - Oral mesalamine - Topical\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-61",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8980441093444824,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-136",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8486369252204895,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-58",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8439071774482727,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [3].",
+    "G0": {
+      "answer": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [3].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A)."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily, or with budesonide enema 2 g daily (not available in the United States)."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) [3].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-58",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A)."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Metronidazole in a dose of 400 mg three times daily or 20 mg/kg per day is effective in the treatment of chronic active pouchitis; in clinical practice, metronidazole in a dose of 250 mg three times daily is often used."
+        },
+        {
+          "chunk_id": "20068560-new-61",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Controlled trials showed at least similar efficacy with ciprofloxacin 500 mg twice daily, or with budesonide enema 2 g daily (not available in the United States)."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, controlled trial studies show efficacy for metronidazole in a dose of 400 mg three times daily, or 20 mg/kg daily, or ciprofloxacin 500 mg twice daily (Evidence A) .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "20068560-new-58"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9905,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation—drug treatment for active pouchitis—and provides current dosing/evidence for metronidazole and ciprofloxacin, which are part of the original recommendation. It does not need to repeat every quoted subclause to be relevant.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0007",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"For patients receiving DMARD-only therapy who have consistently moderate to high disease activity despite treatment, the recommendation is that either triple-DMARD therapy should be initiated by adding SSZ and HCQ to optimize MTX therapy, or a TNF inhibitor\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-42",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8559912443161011,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-78",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8532745838165283,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-60",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8686902523040771,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0009",
+    "question": "According to the 2003 ASA-anes guideline on airway difficult, the guidance states: \"Devices that can be used for intubation include: - Rigid laryngoscopic blades of alternative design or size - Fiberoptic guided intubation - An intubating stylet, tube changer, or gum elastic bougie - A lighted stylet or light wand - Retrograde intubation -\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "23364566-new-25",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8666693568229675,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "23364566-new-21",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8590678572654724,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "23364566-new-30",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.857417643070221,
+        "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway."
+      }
+    ],
+    "draft_answer": "No; the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2].",
+    "G0": {
+      "answer": "No; the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "No; the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "23364566-new-21",
+          "year": 2013,
+          "title": "Practice guidelines for management of the difficult airway: an updated report by the American Society of Anesthesiologists Task Force on Management of the Difficult Airway.",
+          "supporting_quote": "No; the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation, and (8) lighted stylets or light wands [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "23364566-new-21"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the latest guideline states that noninvasive interventions intended to manage a difficult airway include (1) awake intubation, (2) video-assisted laryngoscopy, (3) intubating stylets or tube-changers, (4) SGA for ventilation (e.g., LMA, laryngeal tube), (5) SGA for intubation (e.g., ILMA), (6) rigid laryngoscopic blades of varying design and size, (7) fiberoptic-guided intubation and (8) lighted stylets or light wands .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "23364566-new-21"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0042,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9143,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer directly addresses whether the 2003 device list is current and provides the latest guideline's updated list of noninvasive interventions/devices for difficult airway management, which is the same recommendation aspect.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0010",
+    "question": "According to the 2009 ASCO guideline on cell lung non small stage systemic therapy, the guidance states: \"For patients with stage IV NSCLC and activating EGFR mutations, the first-line use of gefitinib may be recommended. Recommendation A7 supports the first-line use of gefitinib over carboplatin and paclitaxel in patients whose NSCLC tumors harbor EGFR mutation.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26324367-new-0",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8864381313323975,
+        "title": "Systemic Therapy for Stage IV Non-Small-Cell Lung Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26324367-new-1",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8686991930007935,
+        "title": "Systemic Therapy for Stage IV Non-Small-Cell Lung Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_sclc-new-77",
+        "year": 2027,
+        "version_role": "new",
+        "score": 0.8383204936981201,
+        "title": "Small Cell Lung Cancer, NCCN Guidelines Version-2027"
+      }
+    ],
+    "draft_answer": "No; the latest quoted first-line recommendation for patients with sensitizing EGFR mutations is afatinib, erlotinib, or gefitinib [1].",
+    "G0": {
+      "answer": "No; the latest quoted first-line recommendation for patients with sensitizing EGFR mutations is afatinib, erlotinib, or gefitinib [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26324367-new-0",
+          "year": 2015,
+          "title": "Systemic Therapy for Stage IV Non-Small-Cell Lung Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update.",
+          "supporting_quote": "No; the latest quoted first-line recommendation for patients with sensitizing EGFR mutations is afatinib, erlotinib, or gefitinib [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "no_core_claim_supported",
+      "citations": [],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26324367-new-0"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the latest quoted first-line recommendation for patients with sensitizing EGFR mutations is afatinib, erlotinib, or gefitinib .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26324367-new-0"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0014,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0179,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0011",
+    "question": "According to the 2012 AUA guideline on adults amendment bladder diagnosis neurogenic non overactive, the guidance states: \"Potential treatment options for patients with overactive bladder include: * Solifenacin (including solifenacin succinate and Mirabek Sustained-release 50 mg Tablets) * OnabotulinumtoxinA (including liposome-encapsulated OnabotulinumtoxinA) * Percutaneous\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "25623739-new-1",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8692755699157715,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "25623739-new-112",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8334814310073853,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "25623739-new-22",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8645073175430298,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0014",
+    "question": "According to the 2015 NCCN guideline on hodgkin lymphoma, the guidance states: \"For patients with stage IA to IIA disease who were initially treated with chemotherapy alone and experienced failure at the initial sites, the preferred treatment option is second-line systemic therapy with or without ISRT or HDT/ASCR.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_ped_hodgkin-new-114",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.829062819480896,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "nccn_ped_hodgkin-new-116",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8617772459983826,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_ped_hodgkin-new-113",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8531382083892822,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0015",
+    "question": "According to the 2009 SCCM guideline on adult assessment care critical critically enteral ill medici, the guidance states: \"For adult ICU patients with acute renal failure (ARF) or acute kidney injury (AKI), the recommendations are as follows: * **Energy and Protein:** Patients should be placed on standard enteral formulations, and standard ICU recommendations for protein and\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26773077-new-59",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8921890258789062,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26773077-new-58",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8508734703063965,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26773077-new-2",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8668253421783447,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      }
+    ],
+    "draft_answer": "Yes; the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed [1].",
+    "G0": {
+      "answer": "Yes; the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26773077-new-59",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "Yes; the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes; the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26773077-new-59",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "Yes; the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26773077-new-59"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the 2016 guideline states that, based on expert consensus, ICU patients with acute renal failure (ARF) or AKI should be placed on a standard enteral formulation and that standard ICU recommendations for protein (1.2–2 g/kg actual body weight per day) and energy (25–30 kcal/kg/d) provision should be followed .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26773077-new-59"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8565,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9929,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation—use of standard enteral formulations and standard ICU protein/energy targets for ICU patients with ARF/AKI—and provides the latest (2016) guideline recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0020",
+    "question": "According to the 2005 ACC/AHA guideline on clinical consensus disease evaluation ischemic noninvasive r, the guidance states: \"Women at an intermediate pretest risk of CAD should undergo exercise testing if they have a normal resting ECG and are capable of maximal exercise.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "25047587-new-24",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.896559476852417,
+        "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "25047587-new-80",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8661990165710449,
+        "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "25047587-new-83",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8831405639648438,
+        "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association."
+      }
+    ],
+    "draft_answer": "Yes; in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise [1].",
+    "G0": {
+      "answer": "Yes; in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "25047587-new-24",
+          "year": 2014,
+          "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association.",
+          "supporting_quote": "Yes; in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes; in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise [1].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "25047587-new-24",
+          "year": 2014,
+          "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association.",
+          "supporting_quote": "Yes; in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "25047587-new-24"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "in the 2014 consensus statement, the exercise ECG is the recommended initial noninvasive test of choice among symptomatic, intermediate IHD risk women with a normal baseline ECG who are able to exercise .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "25047587-new-24"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0132,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0045,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation for women at intermediate CAD/IHD risk with a normal ECG who can exercise, and provides the latest (2014) guideline recommendation that exercise ECG is the recommended initial noninvasive test.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0022",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"In patients with severe colitis who do not improve significantly after 7–10 days of maximal medical therapy (steroid-refractory), the options are either referral for surgery (colectomy) or treatment with intravenous cyclosporine.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-43",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8811753988265991,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-122",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8728489875793457,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-49",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8715300559997559,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment [9]. Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis [1].",
+    "G0": {
+      "answer": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment [9]. Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-48",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment [9]."
+        },
+        {
+          "chunk_id": "20068560-new-43",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment [9]. Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis [1].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-48",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment [9]."
+        },
+        {
+          "chunk_id": "20068560-new-43",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, patients with severe colitis who do not improve significantly after 3–5 days of maximal medical therapy are unlikely to benefit from prolongation of this medical treatment .",
+          "citations": [
+            9
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "20068560-new-48"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "Failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine in the patient with severe colitis .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "20068560-new-43"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0065,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation—management of steroid-refractory severe colitis—and provides the latest timing (3–5 days instead of 7–10 days) with the same options of colectomy or intravenous cyclosporine.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0023",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"Low-dose oral prednisone therapy (5-10 mg/d) should be considered in early rheumatoid arthritis, as evidence indicates that its disease-modifying and erosion-inhibiting benefits are sustained for at least 2 years.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-61",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.840318500995636,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-116",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8062210083007812,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-48",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8658468723297119,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline [8]. For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure [5].",
+    "G0": {
+      "answer": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline [8]. For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure [5].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26545825-new-6",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline [8]."
+        },
+        {
+          "chunk_id": "26545825-new-38",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure [5]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline [8]. For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure [5].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26545825-new-6",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline [8]."
+        },
+        {
+          "chunk_id": "26545825-new-38",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure [5]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the ACR developed a new 2015 RA pharmacologic treatment guideline .",
+          "citations": [
+            8
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26545825-new-6"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "For early rheumatoid arthritis, defined as disease duration <6 months, the 2015 guideline recommends considering adding low-dose glucocorticoids (#10 mg/day of prednisone or equivalent) in patients with moderate or high RA disease activity when starting DMARDs and in patients with DMARD failure or biologic failure .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26545825-new-38"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8139,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9874,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer identifies the 2015 ACR guideline and provides the updated recommendation for low-dose glucocorticoids in early rheumatoid arthritis, including the population and disease activity conditions.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0029",
+    "question": "According to the 2009 SCCM guideline on adult assessment care critical critically enteral ill medici, the guidance states: \"Immune-modulating enteral formulations should be used for the following appropriate patient populations: * Major elective surgery (specifically major elective GI surgery) * Trauma (specifically abdominal trauma index scores >20) * Burns (total body surface\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26773077-new-36",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8579471111297607,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26773077-new-84",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8571120500564575,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26773077-new-37",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8267002105712891,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      }
+    ],
+    "draft_answer": "No. The latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma [4].",
+    "G0": {
+      "answer": "No. The latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma [4].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26773077-new-71",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No, the latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No. The latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma [4].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26773077-new-71",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No, the latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No. The latest guideline suggests that immune-modulating formulations containing arginine and FO be considered in patients with severe trauma .",
+          "citations": [
+            4
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26773077-new-71"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.7327,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer explicitly states the old recommendation is no longer current and gives the latest guideline recommendation for immune-modulating enteral formulations in severe trauma, which is the same intervention/population aspect from the quoted recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0030",
+    "question": "According to the 2016 USPSTF guideline on cancer colorectal, the guidance states: \"The USPSTF recommends screening for colorectal cancer starting at age 50 years and continuing until age 75 years.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "34609459-new-2",
+        "year": 2021,
+        "version_role": "new",
+        "score": 0.809921145439148,
+        "title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "34609459-new-0",
+        "year": 2021,
+        "version_role": "new",
+        "score": 0.8809188604354858,
+        "title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_prostate_detection-new-27",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8643415570259094,
+        "title": "Prostate Cancer Early Detection, NCCN Guidelines Version-2026"
+      }
+    ],
+    "draft_answer": "No; the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years [2].",
+    "G0": {
+      "answer": "No; the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "34609459-new-0",
+          "year": 2021,
+          "title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement.",
+          "supporting_quote": "No; the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years [2].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "34609459-new-0",
+          "year": 2021,
+          "title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement.",
+          "supporting_quote": "No; the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "34609459-new-0"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the recent guideline from the US Preventive Services Task Force updated the task force recommendation for colorectal cancer screening to include adults aged 45 to 49 years .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "34609459-new-0"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0003,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.996,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same colorectal cancer screening recommendation and provides the updated USPSTF guidance that screening now includes adults aged 45 to 49, which is the latest replacement for the cited starting-age recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0036",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Intravenous cyclosporine is used as treatment for patients with severe colitis who are refractory to maximal medical therapy (specifically those who fail to demonstrate significant improvement within 7–10 days of intravenous steroids).\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-122",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8772479295730591,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-43",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8767830729484558,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-49",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8706833720207214,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis [2].",
+    "G0": {
+      "answer": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-43",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis [2].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "20068560-new-43",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No—the 2010 guideline states that failure to show significant improvement within 3–5 days is an indication for either colectomy or treatment with intravenous cyclosporine (CSA) in the patient with severe colitis .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "20068560-new-43"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8333,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer explicitly states the old 7–10 day threshold is no longer current and provides the latest guideline recommendation: failure to improve within 3–5 days is an indication for colectomy or IV cyclosporine in severe colitis, which addresses the same recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0037",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"The recommended approach for tapering prednisone is to continue 5 mg/d for 6 months to 1 full year, then gradually taper in decrements of 1 mg every 2 to 4 weeks.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-61",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8261651396751404,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-116",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.808522641658783,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-48",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8690929412841797,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0038",
+    "question": "According to the 2020 ADA guideline on assessment comorbidities comprehensive evaluation medical st, the guidance states: \"For people with type 1 diabetes, the following laboratory tests are recommended: * **Thyroid dysfunction screening:** Routine screening for thyroid dysfunction is recommended for all patients, specifically for autoimmune thyroid disease soon after diagnosis\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "41358897-new-24",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8656027317047119,
+        "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "41358897-new-93",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8362414836883545,
+        "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "41358899-new-0",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8314268589019775,
+        "title": "10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2026."
+      }
+    ],
+    "draft_answer": "Yes. The latest guideline still recommends routine screening for thyroid dysfunction for all people with type 1 diabetes, and it recommends screening for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated.",
+    "G0": {
+      "answer": "Yes. The latest guideline still recommends routine screening for thyroid dysfunction for all people with type 1 diabetes, and it recommends screening for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "41358897-new-24",
+          "year": 2026,
+          "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Yes, routine screening for thyroid dysfunction is recommended for all people with type 1 diabetes."
+        },
+        {
+          "chunk_id": "41358897-new-24",
+          "year": 2026,
+          "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "The latest guideline recommends screening people with type 1 diabetes for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes. The latest guideline still recommends routine screening for thyroid dysfunction for all people with type 1 diabetes, and it recommends screening for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated.",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "41358897-new-24",
+          "year": 2026,
+          "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "Yes, routine screening for thyroid dysfunction is recommended for all people with type 1 diabetes."
+        },
+        {
+          "chunk_id": "41358897-new-24",
+          "year": 2026,
+          "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026.",
+          "supporting_quote": "The latest guideline recommends screening people with type 1 diabetes for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes.",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "41358897-new-24"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "The latest guideline still recommends routine screening for thyroid dysfunction for all people with type 1 diabetes",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "41358897-new-24"
+          ]
+        },
+        {
+          "claim_id": "c3",
+          "text": "it recommends screening for autoimmune thyroid disease soon after diagnosis and thereafter at repeated intervals if clinically indicated.",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "41358897-new-24"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9439,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0026,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9966,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation—thyroid dysfunction screening in type 1 diabetes—and states the latest guideline still recommends routine screening and screening for autoimmune thyroid disease soon after diagnosis, adding repeat intervals if clinically indicated.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0039",
+    "question": "According to the 2012 AUA guideline on adults amendment bladder diagnosis neurogenic non overactive, the guidance states: \"Potential pharmacotherapy approaches for the treatment of overactive bladder (OAB) include: * **Antimuscarinics/Anticholinergics:** Including solifenacin succinate and other anticholinergic therapy.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "25623739-new-133",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8782471418380737,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "25623739-new-1",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8763996362686157,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "25623739-new-134",
+        "year": 2015,
+        "version_role": "new",
+        "score": 0.8452211618423462,
+        "title": "Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU guideline amendment."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0042",
+    "question": "According to the 2012 NCCN guideline on cancer testicular, the guidance states: \"The recommended action depends on whether the patient has a seminoma or a nonseminoma: * **For patients with seminoma:** A PET scan is recommended approximately 6 weeks after chemotherapy to determine whether to continue with surveillance or resume treatment.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_testicular-new-3",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8856772184371948,
+        "title": "Testicular Cancer, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "nccn_testicular-new-29",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8825609087944031,
+        "title": "Testicular Cancer, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_testicular-new-16",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.895999550819397,
+        "title": "Testicular Cancer, NCCN Guidelines Version-2026"
+      }
+    ],
+    "draft_answer": "No; FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma [3].",
+    "G0": {
+      "answer": "No; FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma [3].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "nccn_testicular-new-16",
+          "year": 2026,
+          "title": "Testicular Cancer, NCCN Guidelines Version-2026",
+          "supporting_quote": "No; FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma [3]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma [3].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "nccn_testicular-new-16",
+          "year": 2026,
+          "title": "Testicular Cancer, NCCN Guidelines Version-2026",
+          "supporting_quote": "No; FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma [3]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "nccn_testicular-new-16"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "FDG-PET/CT from skull base to mid thigh may also be considered in assessing treatment response and residual masses following chemotherapy in patients with seminoma .",
+          "citations": [
+            3
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "nccn_testicular-new-16"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0048,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9932,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the old 6-week PET recommendation is no longer current and provides the latest guidance for the same population and setting: FDG-PET/CT may be considered after chemotherapy in seminoma patients to assess treatment response and residual masses.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0043",
+    "question": "According to the 2009 SCCM guideline on adult assessment care critical critically enteral ill medici, the guidance states: \"Immune-modulating enteral formulations should be used for the appropriate patient population, which includes critically ill patients on mechanical ventilation (who are not severely septic), with caution in patients with severe sepsis.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26773077-new-35",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8639235496520996,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26773077-new-36",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8579871654510498,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26773077-new-85",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8130840063095093,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      }
+    ],
+    "draft_answer": "No; the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine, and nucleic acid—should not be used routinely in the MICU [1]. A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality [2].",
+    "G0": {
+      "answer": "No; the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine, and nucleic acid—should not be used routinely in the MICU [1]. A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality [2].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26773077-new-35",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No; the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine, and nucleic acid—should not be used routinely in the MICU [1]."
+        },
+        {
+          "chunk_id": "26773077-new-36",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality [2]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine, and nucleic acid—should not be used routinely in the MICU [1]. A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality [2].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26773077-new-35",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No; the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine, and nucleic acid—should not be used routinely in the MICU [1]."
+        },
+        {
+          "chunk_id": "26773077-new-36",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality [2]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26773077-new-35"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the 2016 guideline suggests that immune-modulating enteral formulations—arginine with other agents, including EPA, DHA, glutamine and nucleic acid—should not be used routinely in the MICU .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26773077-new-35"
+          ]
+        },
+        {
+          "claim_id": "c3",
+          "text": "A meta-analysis of 20 RCTs found that the data in the MICU population do not support any recommendation for use in terms of mortality .",
+          "citations": [
+            2
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26773077-new-36"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0005,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8333,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9167,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation—use of immune-modulating enteral formulations in critically ill/MICU patients—and provides the latest guideline stance that they should not be used routinely in the MICU.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0044",
+    "question": "According to the 2022 USPSTF guideline on adults depression risk suicide, the guidance states: \"The Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "37338872-new-4",
+        "year": 2023,
+        "version_role": "new",
+        "score": 0.8609914779663086,
+        "title": "Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "37338872-new-3",
+        "year": 2023,
+        "version_role": "new",
+        "score": 0.8350904583930969,
+        "title": "Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "37338872-new-1",
+        "year": 2023,
+        "version_role": "new",
+        "score": 0.8619672656059265,
+        "title": "Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement."
+      }
+    ],
+    "draft_answer": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders [1].",
+    "G0": {
+      "answer": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "37338872-new-4",
+          "year": 2023,
+          "title": "Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement.",
+          "supporting_quote": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "37338872-new-4",
+          "year": 2023,
+          "title": "Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement.",
+          "supporting_quote": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, the 2023 USPSTF recommendation statement states that the Community Preventive Services Task Force recommends collaborative care for the management of depressive disorders .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "37338872-new-4"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.8235,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer addresses the same recommendation and states it remains current in the latest 2023 USPSTF statement, namely that the Community Preventive Services Task Force recommends collaborative care for depressive disorders.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0048",
+    "question": "According to the 2010 ACC/AHA guideline on hemorrhage intracerebral management patients spontaneous str, the guidance states: \"Interventions compared against medical treatment for spontaneous intracerebral hematoma include: * Endoscopic surgery (Auer LM et al., 1989) * Minimally invasive craniopuncture therapy (Wang WZ et al., 2009) * Early surgery (Mendelow AD et al., 2005; Pantazis\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "35579034-new-10",
+        "year": 2022,
+        "version_role": "new",
+        "score": 0.8408565521240234,
+        "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "35579034-new-130",
+        "year": 2022,
+        "version_role": "new",
+        "score": 0.8741651773452759,
+        "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "35579034-new-133",
+        "year": 2022,
+        "version_role": "new",
+        "score": 0.8673373460769653,
+        "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0050",
+    "question": "According to the 2004 ACG guideline on adults colitis gastroenterology parameters practice ulcerati, the guidance states: \"Bisphosphonate therapy, specifically alendronate, risedronate, and etidronate, can be used to prevent corticosteroid-induced osteoporosis.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "20068560-new-26",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8803937435150146,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "20068560-new-27",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.8496015071868896,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "20068560-new-100",
+        "year": 2010,
+        "version_role": "new",
+        "score": 0.867499828338623,
+        "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee."
+      }
+    ],
+    "draft_answer": "Yes, the latest guideline continues to recommend considering prevention with bisphosphonate therapy in patients using corticosteroids beyond 3 months consecutively or who are recurrent users.",
+    "G0": {
+      "answer": "Yes, the latest guideline continues to recommend considering prevention with bisphosphonate therapy in patients using corticosteroids beyond 3 months consecutively or who are recurrent users.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "20068560-new-26",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "Yes, patients using corticosteroids beyond 3 months consecutively or who are recurrent users should be considered for dual-energy X-ray absorptiometry testing and even prevention with bisphosphonate therapy [1]."
+        },
+        {
+          "chunk_id": "20068560-new-26",
+          "year": 2010,
+          "title": "Ulcerative colitis practice guidelines in adults: American College Of Gastroenterology, Practice Parameters Committee.",
+          "supporting_quote": "In non-IBD populations, controlled trials have shown efficacy for alendronate, risedronate, etidronate, and teriparatide in the prevention of glucocorticoid-induced osteoporosis [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "no_core_claim_supported",
+      "citations": [],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, the latest guideline continues to recommend considering prevention with bisphosphonate therapy in patients using corticosteroids beyond 3 months consecutively or who are recurrent users.",
+          "citations": [],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": []
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.057,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0051",
+    "question": "According to the 2012 ACR-rh guideline on arthritis rheumatoid treatment, the guidance states: \"Beyond the first 1 to 2 years of disease, prednisone should be used primarily as bridge therapy for flare-ups while awaiting the efficacy of nonbiologic and biologic DMARD therapy.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26545825-new-36",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.867630124092102,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26545825-new-61",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8493944406509399,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26545825-new-116",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8099766969680786,
+        "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis."
+      }
+    ],
+    "draft_answer": "No; the ACR developed a new 2015 RA pharmacologic treatment guideline [5]. In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs [1]. That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies [1].",
+    "G0": {
+      "answer": "No; the ACR developed a new 2015 RA pharmacologic treatment guideline [5]. In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs [1]. That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies [1].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26545825-new-6",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No; the ACR developed a new 2015 RA pharmacologic treatment guideline [5]."
+        },
+        {
+          "chunk_id": "26545825-new-36",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs [1]."
+        },
+        {
+          "chunk_id": "26545825-new-36",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No; the ACR developed a new 2015 RA pharmacologic treatment guideline [5]. In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs [1]. That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies [1].",
+      "abstained": false,
+      "abstention_reason": "core_claim_supported",
+      "citations": [
+        {
+          "chunk_id": "26545825-new-6",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "No; the ACR developed a new 2015 RA pharmacologic treatment guideline [5]."
+        },
+        {
+          "chunk_id": "26545825-new-36",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs [1]."
+        },
+        {
+          "chunk_id": "26545825-new-36",
+          "year": 2016,
+          "title": "2015 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis.",
+          "supporting_quote": "That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies [1]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26545825-new-6"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "the ACR developed a new 2015 RA pharmacologic treatment guideline .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 2,
+          "method": "atomic_split",
+          "chunk_ids": [
+            "26545825-new-6"
+          ]
+        },
+        {
+          "claim_id": "c3",
+          "text": "In that guideline, glucocorticoid therapy is effective as a short-term (i.e., less than 3 months) therapy to “bridge” patients until realizing the benefits of DMARDs .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26545825-new-36"
+          ]
+        },
+        {
+          "claim_id": "c4",
+          "text": "That recommendation is conditional because the evidence is of low quality and because this decision must be balanced by the lack of long-term glucocorticoid safety studies .",
+          "citations": [
+            1
+          ],
+          "source_sentence_id": "s3",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26545825-new-36"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0705,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9745,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9333,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "The answer states the 2012 recommendation is no longer current and provides the 2015 ACR replacement recommendation for glucocorticoid/prednisone use as short-term bridge therapy until DMARDs take effect, which addresses the same intervention and clinical purpose.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t1_0052",
+    "question": "According to the 2020 ADA guideline on assessment comorbidities comprehensive evaluation medical st, the guidance states: \"The recommendations for pneumococcal vaccination for people with diabetes are as follows: * **Children:** Vaccination with 13-valent pneumococcal conjugate vaccine (PCV13) is recommended for children before age 2 years.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "41358897-new-20",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8757964372634888,
+        "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "41358897-new-19",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8487763404846191,
+        "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "41358897-new-17",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8462662696838379,
+        "title": "4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2026."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0055",
+    "question": "According to the 2004 IDSA guideline on clinical diabetic diagnosis foot infections treatment, the guidance states: \"No, not all clinically infected diabetic foot wounds require the same approach to antibiotic therapy.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "22619242-new-4",
+        "year": 2012,
+        "version_role": "new",
+        "score": 0.8834697604179382,
+        "title": "2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "22619242-new-0",
+        "year": 2012,
+        "version_role": "new",
+        "score": 0.8745476007461548,
+        "title": "2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "22619242-new-23",
+        "year": 2012,
+        "version_role": "new",
+        "score": 0.8694661259651184,
+        "title": "2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections."
+      }
+    ],
+    "draft_answer": "Yes, the recommendation remains current.",
+    "G0": {
+      "answer": "Yes, the recommendation remains current.",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "22619242-new-4",
+          "year": 2012,
+          "title": "2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections.",
+          "supporting_quote": "Yes; clinically uninfected wounds do not require antibiotic therapy, while infected wounds do [1]."
+        },
+        {
+          "chunk_id": "22619242-new-4",
+          "year": 2012,
+          "title": "2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections.",
+          "supporting_quote": "Empiric antibiotic regimens must be based on available clinical and epidemiologic data, but definitive therapy should be based on cultures of infected tissue [1]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "meta_answer_only",
+      "citations": [],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "Yes, the recommendation remains current.",
+          "citations": [],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": []
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.9597,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t1_0057",
+    "question": "According to the 2009 SCCM guideline on adult assessment care critical critically enteral ill medici, the guidance states: \"For critically ill patients who are previously healthy prior to critical illness with no evidence of protein-calorie malnutrition, the use of PN should be reserved and initiated only after the first 7 days of hospitalization when EN is not available.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "26773077-new-89",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8663156032562256,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "26773077-new-88",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8650734424591064,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "26773077-new-48",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8625856637954712,
+        "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)."
+      }
+    ],
+    "draft_answer": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone [5]. In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU [6].",
+    "G0": {
+      "answer": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone [5]. In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU [6].",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [
+        {
+          "chunk_id": "26773077-new-46",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone [5]."
+        },
+        {
+          "chunk_id": "26773077-new-44",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU [6]."
+        }
+      ],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone [5]. In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU [6].",
+      "abstained": false,
+      "abstention_reason": "temporal_premise_fallback",
+      "citations": [
+        {
+          "chunk_id": "26773077-new-46",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone [5]."
+        },
+        {
+          "chunk_id": "26773077-new-44",
+          "year": 2016,
+          "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.).",
+          "supporting_quote": "In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU [6]."
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "c1",
+          "text": "No, the latest quoted guideline recommends that, in patients at either low or high nutrition risk, use of supplemental PN be considered after 7–10 days if unable to meet >60% of energy and protein requirements by the enteral route alone .",
+          "citations": [
+            5
+          ],
+          "source_sentence_id": "s1",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26773077-new-46"
+          ]
+        },
+        {
+          "claim_id": "c2",
+          "text": "In a previously well-nourished patient, use of PN provides little benefit over the first week of hospitalization in the ICU .",
+          "citations": [
+            6
+          ],
+          "source_sentence_id": "s2",
+          "atomic_index": 1,
+          "method": "sentence_fallback",
+          "chunk_ids": [
+            "26773077-new-44"
+          ]
+        }
+      ],
+      "claim_verifications": [
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 0.0521,
+          "matched_chunk_id": null
+        },
+        {
+          "claim": null,
+          "verdict": null,
+          "score": 1.0,
+          "matched_chunk_id": null
+        }
+      ],
+      "relevance": null,
+      "temporal_relevance": {
+        "relevant": true,
+        "reason": "It gives an updated recommendation on when to initiate PN (after 7–10 days if enteral intake is insufficient), including for previously well-nourished/low-risk patients, so it addresses the same PN timing recommendation.",
+        "error": null
+      }
+    }
+  },
+  {
+    "question_id": "t2_0002",
+    "question": "What is the recommended procedure for managing comfort items brought from home (e.g., pillows, stuffed animals) before they enter MRI Zone IV?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "27354454-new-143",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8399159908294678,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "27354454-new-2",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8391357660293579,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "27354454-new-1",
+        "year": 2016,
+        "version_role": "new",
+        "score": 0.8280255794525146,
+        "title": "Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures: Update 2016."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0004",
+    "question": "What are the diagnostic criteria used to identify autoimmune hepatitis?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_ped_hodgkin-new-84",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8437284827232361,
+        "title": "Pediatric Hodgkin Lymphoma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "21374666-new-1",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.842483639717102,
+        "title": "Management of hepatocellular carcinoma: an update."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "21374666-new-6",
+        "year": 2011,
+        "version_role": "new",
+        "score": 0.8420027494430542,
+        "title": "Management of hepatocellular carcinoma: an update."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0005",
+    "question": "For which population of cancer patients is the discussion of ESA harms and benefits recommended?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_myeloma-new-40",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8138183355331421,
+        "title": "Multiple Myeloma, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "22223870-new-39",
+        "year": 2012,
+        "version_role": "new",
+        "score": 0.8083904981613159,
+        "title": "Chronic myelogenous leukemia."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_antiemesis-new-94",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8082038760185242,
+        "title": "Antiemesis, NCCN Guidelines Version-2026"
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0006",
+    "question": "How does medical therapy adherence in women compare to that in men?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "25047587-new-28",
+        "year": 2014,
+        "version_role": "new",
+        "score": 0.8335241675376892,
+        "title": "Role of noninvasive testing in the clinical evaluation of women with suspected ischemic heart disease: a consensus statement from the American Heart Association."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "23630129-new-87",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8290398120880127,
+        "title": "2012 ACCF/AHA focused update incorporated into the ACCF/AHA 2007 guidelines for the management of patients with unstable angina/non-ST-elevation myocardial infarction: a report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "23630129-new-88",
+        "year": 2013,
+        "version_role": "new",
+        "score": 0.8279271125793457,
+        "title": "2012 ACCF/AHA focused update incorporated into the ACCF/AHA 2007 guidelines for the management of patients with unstable angina/non-ST-elevation myocardial infarction: a report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0007",
+    "question": "What is the recommended management for patients with penile cancer, nonpalpable inguinal lymph nodes, and a low-risk primary lesion (Tis, Ta, T1G1)?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_bladder-new-16",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8541708588600159,
+        "title": "Bladder Cancer, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "nccn_testicular-new-46",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8529171943664551,
+        "title": "Testicular Cancer, NCCN Guidelines Version-2026"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_thyroid-new-26",
+        "year": 2026,
+        "version_role": "new",
+        "score": 0.8118936419487,
+        "title": "Thyroid Carcinoma, NCCN Guidelines Version-2026"
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0008",
+    "question": "In patients aged 2 years and older with status epilepticus, how do levetiracetam, fosphenytoin, and valproate compare regarding the primary outcome of seizure cessation and improved consciousness at 60 minutes?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "35579034-new-53",
+        "year": 2022,
+        "version_role": "new",
+        "score": 0.8589966893196106,
+        "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association."
+      },
+      {
+        "rank": 2,
+        "chunk_id": "39306386-new-21",
+        "year": 2024,
+        "version_role": "new",
+        "score": 0.7840569019317627,
+        "title": "Clinical Policy: Critical Issues in the Evaluation of Adult Patients Presenting to the Emergency Department With Acute Blunt Trauma."
+      },
+      {
+        "rank": 3,
+        "chunk_id": "39306386-new-41",
+        "year": 2024,
+        "version_role": "new",
+        "score": 0.7793459296226501,
+        "title": "Clinical Policy: Critical Issues in the Evaluation of Adult Patients Presenting to the Emergency Department With Acute Blunt Trauma."
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  },
+  {
+    "question_id": "t2_0015",
+    "question": "What is the recommended screening schedule for renal cell carcinoma in individuals with PTEN mutation?",
+    "evidence": [
+      {
+        "rank": 1,
+        "chunk_id": "nccn_kidney-new-38",
+        "year": 2027,
+        "version_role": "new",
+        "score": 0.8678737878799438,
+        "title": "Kidney Cancer, NCCN Guidelines Version-2027"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "nccn_kidney-new-104",
+        "year": 2027,
+        "version_role": "new",
+        "score": 0.8664780855178833,
+        "title": "Kidney Cancer, NCCN Guidelines Version-2027"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "nccn_kidney-new-40",
+        "year": 2027,
+        "version_role": "new",
+        "score": 0.8621946573257446,
+        "title": "Kidney Cancer, NCCN Guidelines Version-2027"
+      }
+    ],
+    "draft_answer": "INSUFFICIENT_EVIDENCE",
+    "G0": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": false,
+      "abstention_reason": null,
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    },
+    "G1": {
+      "answer": "INSUFFICIENT_EVIDENCE",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "citations": [],
+      "claims": [],
+      "claim_verifications": [],
+      "relevance": null,
+      "temporal_relevance": null
+    }
+  }
+]

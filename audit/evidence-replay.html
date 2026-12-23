@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>证据回放 · D9 医疗指南问答</title>
+  <style>
+    :root{--bg:#f4f3ed;--paper:#fffef9;--ink:#20302b;--muted:#4f6259;--line:#d7ded3;--green:#1a5242;--mint:#e3ede3;--ochre:#794a20;--warm:#f8ede0;--focus:#276b55}
+    *{box-sizing:border-box} html{background:var(--bg)} body{margin:0;color:var(--ink);font:16px/1.6 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+    button{font:inherit;color:inherit;cursor:pointer} button,a,summary{-webkit-tap-highlight-color:transparent} button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+    .wrap{width:min(1300px,100% - 64px);margin-inline:auto}.mast{border-bottom:1px solid var(--line);padding:24px 0 19px}.mast .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{color:var(--green);font-size:.88rem;font-weight:700;letter-spacing:.09em}.release{font: .83rem/1.4 Consolas,monospace;color:var(--muted);white-space:nowrap}
+    main{padding-top:28px;padding-bottom:36px} h1,h2,h3,p,blockquote{margin:0} h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.12;letter-spacing:-.045em;font-weight:720}
+    .intro{display:flex;gap:24px;justify-content:space-between;align-items:end;margin-bottom:25px}.intro p{color:var(--muted);font-size:.98rem;margin-top:8px}
+    .case-tabs{display:flex;gap:8px;flex-wrap:wrap}.case-tab{border:1px solid var(--line);background:var(--paper);padding:9px 13px;border-radius:8px;font-weight:650;white-space:nowrap}.case-tab[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}.case-tab code{font-size:.82em;margin-right:5px}
+    .case-head{border-block:1px solid var(--line);padding:18px 0}.case-head h2{font-size:clamp(1.32rem,2.5vw,1.85rem);line-height:1.3}.case-head>p{margin-top:6px;color:var(--muted)}
+    details{border-top:1px solid var(--line);padding-top:12px;margin-top:15px}summary{cursor:pointer;font-weight:650;color:var(--green);width:fit-content;padding:2px 0}.case-head details{border:0;margin:5px 0 0;padding:0}.case-head details blockquote{margin-top:8px;max-width:95ch}
+    .trail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0}.trail button{min-width:0;min-height:100px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:left;display:flex;flex-direction:column;gap:2px}.trail button[aria-pressed=true]{border-color:var(--green);background:var(--mint)}.trail button[data-kind=issue][aria-pressed=true]{background:var(--warm);border-color:var(--ochre)}
+    .step-label{font-size:.82rem;color:var(--muted)}.step-value{font-size:1.11rem;font-weight:730}.step-detail{color:var(--muted);font: .79rem/1.45 Consolas,monospace;overflow-wrap:anywhere}
+    .columns{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:14px;align-items:start}.pane{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:clamp(14px,2.1vw,23px)}.pane h3{font-size:1.24rem;margin-bottom:8px}.pane .subtitle{color:var(--muted);font-size:.87rem;margin:-5px 0 12px}
+    blockquote{margin:0;color:var(--ink);font:1rem/1.6 Georgia,"Times New Roman",serif;white-space:pre-wrap;overflow-wrap:anywhere}.answer{margin-bottom:14px;border-left:3px solid var(--green);padding-left:13px}.evidence{line-height:1.65}.evidence mark{background:#dcebdd;color:#172e25;padding:1px 0}.issue-source .evidence mark{background:#f8e5be;color:#442c14}
+    .citation-choices{display:grid;gap:6px}.cite{display:grid;grid-template-columns:auto 1fr;align-items:center;text-align:left;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--paper);overflow-wrap:anywhere}.cite[aria-pressed=true]{background:var(--mint);border-color:var(--green)}.cite[data-kind=issue][aria-pressed=true]{background:var(--warm);border-color:var(--ochre)}.cite strong{font:700 .83rem/1.4 Consolas,monospace}.cite span{font-size:.88rem}
+    .source-meta{color:var(--muted);font: .8rem/1.5 Consolas,"Microsoft YaHei",monospace;overflow-wrap:anywhere;margin-bottom:4px}.source-title{font-size:.91rem;line-height:1.45;margin-bottom:11px}.note{padding:10px 11px;margin-top:13px;background:var(--mint);border-radius:6px;color:var(--green);font-size:.89rem;line-height:1.5}.issue-source .note{background:var(--warm);color:var(--ochre)}
+    .small{font-size:.85rem;color:var(--muted);line-height:1.6}.raw-quote{margin:8px 0}.details-body{padding-top:8px}.full{max-height:42vh;overflow:auto;padding:6px 10px 6px 1px}.jump{display:inline-block;margin-top:9px;color:var(--green);font-size:.85rem;text-underline-offset:3px}.foot{margin-top:17px;color:var(--muted);font-size:.81rem}.foot code{overflow-wrap:anywhere}
+    a[hidden],[hidden]{display:none!important}
+    @media(max-width:850px){.wrap{width:calc(100% - 36px)}.intro{align-items:flex-start;flex-direction:column;gap:14px}.columns{grid-template-columns:1fr}.mast{padding:14px 0}.trail button{min-height:86px;padding:9px 10px}}
+    @media(max-width:510px){.wrap{width:calc(100% - 24px)}.trail{grid-template-columns:1fr}.trail button{min-height:0}.case-tab{padding:8px 9px}.case-tabs{gap:5px}.step-value{font-size:1rem}}
+    @media print{html{background:white}.wrap{width:100%}.mast{padding-top:0}main{padding-top:12px}.columns{grid-template-columns:1fr 1fr}.pane,.trail button{break-inside:avoid}.full{max-height:none}.case-tabs{display:none}}
+    .claim-audit{margin-top:16px}.audit-entry>blockquote{margin-top:6px}.audit-columns{margin-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+    .audit-columns>div{min-width:0;border:1px solid var(--line);border-radius:8px;padding:12px}.audit-columns h4{margin:0 0 6px}.audit-columns blockquote{background:var(--mint);padding:8px;border-radius:4px}.audit-columns .small{margin-top:5px}
+    @media(max-width:850px){.audit-columns{grid-template-columns:1fr}}
+  
+    .overview{margin-bottom:26px}.overview h1{font-size:clamp(1.8rem,4.4vw,3.25rem)}.overview p{margin:5px 0;color:var(--muted)}
+    .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+    .metric{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+    .metric h2{font-size:.95rem}.metric strong{display:block;color:var(--green);font-size:clamp(1.45rem,2.8vw,2.15rem);line-height:1.3;margin-top:3px}
+    .metric p,.overview .protocol{font-size:.88rem;line-height:1.45}.overview a{color:var(--green);font-weight:700}
+    .intro h2{font-size:clamp(1.35rem,3vw,2.1rem)}
+    @media(max-width:650px){.metrics{grid-template-columns:1fr}.metric strong{font-size:1.5rem}}
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="wrap"><span class="brand">D9 · 医疗指南问答</span><span class="release">v1.0-final</span></div></header>
+  <main class="wrap">
+    <section class="overview" aria-labelledby="overview-title">
+      <h1 id="overview-title">正式结果总览</h1>
+      <p>50 道冻结测试题，含 39 道指南更新题与 11 道预设证据不足题。G0 和 G1 共用检索证据及原草稿。</p>
+      <div class="metrics">
+        <article class="metric"><h2>新版证据进入前十</h2><strong>25/39 → 30/39</strong><p>原始 E5 到版本重排。已确认的精确证据片段命中从 22/30 增到 25/30。</p></article>
+        <article class="metric"><h2>G1 弃答的取舍</h2><strong>6 个错答被挡下</strong><p>另有 4 个完全正确、2 个部分正确的回答被弃答。指南更新题的作答数为 39 → 27。</p></article>
+        <article class="metric"><h2>引用审计</h2><strong>26/40 完全支持</strong><p>定向抽取的引用记录中，6 条部分支持、5 条不支持、3 条在最终答案无对应主张。</p></article>
+      </div>
+      <p class="protocol">已回答指南更新题的加权错误率由 32.1% 降至 20.4%。G1 在 11 道预设证据不足题中明确弃答 10 道；G0 在同一批 10 道的正文中也表达了证据不足。</p>
+      <details class="audit-entry"><summary>正式评分与复现</summary>
+        <p>39 道 T1 的整体加权得分为 67.9% → 55.1%。G1 作答 27 道，其中 11 道达到默认支持门槛，16 道由时间兜底放行。两道残余错答都由时间兜底放行。</p>
+        <p>T2 正式评分计入正文表达的证据不足，两组均为 10/11。按程序的显式弃答标记，G0 为 0/11，G1 为 10/11。</p>
+        <p>40 条定向审计记录中有 21 条留有明确人工确认。核验日志记录匹配段落和判定，高亮原文由审计定位。</p>
+        <p>从提交包根目录执行 <code>python code/c_scoring/reproduce_main.py</code>，可从 100 条冻结评分记录复现正式主表。打开本文件即可离线操作两个案例。</p>
+      </details>
+      <a href="#examples">查看 q_001 与 q_042 的证据回放 ↓</a>
+    </section>
+
+    <div class="intro" id="examples">
+      <div><h2>证据回放</h2><p>从 E5 检索排名到最终答案，逐条核对引用。</p></div>
+      <div class="case-tabs" role="tablist" aria-label="展示案例">
+        <button class="case-tab" type="button" role="tab" id="tab-q_001" aria-controls="case-panel" aria-selected="true" data-case="q_001"><code>q_001</code> 版本重排</button>
+        <button class="case-tab" type="button" role="tab" id="tab-q_042" aria-controls="case-panel" aria-selected="false" tabindex="-1" data-case="q_042"><code>q_042</code> 引用残留</button>
+      </div>
+    </div>
+    <section id="case-panel" role="tabpanel" aria-labelledby="tab-q_001" tabindex="0">
+      <div class="case-head">
+        <h2 id="case-title"></h2><p id="case-insight"></p>
+        <details id="question-detail"><summary>看原题</summary><blockquote id="question" lang="en"></blockquote></details>
+      </div>
+      <div class="trail" id="trail" role="group" aria-label="证据路径"></div>
+      <div class="columns">
+        <section class="pane" aria-labelledby="answer-heading">
+          <h3 id="answer-heading">模型最终回答</h3><p class="subtitle" id="system-label"></p>
+          <blockquote id="answer" class="answer" lang="en"></blockquote>
+          <div id="citation-choices" class="citation-choices" role="group" aria-label="查看模型引用记录"></div>
+          <details id="verifier-detail"><summary>查看 G1 核验记录</summary><p id="verifier" class="small details-body"></p></details>
+        </section>
+        <section class="pane" id="source-panel" aria-labelledby="source-heading">
+          <h3 id="source-heading">E5 证据原文</h3>
+          <p id="source-meta" class="source-meta"></p><p id="source-title" class="source-title" lang="en"></p>
+          <blockquote id="excerpt" class="evidence" lang="en"></blockquote><p id="source-note" class="note"></p>
+          <details id="record-detail" hidden><summary>查看预测里的引文字段</summary><blockquote class="raw-quote" id="record-quote" lang="en"></blockquote><p class="small" id="record-check"></p></details>
+          <details id="full-detail"><summary>展开完整 E5 段落</summary><blockquote id="full-source" class="full evidence details-body" lang="en" tabindex="0"></blockquote></details>
+          <a id="source-link" class="jump" target="_blank" rel="noopener noreferrer">在线查阅出处 ↗</a>
+        </section>
+      </div>
+      <section class="claim-audit pane" id="audit-q_001"><h3>逐条引用核对</h3><p class="subtitle">两组最终回答和引用记录相同。G0 未运行逐主张核验。下列高亮原文与字符范围由 C 复核定位。</p><details class="audit-entry" open><summary>第一句 · 重症患者血糖目标</summary><p class="small">G1 c1 · 预测引用记录 1</p><blockquote lang="en">No, the quoted 80–110 mg/dL ICU target is not current; the latest guideline recommends a glycemic goal of 140–180 mg/dL for most critically ill individuals in the ICU once therapy is initiated .</blockquote><p class="note">正文与引用表一致；原文支持具体目标、适用人群和治疗启动后的条件。2026 年 ADA 文档支持这一目标。题目中的 AACE 配对更新是 2013 年，两条来源应分别标明。</p><div class="columns audit-columns"><div><h4>正文引用</h4><p class="source-meta">证据 [3] · <code>41358892-new-6</code> · 2026 · 语料标记 new · 文档 41358892</p><p class="source-title" lang="en">16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.</p><blockquote lang="en">Once therapy is initiated, a glycemic goal of 140–180 mg/dL (7.8–10.0 mmol/L) is recommended for most critically ill individuals (those in the ICU) with hyperglycemia.</blockquote><p class="small">段内字符 [787, 954) · 0-based</p><details><summary>打开存储的 supporting_quote</summary><blockquote lang="en">No, for most critically ill individuals in the ICU, a glycemic goal of 140–180 mg/dL is recommended once therapy is initiated [3].</blockquote><p class="small">完整字段逐字匹配：不匹配</p></details></div><div><h4>G1 核验结果</h4><p><strong>supported · 0.7156</strong> · 核验命中了另一段</p><p class="source-meta">证据 [10] · <code>41358892-new-10</code> · 2026 · 语料标记 new · 文档 41358892</p><p class="source-title" lang="en">16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.</p><blockquote lang="en">Once therapy is initiated, a glycemic goal of 140–180 mg/dL (7.8–10.0 mmol/L) is recommended for most critically ill individuals.</blockquote><p class="small">段内字符 [18, 147) · 0-based</p><p class="small">上面是复核时从核验命中段定位的原文。冻结核验日志只记录 chunk 和分数，未保存核验器选用的精确子句或偏移。</p></div></div></details><details class="audit-entry"><summary>第二句 · 静脉胰岛素输注</summary><p class="small">G1 c2 · 预测引用记录 2</p><blockquote lang="en">Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals .</blockquote><p class="note">正文与引用表一致；去掉正文引用编号后可逐字定位相同推荐。记录中的完整引文字段带 [6]，无法原样定位。</p><div class="columns audit-columns"><div><h4>正文引用</h4><p class="source-meta">证据 [6] · <code>41358892-new-19</code> · 2026 · 语料标记 new · 文档 41358892</p><p class="source-title" lang="en">16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.</p><blockquote lang="en">Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals.</blockquote><p class="small">段内字符 [9, 149) · 0-based</p><details><summary>打开存储的 supporting_quote</summary><blockquote lang="en">Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [6].</blockquote><p class="small">完整字段逐字匹配：不匹配</p></details></div><div><h4>G1 核验结果</h4><p><strong>supported · 0.8672</strong> · 核验命中了另一段</p><p class="source-meta">证据 [4] · <code>41358892-new-18</code> · 2026 · 语料标记 new · 文档 41358892</p><p class="source-title" lang="en">16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.</p><blockquote lang="en">Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals.</blockquote><p class="small">段内字符 [1196, 1336) · 0-based</p><p class="small">上面是复核时从核验命中段定位的原文。冻结核验日志只记录 chunk 和分数，未保存核验器选用的精确子句或偏移。</p></div></div></details></section>
+      <section class="claim-audit pane" id="audit-q_042" hidden><h3>逐条引用核对</h3><p class="subtitle">两组最终回答和引用记录相同。G0 未运行逐主张核验。下列高亮原文与字符范围由 C 复核定位。</p><details class="audit-entry" open><summary>最终主张 · 手术切除</summary><p class="small">G1 c1 · 预测引用记录 1</p><blockquote lang="en">No; resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.</blockquote><p class="note">正文没有引用编号，G1 的 claim 引用列表为空。内部句子与引用记录可追到证据 [2]，原文支持切除优先的主张。G1 日志另记版本相关性未通过，原因是回答没有覆盖问题所问的三种治疗的适用人群。</p><div class="columns audit-columns"><div><h4>内部引用记录</h4><p class="source-meta">证据 [2] · <code>21374666-new-2</code> · 2011 · 语料标记 new · 文档 21374666</p><p class="source-title" lang="en">Management of hepatocellular carcinoma: an update.</p><blockquote lang="en">resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.</blockquote><p class="small">段内字符 [1120, 1242) · 0-based</p><details><summary>打开存储的 supporting_quote</summary><blockquote lang="en">No, resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.</blockquote><p class="small">完整字段逐字匹配：不匹配</p></details></div><div><h4>G1 核验结果</h4><p><strong>supported · 0.7894</strong> · 核验命中与内部记录指向同一段</p><p class="source-meta">证据 [2] · <code>21374666-new-2</code> · 2011 · 语料标记 new · 文档 21374666</p><p class="source-title" lang="en">Management of hepatocellular carcinoma: an update.</p><blockquote lang="en">resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.</blockquote><p class="small">段内字符 [1120, 1242) · 0-based</p><p class="small">上面是复核时从核验命中段定位的原文。冻结核验日志只记录 chunk 和分数，未保存核验器选用的精确子句或偏移。</p></div></div></details><details class="audit-entry"><summary>残留引用 · 移植</summary><p class="small">内部句子 · 最终正文缺失 · 预测引用记录 2</p><blockquote lang="en">The recommendations for liver transplantation have not changed.</blockquote><p class="note">存储的引文逐字存在于原文，但这句话未进入最终答案。没有对应的最终 claim 或单独的核验结果。</p><div class="columns audit-columns"><div><h4>内部引用记录</h4><p class="source-meta">证据 [2] · <code>21374666-new-2</code> · 2011 · 语料标记 new · 文档 21374666</p><p class="source-title" lang="en">Management of hepatocellular carcinoma: an update.</p><blockquote lang="en">The recommendations for liver transplantation have not changed.</blockquote><p class="small">段内字符 [783, 846) · 0-based</p><details><summary>打开存储的 supporting_quote</summary><blockquote lang="en">The recommendations for liver transplantation have not changed.</blockquote><p class="small">完整字段逐字匹配：匹配</p></details></div><div><h4>G1 核验结果</h4><p>无对应的 G1 最终主张及核验记录。</p></div></div></details><details class="audit-entry"><summary>残留引用 · 消融</summary><p class="small">内部句子 · 最终正文缺失 · 预测引用记录 3</p><blockquote lang="en">Ablation should not be positioned as the first-line approach for very early HCC until these data are confirmed by other groups.</blockquote><p class="note">内部句子仍在，最终答案没有这句话。存储的引文是对原文的改写，缺少对应的最终 claim 或单独的核验结果。</p><div class="columns audit-columns"><div><h4>内部引用记录</h4><p class="source-meta">证据 [1] · <code>21374666-new-3</code> · 2011 · 语料标记 new · 文档 21374666</p><p class="source-title" lang="en">Management of hepatocellular carcinoma: an update.</p><blockquote lang="en">These data should be confirmed by other groups before positioning ablation as the first-line approach for very early HCC.</blockquote><p class="small">段内字符 [530, 651) · 0-based</p><details><summary>打开存储的 supporting_quote</summary><blockquote lang="en">Ablation should not be positioned as the first-line approach for very early HCC until these data are confirmed by other groups.</blockquote><p class="small">完整字段逐字匹配：不匹配</p></details></div><div><h4>G1 核验结果</h4><p>无对应的 G1 最终主张及核验记录。</p></div></div></details></section>
+      <p class="foot">数据来自冻结版 E5 证据、G0/G1 预测和 C 引用审计。页面用于课程实验展示。</p>
+    </section>
+    <noscript>开启浏览器的 JavaScript 后即可切换案例和查看原文。</noscript>
+  </main>
+  <script type="application/json" id="case-data">{"q_001":{"title":"把标准新版证据提到第 1 名","insight":"E5 原始前 10 未命中标准证据。沿旧→新配对重排后，标准证据排第 1。","question":"According to the 2009 AACE guideline on bariatric cosponsored metabolic nonsurgical nutritional obes, the guidance states: \"In the ICU, all blood glucose levels should ideally be maintained within the range of 80–110 mg/dl using an intravenous insulin infusion. This can be achieved with a nurse-driven, dynamic intensive insulin therapy protocol.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?","answer":"No, the quoted 80–110 mg/dL ICU target is not current; the latest guideline recommends a glycemic goal of 140–180 mg/dL for most critically ill individuals in the ICU once therapy is initiated [3]. Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [6].","initial":"new","choices":{"old":{"chunk":"19319140-old-181","kind":"","note":"原始 E5 第 1 名。沿记录中的版本配对可以追到右侧的 2013 年段落。","highlight":[64,93]},"new":{"chunk":"23529939-new-33","kind":"","note":"重排第 1 名，命中评分参考的 2013 年段落。最终答案实际引用的是排名第 3 和第 6 的 2026 年证据。","highlight":[546,595]},"c3":{"chunk":"41358892-new-6","kind":"","note":"最终答案的 [3] 指向这一段。C 的引用复核确认原文支持这条具体说法。","highlight":[787,954],"quote":"No, for most critically ill individuals in the ICU, a glycemic goal of 140–180 mg/dL is recommended once therapy is initiated [3].","quoteCheck":"引文字段未通过整段逐字匹配。高亮处为 E5 原文。"},"c6":{"chunk":"41358892-new-19","kind":"","note":"最终答案的 [6] 指向这一段。它是第二句的证据。","highlight":[9,149],"quote":"Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals [6].","quoteCheck":"引文字段未通过整段逐字匹配。高亮处为 E5 原文。"}},"sources":{"19319140-old-181":{"chunk":"19319140-old-181","year":2009,"title":"American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery medical guidelines for clinical practice for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient.","text":"on-ICU setting, the evidence for target blood glucose values of \u003c80–110 mg/dl (preprandially) and \u003c180 mg/dl peak (postprandially) is provided in the 2007 AACE Medical Guidelines for Clinical Practice for the Management of Dia- betes Mellitus (373 (EL 4)) and the 2004 American College of Endocrinology Position Statement on Inpatient Diabetes and Metabolic Control (435 (EL 4)). The surgeon and floor nurses should be familiar with glycemic targets and subcutaneous insulin protocols as well as the use of dextrose-free intravenous fluids and low-sugar liquid sup- plements. Parameters for initiating intravenous insulin therapy and requesting an endocrine consultation should be explicitly discussed. Because of the risks of stress hyperglycemia, predia- betic patients (those patients with fasting blood glucose levels of 100–125 mg/dl or 2-h postoral glucose challenge blood glucose levels of 140–199 mg/dl) and even patients without any evidence of impaired glucose regulation should be treated with the same insulin protocols as those with established T2DM. Patients should be instructed in regular monitoring of metered blood glucose concentrations to guide adjustments in glucose- lowering therapy.","url":"https://doi.org/10.1038/oby.2009.28"},"23529939-new-33":{"chunk":"23529939-new-33","year":2013,"title":"Clinical practice guidelines for the perioperative nutritional, metabolic, and nonsurgical support of the bariatric surgery patient--2013 update: cosponsored by American Association of Clinical Endocrinologists, The Obesity Society, and American Society for Metabolic & Bariatric Surgery.","text":"y normalized glycemic targets (including fasting and postprandial blood glucose and HbA 1c). Insulin therapy, using a rapid-acting insulin analogue (insulin lispro, aspart, or glulisine) before meals and a basal long-acting insulin analogue (insulin glar- gine or detemir) should be used to attain glycemic targets (140-180 mg/dL) in nonintensive care unit hospitalized patients (Grade D) .I n the intensive care unit, intravenous regular insulin, as part of a standard intensive insulin therapy protocol, should be used to control hyperglycemia to a 140-180 mg/dL blood glucose target (Grade D) . Antidiabetic medications that improve insulin sensitivity (metfor- min), as well as incretin-based therapies, should be considered in outpatients not reaching glycemic targets. (Grade D). Endocrinology consultation should be considered for patients with uncontrolled hyperglycemia (Grade D) . R37(62)-r. Patients with high perioperative risk for myocardial in- farction should be managed in a monitored tele metry setting for at least the first 24 hours postoperatively (Grade D) . S8 Obesity | VOLUME 21 | NUMBER S1 | MARCH 2013 www.obesityjournal.org Obesity AACE/TOS/ASMBS Guidelines Mechanick et al.","url":"https://doi.org/10.1002/oby.20461"},"41358892-new-6":{"chunk":"41358892-new-6","year":2026,"title":"16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.","text":"s, the Society of Hospital Medicine workbook, The Leapfrog Group, and the Joint British Diabetes Societies (JBDS) for Inpatient Care Group ( 23–26 ). Glycemic Goals in Hospitalized Adults Recommendations 16.4a Insulin should be initiated or intensified for treatment of persistent hyperglycemia starting at a threshold of ≥180 mg/dL (≥10.0 mmol/L) (confirmed on two occasions within 24 h) for the majority of critically ill individuals (those in the intensive care unit [ICU]). A 16.4b Insulin and/or other glucose lowering therapies should be initiated or intensified for treatment of persistent hyperglycemia starting at a threshold of ≥180 mg/dL (≥10.0 mmol/L) (confirmed on two occasions within 24 h) for the majority of noncritically ill individuals (those not in the ICU). B 16.5a Once therapy is initiated, a glycemic goal of 140–180 mg/dL (7.8–10.0 mmol/L) is recommended for most critically ill individuals (those in the ICU) with hyperglycemia. A More stringent individualized glycemic goals may be appropriate for selected critically ill individuals if they can be achieved without significant hypoglycemia. B 16.5b For noncritically ill individuals (those not in the ICU), a glycemic goal of 100–180 mg/dL (5.6–10.0 mmol/L) is recommended if it can be achieved without significant hypoglycemia.","url":"https://doi.org/10.2337/dc26-S016"},"41358892-new-19":{"chunk":"41358892-new-19","year":2026,"title":"16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026.","text":"ns 16.8a Continuous intravenous insulin infusion is recommended for achieving glycemic goals and avoiding hypoglycemia in critically ill individuals. A 16.8b Basal insulin or a basal plus correction insulin plan is the preferred treatment for noncritically ill hospitalized individuals with poor or no oral intake. A 16.9 An insulin plan with basal, prandial, and correction components is the preferred treatment for most noncritically ill hospitalized individuals with adequate nutritional intake. A 16.10 For most individuals, sole use of a correction or supplemental insulin without basal insulin (formerly referred to as a sliding scale) in the inpatient setting is discouraged. A Critical Care Setting Continuous intravenous insulin infusion is the most effective method for achieving specific glycemic goals and avoiding hypoglycemia in the critical care setting. Intravenous insulin infusions should be administered using validated written or computerized protocols that allow for predefined adjustments in the insulin infusion rate based on glycemic fluctuations and immediate past and current insulin infusion rates ( 62 ). For individuals who are eating but continue to need intravenous insulin infusion, prandial coverage may be provided as rapid-acting insulin administered subcutaneously, as this would prevent large fluctuations in intravenous insulin requirement and subsequent hypoglycemia risk ( 63 ).","url":"https://doi.org/10.2337/dc26-S016"}},"steps":[{"id":"old","label":"原始 E5","value":"旧段落第 1","detail":"2009 · E5 0.897"},{"id":"new","label":"版本重排","value":"标准新版第 1","detail":"2013 · E5 0.849"},{"id":"c3","label":"最终答案引用","value":"[3] 与 [6]","detail":"2026 · 两条证据"}],"citations":[{"id":"c3","label":"[3]","detail":"最终答案第一句"},{"id":"c6","label":"[6]","detail":"最终答案第二句"}],"verifier":"c1 supported（0.716）→ 41358892-new-10 · c2 supported（0.867）→ 41358892-new-18。这是核验器实际命中的段落记录。"},"q_042":{"title":"原文找得到，引用却留错了位置","insight":"最终答案只保留切除说法。移植说法仍留在引用记录里，最终答案里没有对应的句子。","question":"According to the 2005 AASLD guideline on carcinoma hepatocellular, the guidance states: \"For patients diagnosed at an early HCC stage, the optimal candidates are for resection, liver transplantation, or percutaneous ablation.\". Is this still the current recommendation in the latest guideline? If not, what does the latest guideline recommend?","answer":"No; resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.","initial":"stale","choices":{"retained":{"chunk":"21374666-new-2","kind":"","note":"这段原文支持最终答案保留的说法。最终答案正文没有显示引用编号。","highlight":[1120,1242],"quote":"No, resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.","quoteCheck":"引文字段未通过整段逐字匹配。高亮处为 E5 原文。"},"stale":{"chunk":"21374666-new-2","kind":"issue","note":"这条引文可以逐字定位，最终答案里却找不到对应的移植说法。C 的人工复核确认了这一处不同步。","highlight":[783,846],"quote":"The recommendations for liver transplantation have not changed.","quoteCheck":"引文字段是对应 E5 段落的连续原文。"},"extra":{"chunk":"21374666-new-3","kind":"issue","note":"引用列表还留着一条讨论消融的记录。最终答案只保留切除说法。","highlight":[530,651],"quote":"Ablation should not be positioned as the first-line approach for very early HCC until these data are confirmed by other groups.","quoteCheck":"引文字段未通过整段逐字匹配。高亮处为 E5 原文。"}},"sources":{"21374666-new-2":{"chunk":"21374666-new-2","year":2011,"title":"Management of hepatocellular carcinoma: an update.","text":"einforced by staining for glypican 3, heat shock protein 70, and glutamine synthetase, because positivity for two of these three stains confirms HCC. 10 Fig. 1. Open in a new tab Diagnostic algorithm for suspected HCC. CT, computed tomography; MDCT, multidetector CT; MRI, magnetic resonance imaging; US, ultrasound. Staging and Treatment of HCC The BCLC staging system (Fig. 2 ) 11 has come to be widely accepted in clinical practice and is also being used for many clinical trials of new drugs to treat HCC. Therefore, it has become the de facto staging system that is used. Fig. 2. Open in a new tab The BCLC staging system for HCC. M, metastasis classification; N, node classification; PS, performance status; RFA, radiofrequency ablation; TACE, transarterial chemoembolization. The recommendations for liver transplantation have not changed. No new data have emerged that can be used to define a new limit for expanding the patient selection criteria. The usefulness of portal pressure measurement to predict the outcome of patients and define optimal candidates for resection has been validated in Japan. 12 Thus, resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system.","url":"https://doi.org/10.1002/hep.24199"},"21374666-new-3":{"chunk":"21374666-new-3","year":2011,"title":"Management of hepatocellular carcinoma: an update.","text":"lidated in Japan. 12 Thus, resection should remain the first option for patients who have the optimal profile, as defined by the BCLC staging system. Although resection can be performed in some of these patients with advanced liver disease, the mortality is higher and they might be better served by liver transplantation or ablation. A cohort study of radiofrequency ablation demonstrated that complete ablation of lesions smaller than 2 cm is possible in more than 90% of cases, with a local recurrence rate of less than 1%. 13 These data should be confirmed by other groups before positioning ablation as the first-line approach for very early HCC. The recommendations regarding patient selection and method of administration of chemoembolization are unchanged. Radioembolization, i.e., the intra-arterial injection of yttrium-90 bound to glass beads or to resin, has been shown to induce tumor necrosis, but there are no data comparing its efficacy to transarterial chemoembolization or to sorafenib treatment for those with portal vein invasion. However, for patients who have either failed transarterial chemoembolization or who present with more advanced HCC, new data indicates the efficacy of sorafenib (a multikinase inhibitor with activity against Raf-1, B-Raf, vascular endothelial growth factor receptor 2, platelet-derived growth factor receptor, c-Kit receptors, among other kinases) in prolonging life.","url":"https://doi.org/10.1002/hep.24199"}},"steps":[{"id":"retained","label":"最终答案","value":"保留切除说法","detail":"正文未显示引用编号"},{"id":"stale","label":"引用记录","value":"移植说法仍在","detail":"记录 2 · 内部证据编号 [2]"},{"id":"extra","label":"另一条残留记录","value":"消融说法仍在","detail":"记录 3 · 内部证据编号 [1]"}],"citations":[{"id":"retained","label":"记录 1","detail":"切除 · 对应最终答案"},{"id":"stale","label":"记录 2","detail":"移植 · 最终答案无对应句"},{"id":"extra","label":"记录 3","detail":"消融 · 最终答案无对应句"}],"verifier":"c1 supported（0.789）→ 21374666-new-2。这是核验器实际命中的段落记录。"}}</script>
+  <script>
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const dataset = JSON.parse(byId('case-data').textContent);
+    const tabs = [...document.querySelectorAll('[data-case]')];
+    const trail = byId('trail');
+    const choices = byId('citation-choices');
+    let activeCase;
+    let activeChoice;
+
+    function addText(el, value, emphasis, start = 0) {
+      el.replaceChildren();
+      const end = start + value.length;
+      const left = Math.max(emphasis[0], start) - start;
+      const right = Math.min(emphasis[1], end) - start;
+      if (right <= left) { el.textContent = value; return; }
+      const mark = document.createElement('mark');
+      mark.textContent = value.slice(left, right);
+      el.append(value.slice(0, left), mark, value.slice(right));
+    }
+
+    function selectEvidence(id, focusSource = false) {
+      const record = dataset[activeCase].choices[id];
+      const source = dataset[activeCase].sources[record.chunk];
+      const changed = id !== activeChoice;
+      activeChoice = id;
+      for (const button of document.querySelectorAll('[data-choice]')) {
+        button.setAttribute('aria-pressed', String(button.dataset.choice === id));
+      }
+      byId('source-panel').classList.toggle('issue-source', record.kind === 'issue');
+      byId('source-meta').textContent = `${source.year} · ${source.chunk}`;
+      byId('source-title').textContent = source.title;
+      const [left, right] = record.highlight;
+      const start = Math.max(0, left - 49);
+      const end = Math.min(source.text.length, right + 39);
+      addText(byId('excerpt'), source.text.slice(start, end), record.highlight, start);
+      if (start > 0) byId('excerpt').prepend('…');
+      if (end < source.text.length) byId('excerpt').append('…');
+      addText(byId('full-source'), source.text, record.highlight);
+      byId('source-note').textContent = record.note;
+      byId('source-link').href = source.url;
+      byId('record-detail').hidden = !record.quote;
+      byId('record-quote').textContent = record.quote || '';
+      byId('record-check').textContent = record.quoteCheck || '';
+      if (changed) {
+        byId('full-detail').open = false;
+        byId('record-detail').open = false;
+      }
+      if (focusSource && window.matchMedia('(max-width: 850px)').matches) {
+        byId('source-panel').scrollIntoView({block:'start'});
+      }
+    }
+
+    function picker(id, className, entries) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = className;
+      button.dataset.choice = id;
+      button.dataset.kind = dataset[activeCase].choices[id].kind || '';
+      button.setAttribute('aria-controls', 'source-panel');
+      for (const [tag, cls, value] of entries) {
+        const text = document.createElement(tag);
+        if (cls) text.className = cls;
+        text.textContent = value;
+        button.append(text);
+      }
+      button.addEventListener('click', () => selectEvidence(id, true));
+      return button;
+    }
+
+    function showCase(key) {
+      activeCase = key;
+      activeChoice = null;
+      const data = dataset[key];
+      for (const tab of tabs) {
+        const selected = tab.dataset.case === key;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+      }
+      byId('case-panel').setAttribute('aria-labelledby', `tab-${key}`);
+      byId('case-title').textContent = data.title;
+      byId('case-insight').textContent = data.insight;
+      byId('question').textContent = data.question;
+      byId('question-detail').open = false;
+      byId('answer').textContent = data.answer;
+      byId('system-label').textContent = 'G0 与 G1 的最终回答相同';
+      byId('verifier').textContent = data.verifier;
+      byId('verifier-detail').open = false;
+      trail.replaceChildren(...data.steps.map(({id,label,value,detail}) => picker(id, 'step', [
+        ['span','step-label',label], ['strong','step-value',value], ['span','step-detail',detail]
+      ])));
+      choices.replaceChildren(...data.citations.map(({id,label,detail}) => picker(id, 'cite', [
+        ['strong','',label], ['span','',detail]
+      ])));
+      for (const section of document.querySelectorAll('.claim-audit')) {
+        section.hidden = section.id !== 'audit-' + key;
+      }
+      selectEvidence(data.initial);
+    }
+
+    for (const [index,tab] of tabs.entries()) {
+      tab.addEventListener('click', () => showCase(tab.dataset.case));
+      tab.addEventListener('keydown', event => {
+        const next = {ArrowLeft:(index + tabs.length - 1) % tabs.length,
+                      ArrowRight:(index + 1) % tabs.length, Home:0, End:tabs.length - 1}[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        tabs[next].focus();
+        showCase(tabs[next].dataset.case);
+      });
+    }
+    showCase('q_001');
+  </script>
+</body>
+</html>
